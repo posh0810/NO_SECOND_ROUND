@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 721d34d29e82e584bb37b541bf1f24a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 581083016610841157
+    second: Healing_Effect_0
+  - first:
+      213: -2553431504555827977
+    second: Healing_Effect_1
+  - first:
+      213: -7734546819620600618
+    second: Healing_Effect_2
+  - first:
+      213: 7889007922384914337
+    second: Healing_Effect_3
+  - first:
+      213: -6111264131841192373
+    second: Healing_Effect_4
+  - first:
+      213: -1264126161457912803
+    second: Healing_Effect_5
+  - first:
+      213: 814510763974511287
+    second: Healing_Effect_6
+  - first:
+      213: -9193929297158038612
+    second: Healing_Effect_7
+  - first:
+      213: 4813262243009019388
+    second: Healing_Effect_8
+  - first:
+      213: -6273514255718404282
+    second: Healing_Effect_9
+  - first:
+      213: 238308477722195563
+    second: Healing_Effect_10
+  - first:
+      213: 1218946545546488465
+    second: Healing_Effect_11
+  - first:
+      213: 4943058507072970197
+    second: Healing_Effect_12
+  - first:
+      213: 1866227265572255000
+    second: Healing_Effect_13
+  - first:
+      213: 5168113578737809007
+    second: Healing_Effect_14
+  - first:
+      213: 6018271247347991760
+    second: Healing_Effect_15
+  - first:
+      213: -3145627505063135866
+    second: Healing_Effect_16
+  - first:
+      213: -4875979383182502842
+    second: Healing_Effect_17
+  - first:
+      213: 5888672996695303676
+    second: Healing_Effect_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Healing_Effect_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 15
+        width: 1199
+        height: 1009
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5420a16cceb601800800000000000000
+      internalID: 581083016610841157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_1
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 661
+        width: 333
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc98a44393609cd0800000000000000
+      internalID: -2553431504555827977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_2
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 847
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d403ed95ae59a490800000000000000
+      internalID: -7734546819620600618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 823
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7cefb58e26b7d60800000000000000
+      internalID: 7889007922384914337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_4
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 821
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e0505a6ad603ba0800000000000000
+      internalID: -6111264131841192373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_5
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 715
+        width: 69
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14e50b24fbe47ee0800000000000000
+      internalID: -1264126161457912803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_6
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 705
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bace607939bd4b00800000000000000
+      internalID: 814510763974511287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_7
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 702
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab96d8040a986080800000000000000
+      internalID: -9193929297158038612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_8
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 677
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd3a5d12842cc240800000000000000
+      internalID: 4813262243009019388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_9
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 661
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f2e8ed50000f8a0800000000000000
+      internalID: -6273514255718404282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_10
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 561
+        width: 57
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6678914c44ae4300800000000000000
+      internalID: 238308477722195563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_11
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 583
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19aec77cc619ae010800000000000000
+      internalID: 1218946545546488465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_12
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 475
+        width: 45
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd9e02d585499440800000000000000
+      internalID: 4943058507072970197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_13
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 463
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81535927fcb26e910800000000000000
+      internalID: 1866227265572255000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_14
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 305
+        width: 253
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f663a830be3d8b740800000000000000
+      internalID: 5168113578737809007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_15
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 407
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4cf1430d1358350800000000000000
+      internalID: 6018271247347991760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_16
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 65
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685730d437c7854d0800000000000000
+      internalID: -3145627505063135866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_17
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 159
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6445745c59a055cb0800000000000000
+      internalID: -4875979383182502842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healing_Effect_18
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 23
+        width: 145
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5657614e4c8b150800000000000000
+      internalID: 5888672996695303676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Healing_Effect_0: 581083016610841157
+      Healing_Effect_1: -2553431504555827977
+      Healing_Effect_10: 238308477722195563
+      Healing_Effect_11: 1218946545546488465
+      Healing_Effect_12: 4943058507072970197
+      Healing_Effect_13: 1866227265572255000
+      Healing_Effect_14: 5168113578737809007
+      Healing_Effect_15: 6018271247347991760
+      Healing_Effect_16: -3145627505063135866
+      Healing_Effect_17: -4875979383182502842
+      Healing_Effect_18: 5888672996695303676
+      Healing_Effect_2: -7734546819620600618
+      Healing_Effect_3: 7889007922384914337
+      Healing_Effect_4: -6111264131841192373
+      Healing_Effect_5: -1264126161457912803
+      Healing_Effect_6: 814510763974511287
+      Healing_Effect_7: -9193929297158038612
+      Healing_Effect_8: 4813262243009019388
+      Healing_Effect_9: -6273514255718404282
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
