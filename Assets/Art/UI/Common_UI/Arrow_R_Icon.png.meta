@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e007cd1c23fe7124893d9e330ca34ccc
+guid: 332fd9b88dd34b7429e6987d1a0fe74a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2669896939787815653
-    second: Arrow Icon_0
+      213: 8666375044769714560
+    second: Arrow_R_Icon_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,7 +100,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Arrow Icon_0
+      name: Arrow_R_Icon_0
       rect:
         serializedVersion: 2
         x: 0
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b157b0501ee92fad0800000000000000
-      internalID: -2669896939787815653
+      spriteID: 0811fc1df26254870800000000000000
+      internalID: 8666375044769714560
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Arrow Icon_0: -2669896939787815653
+      Arrow_R_Icon_0: 8666375044769714560
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

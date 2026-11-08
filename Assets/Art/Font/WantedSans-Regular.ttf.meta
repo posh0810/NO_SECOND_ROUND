@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 8d8a6ea8e1e8c5d41bba3ab32459459a
+guid: 2762f28aa4fe9464382565f9951c92ae
 TrueTypeFontImporter:
   externalObjects: {}
   serializedVersion: 4
@@ -9,7 +9,7 @@ TrueTypeFontImporter:
   characterPadding: 1
   includeFontData: 1
   fontNames:
-  - Hakgyoansim Santteutdotumthic
+  - Wanted Sans
   fallbackFontReferences: []
   customCharacters: 
   fontRenderingMode: 0
