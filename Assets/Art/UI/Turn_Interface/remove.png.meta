@@ -3,11 +3,8 @@ guid: fcce468731107304bada5d605aa1d4ee
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5517028328407699925
-    second: remove_0
-  - first:
-      213: -181957441838403669
-    second: remove_1
+      213: -6564193165698205349
+    second: Remove_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -103,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: remove_0
+      name: Remove_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 45
-        height: 71
+        width: 72
+        height: 80
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -118,30 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b2eed7d37f39f63b0800000000000000
-      internalID: -5517028328407699925
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: remove_1
-      rect:
-        serializedVersion: 2
-        x: 42
-        y: 52
-        width: 30
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bafabf2bbae897df0800000000000000
-      internalID: -181957441838403669
+      spriteID: b59f289281d47e4a0800000000000000
+      internalID: -6564193165698205349
       vertices: []
       indices: 
       edges: []
@@ -160,8 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      remove_0: -5517028328407699925
-      remove_1: -181957441838403669
+      Remove_0: -6564193165698205349
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
