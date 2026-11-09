@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 6a7c4903f652c5b4eb3d0826b74e80c5
+guid: a93913164dd22224e9dc4ace25062391
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4131169524190746873
-    second: Card_Instinct_Background_0
+      213: 6493677582708434429
+    second: Apollon_hit_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Card_Instinct_Background_0
+      name: Apollon_hit_0
       rect:
         serializedVersion: 2
-        x: 20
-        y: 41
-        width: 152
-        height: 200
+        x: 5
+        y: 3
+        width: 96
+        height: 125
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9f81f4c5bccd45930800000000000000
-      internalID: 4131169524190746873
+      spriteID: df5e0434b5d2e1a50800000000000000
+      internalID: 6493677582708434429
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Card_Instinct_Background_0: 4131169524190746873
+      Apollon_hit_0: 6493677582708434429
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

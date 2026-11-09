@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 88c8b74657f20bf4fb9ec73a5fd10810
+guid: 599a25e253cd69e469c31529ade17f3a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2119785557182969655
-    second: Card_Boxing_BackGround_0
+      213: 1395007910776310706
+    second: Card_Aikido_Tackle_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Card_Boxing_BackGround_0
+      name: Card_Aikido_Tackle_0
       rect:
         serializedVersion: 2
-        x: 19
-        y: 72
-        width: 152
-        height: 158
+        x: 8
+        y: 3
+        width: 169
+        height: 250
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9c80b1054420592e0800000000000000
-      internalID: -2119785557182969655
+      spriteID: 2bb8ea4cd401c5310800000000000000
+      internalID: 1395007910776310706
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Card_Boxing_BackGround_0: -2119785557182969655
+      Card_Aikido_Tackle_0: 1395007910776310706
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

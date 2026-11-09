@@ -1738,7 +1738,7 @@ GameObject:
   - component: {fileID: 1072831419}
   - component: {fileID: 1072831418}
   m_Layer: 5
-  m_Name: Button_Card_Aikido_off
+  m_Name: Card_Aikido_Ultimate_off
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1760,8 +1760,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1880.303, y: -57.347687}
-  m_SizeDelta: {x: 311.5775, y: 484.0636}
+  m_AnchoredPosition: {x: -1887.6359, y: -57.347687}
+  m_SizeDelta: {x: 326.2433, y: 484.0636}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1072831418
 MonoBehaviour:
@@ -1827,7 +1827,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -8760065612549411460, guid: 94aeabbe65b441747821e8f9b27b7079, type: 3}
+  m_Sprite: {fileID: -3137216737987373187, guid: 00dc7e2833e59f44cbccca4eaa4a6b91, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2098,7 +2098,7 @@ GameObject:
   - component: {fileID: 1231173464}
   - component: {fileID: 1231173463}
   m_Layer: 5
-  m_Name: Button_Card_Instinct_off
+  m_Name: Card_Instinct_Ultimate_off
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2187,7 +2187,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -5521285398554880321, guid: 0fc4ff6752caf314d8041fbe7f2891e8, type: 3}
+  m_Sprite: {fileID: 1286594228596477184, guid: 130665c16c29efa4c8182368b04873fd, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2818,7 +2818,7 @@ GameObject:
   - component: {fileID: 1463640700}
   - component: {fileID: 1463640699}
   m_Layer: 5
-  m_Name: Button_Card_Boxing_off
+  m_Name: Card_Boxing_Ultimate_off
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2840,8 +2840,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1174.1195, y: -47}
-  m_SizeDelta: {x: 324.9008, y: 504.7625}
+  m_AnchoredPosition: {x: -1164.4707, y: -47}
+  m_SizeDelta: {x: 344.1983, y: 504.7625}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1463640699
 MonoBehaviour:
@@ -2907,7 +2907,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1649853976303164047, guid: 4d3aeebcbb391214ab9bf90de48ff27b, type: 3}
+  m_Sprite: {fileID: 8901660741338884709, guid: 38991857028ebc2468f431c8e3508d3d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
