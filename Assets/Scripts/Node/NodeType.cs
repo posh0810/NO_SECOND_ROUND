@@ -1,5 +1,6 @@
 public enum NodeType
 {
     SceneNode,
-    GiveEffect
+    EffectNode,
+    BattleNode
 }

@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a0a8ca8ca0a4445428aae01e45f23359, type: 3}
-  m_Name: StoryNode
+  m_Name: Battle_Cat Node
   m_EditorClassIdentifier: Assembly-CSharp::NodeData
   nodeID: 0
-  nodeName: StoryNode
-  nodeType: 0
-  nodeIcon: {fileID: 0}
+  nodeName: BattleNode
+  nodeType: 2
+  nodeIcon: {fileID: 305987156269597814, guid: 75b5199aaa280c1488082a51e70575e1, type: 3}

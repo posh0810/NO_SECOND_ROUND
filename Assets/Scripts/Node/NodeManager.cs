@@ -15,8 +15,10 @@ public class NodeManager : MonoBehaviour
 {
     public static NodeManager Instance;
 
+    private bool isInitialized = false;
+
     [Header("Line Renderer Settings")]
-    [SerializeField] private LineRenderer connectionLineRenderer; // 가이드 선용 LineRenderer
+    [SerializeField] private LineRenderer connectionLineRenderer; // 노드 간 연결 선을 보여줄 LineRenderer
 
     [Header("Settings")]
     [SerializeField] private GameObject battleNode;
@@ -26,7 +28,10 @@ public class NodeManager : MonoBehaviour
     [SerializeField] private FloorNodeSet[] floorNodeSets;
 
     [Header("Runtime")]
-    [SerializeField] private NodeUI currentNode;
+    [SerializeField] private NodeUI currentNode; // 현재 선택된(클릭된) 노드
+
+    [Header("Debug")]
+    [SerializeField] private bool update = false;
 
     private void Awake()
     {
@@ -36,86 +41,108 @@ public class NodeManager : MonoBehaviour
 
     private void Start()
     {
-        NodeInit();
+        
         if (connectionLineRenderer != null)
             connectionLineRenderer.enabled = false; // 시작할 때는 선 숨기기
-    }
 
-    private void NodeInit()
-    {
-        for (int i = 0; i < randomNode.Count; i++)
+        NodeInit();
+
+        if (!isInitialized)
         {
-            int randomInt = UnityEngine.Random.Range(0, randomNode.Count - 1);
-            if (randomInt == i) continue;
-
-            NodeData temp = randomNodeDatas[i];
-            randomNodeDatas[i] = randomNodeDatas[randomInt];
-            randomNodeDatas[randomInt] = temp;
-        }
-
-        for (int i = 0; i < randomNode.Count; i++)
-        {
-            NodeData data = randomNodeDatas[i];
-            NodeUI nodeUI = randomNode[i].GetComponent<NodeUI>();
-            if (data != null)
+            isInitialized = true;
+            for (int i = 0; i < randomNode.Count; i++)
             {
-                nodeUI.Init(data);
+                int randomInt = UnityEngine.Random.Range(0, randomNode.Count - 1);
+                if (randomInt == i) continue;
+
+                NodeData temp = randomNodeDatas[i];
+                randomNodeDatas[i] = randomNodeDatas[randomInt];
+                randomNodeDatas[randomInt] = temp;
+            }
+
+            for (int i = 0; i < randomNode.Count; i++)
+            {
+                NodeData data = randomNodeDatas[i];
+                NodeUI nodeUI = randomNode[i].GetComponent<NodeUI>();
+                if (data != null)
+                {
+                    nodeUI.Init(data);
+                }
             }
         }
     }
 
-    // --- 드래그 상호작용 관련 ---
-
-    public void OnBeginDragNode(NodeUI node)
+    private void Update()
     {
-        currentNode = node;
-
-        if (connectionLineRenderer != null)
+        if (update)
         {
-            connectionLineRenderer.enabled = true;
-            connectionLineRenderer.positionCount = 2;
-
-            // 시작점: 드래그를 시작한 노드의 월드 위치
-            connectionLineRenderer.SetPosition(0, node.transform.position);
+            update = false;
+            NodeInit();
         }
     }
 
-    public void OnDragNode(Vector2 screenPosition)
+    private void NodeInit()
     {
-        if (connectionLineRenderer != null && currentNode != null)
-        {
-            // 스크린 마우스 좌표를 카메라 기준 월드 좌표로 변환 (Z값은 카메라와의 거리 고려해서 적절히 조정)
-            Vector3 worldPos = Camera.main.ScreenToWorldPoint(new Vector3(screenPosition.x, screenPosition.y, Mathf.Abs(Camera.main.transform.position.z)));
+        NodeUI bossNodeUI = bossNode.GetComponent<NodeUI>();
+        NodeUI battleNodeUI = battleNode.GetComponent<NodeUI>();
 
-            // 끝점: 마우스를 따라가는 월드 위치
-            connectionLineRenderer.SetPosition(1, worldPos);
+        bossNodeUI.Init(floorNodeSets[GameManager.Instance.roundNumber - 1].bossNodeData);
+        battleNodeUI.Init(floorNodeSets[GameManager.Instance.roundNumber - 1].battleNodeData);
+    }
+
+    // --- 클릭 상호작용 관련 ---
+
+    // NodeUI에서 클릭되었을 때 호출하는 메서드
+    public void OnNodeClicked(NodeUI clickedNode)
+    {
+        // 1. 처음 노드를 클릭했을 때 (출발지 선택)
+        if (currentNode == null)
+        {
+            currentNode = clickedNode;
+            Debug.Log($"출발지 노드 선택됨: {clickedNode.name}");
+
+            // 선택한 노드에서부터 선을 보여주고 싶다면 활성화
+            if (connectionLineRenderer != null)
+            {
+                connectionLineRenderer.enabled = true;
+                connectionLineRenderer.positionCount = 2;
+                connectionLineRenderer.SetPosition(0, currentNode.transform.position);
+                connectionLineRenderer.SetPosition(1, currentNode.transform.position);
+            }
+        }
+        // 2. 이미 노드가 선택된 상태에서 다른 노드를 클릭했을 때 (목적지 선택)
+        else
+        {
+            // 같은 노드를 또 누르면 선택 취소
+            if (currentNode == clickedNode)
+            {
+                CancelSelection();
+                Debug.Log("노드 선택 취소됨");
+                return;
+            }
+
+            // 이동 가능한 유효한 노드인지 검사
+            if (IsValidMove(currentNode, clickedNode))
+            {
+                ExecuteMoveToNode(clickedNode);
+            }
+            else
+            {
+                Debug.LogWarning($"이동할 수 없는 경로입니다: {currentNode.name} -> {clickedNode.name}");
+                // 다른 노드로 바로 출발지를 변경하고 싶다면 아래 주석 해제
+                // currentNode = clickedNode;
+            }
         }
     }
 
-    public void OnCancelDrag()
+    // 선택 취소 및 선 숨기기
+    public void CancelSelection()
     {
         currentNode = null;
         if (connectionLineRenderer != null)
         {
             connectionLineRenderer.enabled = false;
         }
-    }
-
-    public NodeUI GetNodeUnderMouse(Vector2 screenPosition)
-    {
-        var raycastResults = new List<RaycastResult>();
-        var pointerEventData = new PointerEventData(EventSystem.current) { position = screenPosition };
-        EventSystem.current.RaycastAll(pointerEventData, raycastResults);
-
-        foreach (var result in raycastResults)
-        {
-            NodeUI node = result.gameObject.GetComponent<NodeUI>();
-            if (node != null && node != currentNode)
-            {
-                return node;
-            }
-        }
-        return null;
     }
 
     public bool IsValidMove(NodeUI fromNode, NodeUI targetNode)
@@ -126,18 +153,20 @@ public class NodeManager : MonoBehaviour
 
     public void ExecuteMoveToNode(NodeUI targetNode)
     {
-        OnCancelDrag();
-        Debug.Log($"이동 성공! 대상: {targetNode.name}");
+        Debug.Log($"이동 성공! 대상: {targetNode.nodeData.nodeName}");
 
         switch (targetNode.nodeData.nodeType)
         {
             case NodeType.SceneNode:
                 SceneManager.LoadScene(targetNode.nodeData.nodeName);
                 break;
-            case NodeType.GiveEffect:
+            case NodeType.EffectNode:
+                // 효과 처리 로직
                 break;
             default:
                 break;
         }
+
+        CancelSelection();
     }
 }

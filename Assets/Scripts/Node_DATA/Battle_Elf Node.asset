@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a0a8ca8ca0a4445428aae01e45f23359, type: 3}
-  m_Name: ShopNode
+  m_Name: Battle_Elf Node
   m_EditorClassIdentifier: Assembly-CSharp::NodeData
   nodeID: 0
-  nodeName: ShopNode
-  nodeType: 0
-  nodeIcon: {fileID: 1941548369282591358, guid: f5d84a3a577c46a4cbb144b866f0ee95, type: 3}
+  nodeName: BattleNode
+  nodeType: 2
+  nodeIcon: {fileID: -4277708979041889816, guid: a7dd119f05cbbc84a8822ee27865ef22, type: 3}

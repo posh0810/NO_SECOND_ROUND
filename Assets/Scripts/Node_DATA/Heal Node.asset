@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0e62ed5578fed0b4f8e2daab2ab1d945, type: 3}
-  m_Name: HealNode
+  m_Name: Heal Node
   m_EditorClassIdentifier: Assembly-CSharp::EffectNodeData
   nodeID: 0
   nodeName: HealNode
