@@ -118,19 +118,19 @@ TextureImporter:
       name: boss1_ac1_0
       rect:
         serializedVersion: 2
-        x: 10
-        y: 3
-        width: 170
-        height: 188
+        x: 0
+        y: 0
+        width: 757
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0fc45fdf959431f80800000000000000
+      spriteID: 1499555de53d1614da584c9409264654
       internalID: -8137079450866725648
       vertices: []
       indices: 
@@ -140,19 +140,19 @@ TextureImporter:
       name: boss1_ac1_1
       rect:
         serializedVersion: 2
-        x: 767
-        y: 2
-        width: 161
-        height: 187
+        x: 757
+        y: 0
+        width: 757
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: de161ea71e7dcaa30800000000000000
+      spriteID: 9dee28c1621bbf84ba32574844838cce
       internalID: 4227991513623257581
       vertices: []
       indices: 
@@ -162,19 +162,19 @@ TextureImporter:
       name: boss1_ac1_2
       rect:
         serializedVersion: 2
-        x: 1526
-        y: 3
-        width: 212
-        height: 186
+        x: 1514
+        y: 0
+        width: 757
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 67c4669736946df30800000000000000
+      spriteID: 529b32772b4b5f34b8d0894e7574828f
       internalID: 4599944760992877686
       vertices: []
       indices: 
@@ -184,19 +184,19 @@ TextureImporter:
       name: boss1_ac1_3
       rect:
         serializedVersion: 2
-        x: 2279
-        y: 4
-        width: 226
-        height: 233
+        x: 2271
+        y: 0
+        width: 757
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5ae34929addba2a70800000000000000
+      spriteID: f19512cb77551e549a19aad8a5459f3b
       internalID: 8803057168108764837
       vertices: []
       indices: 
@@ -206,19 +206,19 @@ TextureImporter:
       name: boss1_ac1_4
       rect:
         serializedVersion: 2
-        x: 3037
-        y: 2
-        width: 237
-        height: 238
+        x: 3028
+        y: 0
+        width: 757
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a58218eb6ae35e310800000000000000
+      spriteID: 692e1b2a5378ae44c85991c3fe71f8f9
       internalID: 1433620942268999770
       vertices: []
       indices: 
@@ -228,19 +228,19 @@ TextureImporter:
       name: boss1_ac1_5
       rect:
         serializedVersion: 2
-        x: 3801
+        x: 3785
         y: 0
-        width: 738
-        height: 249
+        width: 757
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 97d2cf7c3aae84720800000000000000
+      spriteID: 6a06e6aa8c006e8428456613239c2f51
       internalID: 2830770354958118265
       vertices: []
       indices: 
@@ -250,7 +250,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 811a88dfe8f405f4f82b0fad1062bb4d
     internalID: 0
     vertices: []
     indices: 
@@ -258,7 +258,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":757.0,"y":250.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       boss1_ac1_0: -8137079450866725648
       boss1_ac1_1: 4227991513623257581

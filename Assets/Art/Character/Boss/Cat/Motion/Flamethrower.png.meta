@@ -118,12 +118,12 @@ TextureImporter:
       name: Flamethrower_0
       rect:
         serializedVersion: 2
-        x: 15
-        y: 3
-        width: 105
-        height: 184
+        x: 0
+        y: 0
+        width: 757
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -140,12 +140,12 @@ TextureImporter:
       name: Flamethrower_1
       rect:
         serializedVersion: 2
-        x: 769
-        y: 3
-        width: 146
-        height: 184
+        x: 757
+        y: 0
+        width: 757
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -162,12 +162,12 @@ TextureImporter:
       name: Flamethrower_2
       rect:
         serializedVersion: 2
-        x: 1527
-        y: 3
-        width: 173
-        height: 185
+        x: 1514
+        y: 0
+        width: 757
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -184,12 +184,12 @@ TextureImporter:
       name: Flamethrower_3
       rect:
         serializedVersion: 2
-        x: 2277
-        y: 4
-        width: 197
-        height: 185
+        x: 2271
+        y: 0
+        width: 757
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -206,12 +206,12 @@ TextureImporter:
       name: Flamethrower_4
       rect:
         serializedVersion: 2
-        x: 3031
-        y: 3
-        width: 201
-        height: 202
+        x: 3028
+        y: 0
+        width: 757
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -228,12 +228,12 @@ TextureImporter:
       name: Flamethrower_5
       rect:
         serializedVersion: 2
-        x: 3784
+        x: 3785
         y: 0
-        width: 657
-        height: 216
+        width: 757
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -250,7 +250,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 963d2dbe6fee3ce499f91b19134b4d0e
     internalID: 0
     vertices: []
     indices: 
@@ -258,7 +258,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":757.0,"y":250.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Flamethrower_0: -2910323598088949028
       Flamethrower_1: 6824603056107053843

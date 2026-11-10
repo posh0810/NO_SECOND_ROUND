@@ -130,59 +130,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Final_Spark_0
-      rect:
-        serializedVersion: 2
-        x: 12
-        y: 8
-        width: 365
-        height: 268
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b4c78ea757e54d760800000000000000
-      internalID: 7481708739635477579
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Final_Spark_1
-      rect:
-        serializedVersion: 2
-        x: 413
-        y: 7
-        width: 375
-        height: 269
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fd29fa31bf04dea30800000000000000
-      internalID: 4246121470791488223
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Final_Spark_2
       rect:
         serializedVersion: 2
-        x: 417
-        y: 62
-        width: 8
-        height: 10
+        x: 822
+        y: 0
+        width: 411
+        height: 276
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -196,22 +152,66 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Final_Spark_3
+      name: Final_Spark_0
       rect:
         serializedVersion: 2
-        x: 825
-        y: 1
-        width: 382
-        height: 275
+        x: 0
+        y: 0
+        width: 411
+        height: 276
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7294b461e9852a130800000000000000
+      spriteID: 321f2f462581184469ef9de9d3eab115
+      internalID: 7481708739635477579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Final_Spark_1
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 0
+        width: 411
+        height: 276
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 833232d1939b6194087e2004f5a42940
+      internalID: 4246121470791488223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Final_Spark_3
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 0
+        width: 411
+        height: 276
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c9707406eb97ea479a8cf3dcf88b81f
       internalID: 3576518490087704871
       vertices: []
       indices: 
@@ -221,19 +221,19 @@ TextureImporter:
       name: Final_Spark_4
       rect:
         serializedVersion: 2
-        x: 1233
-        y: 2
-        width: 365
-        height: 274
+        x: 1644
+        y: 0
+        width: 411
+        height: 276
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ee8a1fad9125837b0800000000000000
+      spriteID: a917401962db84e4090e87171794ca99
       internalID: -5244351495072012050
       vertices: []
       indices: 
@@ -243,19 +243,19 @@ TextureImporter:
       name: Final_Spark_5
       rect:
         serializedVersion: 2
-        x: 1643
-        y: 4
-        width: 374
-        height: 263
+        x: 2055
+        y: 0
+        width: 411
+        height: 276
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 85cc00a02a85d4540800000000000000
+      spriteID: a5f4dc510ef91504d88d22a3db58fd5e
       internalID: 4993745014799518808
       vertices: []
       indices: 
@@ -265,19 +265,19 @@ TextureImporter:
       name: Final_Spark_6
       rect:
         serializedVersion: 2
-        x: 2058
-        y: 8
-        width: 366
-        height: 268
+        x: 2466
+        y: 0
+        width: 411
+        height: 276
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 26d91bc5e876030f0800000000000000
+      spriteID: 56896d6d43bbdea4db7f43c98aaa779d
       internalID: -1139296844586574494
       vertices: []
       indices: 
@@ -287,19 +287,19 @@ TextureImporter:
       name: Final_Spark_7
       rect:
         serializedVersion: 2
-        x: 2474
-        y: 2
-        width: 373
-        height: 263
+        x: 2877
+        y: 0
+        width: 411
+        height: 276
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dc5ce86ddb4048de0800000000000000
+      spriteID: 4104f4e48eb2c7e4eb21b5942ab73124
       internalID: -1331934376399813171
       vertices: []
       indices: 
@@ -309,19 +309,19 @@ TextureImporter:
       name: Final_Spark_8
       rect:
         serializedVersion: 2
-        x: 2877
-        y: 11
-        width: 364
-        height: 236
+        x: 3288
+        y: 0
+        width: 411
+        height: 276
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c7cf86a46a1089880800000000000000
+      spriteID: 5b87e9567cb584348b195171640db7e6
       internalID: -8604125274366739332
       vertices: []
       indices: 
@@ -331,42 +331,20 @@ TextureImporter:
       name: Final_Spark_9
       rect:
         serializedVersion: 2
-        x: 3287
-        y: 13
-        width: 398
-        height: 256
+        x: 3699
+        y: 0
+        width: 411
+        height: 276
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aab77211d417e4440800000000000000
+      spriteID: 97f793ec1961a64408815a1e22b696c7
       internalID: 4921996018576751530
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Final_Spark_10
-      rect:
-        serializedVersion: 2
-        x: 3698
-        y: 9
-        width: 412
-        height: 264
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2b7ff585a2b592f70800000000000000
-      internalID: 9162955154291423154
       vertices: []
       indices: 
       edges: []
@@ -375,7 +353,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 35ebf06405b409341acdd4be93118c2e
     internalID: 0
     vertices: []
     indices: 
@@ -383,11 +361,12 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":411.0,"y":276.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Final_Spark_0: 7481708739635477579
       Final_Spark_1: 4246121470791488223
-      Final_Spark_10: 9162955154291423154
       Final_Spark_2: 7090945182977632536
       Final_Spark_3: 3576518490087704871
       Final_Spark_4: -5244351495072012050

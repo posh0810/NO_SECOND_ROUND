@@ -112,9 +112,9 @@ TextureImporter:
       name: High_Kick_attack_Animation_0
       rect:
         serializedVersion: 2
-        x: 14
+        x: 0
         y: 0
-        width: 72
+        width: 109
         height: 100
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -134,9 +134,9 @@ TextureImporter:
       name: High_Kick_attack_Animation_1
       rect:
         serializedVersion: 2
-        x: 112
+        x: 109
         y: 0
-        width: 86
+        width: 109
         height: 100
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -156,9 +156,9 @@ TextureImporter:
       name: High_Kick_attack_Animation_2
       rect:
         serializedVersion: 2
-        x: 226
+        x: 218
         y: 0
-        width: 97
+        width: 109
         height: 100
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -178,9 +178,9 @@ TextureImporter:
       name: High_Kick_attack_Animation_3
       rect:
         serializedVersion: 2
-        x: 330
+        x: 327
         y: 0
-        width: 86
+        width: 109
         height: 100
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -208,7 +208,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":109.0,"y":100.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       High_Kick_attack_Animation_0: 6799227989899424987
       High_Kick_attack_Animation_1: -5248958983964698961

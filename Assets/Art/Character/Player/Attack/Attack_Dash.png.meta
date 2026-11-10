@@ -118,10 +118,10 @@ TextureImporter:
       name: Attack_Dash_0
       rect:
         serializedVersion: 2
-        x: 14
-        y: 4
-        width: 63
-        height: 102
+        x: 0
+        y: 0
+        width: 142
+        height: 106
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -140,10 +140,10 @@ TextureImporter:
       name: Attack_Dash_1
       rect:
         serializedVersion: 2
-        x: 154
-        y: 4
-        width: 83
-        height: 102
+        x: 142
+        y: 0
+        width: 142
+        height: 106
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -162,10 +162,10 @@ TextureImporter:
       name: Attack_Dash_2
       rect:
         serializedVersion: 2
-        x: 289
-        y: 1
-        width: 95
-        height: 105
+        x: 284
+        y: 0
+        width: 142
+        height: 106
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -184,10 +184,10 @@ TextureImporter:
       name: Attack_Dash_3
       rect:
         serializedVersion: 2
-        x: 430
-        y: 4
-        width: 122
-        height: 102
+        x: 426
+        y: 0
+        width: 142
+        height: 106
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -206,10 +206,10 @@ TextureImporter:
       name: Attack_Dash_4
       rect:
         serializedVersion: 2
-        x: 570
-        y: 4
-        width: 139
-        height: 102
+        x: 568
+        y: 0
+        width: 142
+        height: 106
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -228,10 +228,10 @@ TextureImporter:
       name: Attack_Dash_5
       rect:
         serializedVersion: 2
-        x: 712
-        y: 1
-        width: 133
-        height: 105
+        x: 710
+        y: 0
+        width: 142
+        height: 106
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -258,7 +258,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":142.0,"y":106.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Attack_Dash_0: -3613947269408658706
       Attack_Dash_1: -4451770351836063962
