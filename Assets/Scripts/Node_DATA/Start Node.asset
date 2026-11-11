@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0a8ca8ca0a4445428aae01e45f23359, type: 3}
+  m_Name: Start Node
+  m_EditorClassIdentifier: Assembly-CSharp::NodeData
+  nodeID: 0
+  nodeName: StartNode
+  nodeType: 0
+  nodeIcon: {fileID: -2113573489757385656, guid: 5b5d22e982ca0a745a57c9df55223d52, type: 3}

@@ -6,8 +6,41 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/Scenes/TitleScene.unity
+    guid: 76d6308a6087e6348b1726fc37899c7e
+  - enabled: 1
+    path: Assets/Scenes/MainScene.unity
+    guid: 01def177840f50c44a5d1c79668f5a70
+  - enabled: 1
+    path: Assets/Scenes/ShopScene_in.unity
+    guid: 15ad9bdb6bb823e489a33665432d0210
+  - enabled: 1
+    path: Assets/Scenes/ShopScene_out.unity
+    guid: 3f0a2d547a424ad4c88509cf15e13685
+  - enabled: 1
+    path: Assets/Scenes/EventScene_in_f.unity
+    guid: 413b8cd365b503b4ca9b970a96616116
+  - enabled: 1
+    path: Assets/Scenes/EventScene_in_s.unity
+    guid: c2396cf0959e7284eb09de3f4814db72
+  - enabled: 1
+    path: Assets/Scenes/EventScene_in_t.unity
+    guid: 33d22d9e0cd81a54eb83743ff772e640
+  - enabled: 1
+    path: Assets/Scenes/BattleScene.unity
+    guid: 8aeca3fa1bc8b15488de1276126c9040
+  - enabled: 1
+    path: Assets/Scenes/BattleActionScene.unity
+    guid: 9372a3d91c092f24fa653c28da704567
+  - enabled: 1
+    path: Assets/Scenes/InventoryScene.unity
+    guid: c5b4ba91b14a5d74d878d4eafdaa0dd1
+  - enabled: 1
+    path: Assets/Scenes/SettingsScene.unity
+    guid: 671164240fb64d94b9ce0afdd320648a
+  - enabled: 1
+    path: Assets/Scenes/StoryScene.unity
+    guid: 6de795b24116dcd408281d98e50e935b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

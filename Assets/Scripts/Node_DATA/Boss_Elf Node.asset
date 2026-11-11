@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a0a8ca8ca0a4445428aae01e45f23359, type: 3}
-  m_Name: EventNode
+  m_Name: Boss_Elf Node
   m_EditorClassIdentifier: Assembly-CSharp::NodeData
   nodeID: 0
-  nodeName: EventNode
-  nodeType: 0
-  nodeIcon: {fileID: 5289057776172358211, guid: b0cb5c9ac6cebeb4eaa2fd3a9c02cf06, type: 3}
+  nodeName: BossNode
+  nodeType: 2
+  nodeIcon: {fileID: 0}
