@@ -4,7 +4,7 @@
 
 
 ## Overview
-> 작성 시점 2026.11.12.01:59
+> 작성 시점 2026.11.12.PM 12:34
 
 | Item | Detail |
 |------|--------|
@@ -12,7 +12,7 @@
 | **Team name** | 히토리 봇치, 포시 이쿠요, 야마다 지성, 섶지카 레츠고
 | **Genre** | Node-Based Deckbuilding Turn-Based Narrative RPG |
 | **Platform** | PC (Unity) |
-| **Status** | WIP |
+| **Status** | Art and Game Design 2026.10.06 - 2026.11.03 / Dev 2026.11.03 - WIP |
 | **Controls** | Point-and-Click (마우스 좌클릭만 사용) |
 
 ---
