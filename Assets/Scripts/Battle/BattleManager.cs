@@ -5,28 +5,37 @@ public enum BattleState { PlayerTurn, EnemyTurn, WaveEnd, Victory, Defeat }
 
 public class BattleManager : MonoBehaviour
 {
+    public static BattleManager Instance { get; private set; }
+
+    private void Awake()
+    {
+        if (Instance != null) { Destroy(gameObject); return; }
+        Instance = this;
+    }
+
     [Header("=== References ===")]
     [SerializeField] private PlayerBattleStat player;
     [SerializeField] private EnemyController enemy;
 
     [Header("=== Battle Settings ===")]
-    [SerializeField] private float evasionValue = 0.05f;
+    [SerializeField] private float baseHitRate = 0.95f;
 
     [Header("=== Battle State ===")]
     public BattleState currentState;
     public int currentWave = 1;
 
-    [Header("=== Boss Stats ===")]
-    [SerializeField] private float bossMaxHp = 200f;
-    private float bossHp;
-    [SerializeField] private float bossAtk = 15f;
-    private bool isBossStunned = false;
+    public float BossHp => enemy.CurrentHp;
 
-    public float BossHp => bossHp;
+    private bool RollHit() => Random.value <= baseHitRate;
 
     private void Start()
     {
-        bossHp = bossMaxHp;
+        if (GameManager.Instance?.pendingEnemy != null)
+        {
+            enemy.OverrideStats(GameManager.Instance.pendingEnemy);
+            GameManager.Instance.pendingEnemy = null;
+        }
+        enemy.Init();
         player.Init();
         StartPlayerTurn();
     }
@@ -52,9 +61,7 @@ public class BattleManager : MonoBehaviour
         player.currentAp -= card.apCost;
         player.AddSp(1);
 
-        // 카드 스스로가 자신의 효과를 실행하도록 위임 (OCP)
-        //card.Use(this, player);
-        //TODO : 카드 사용 시 카드 효과를 실행하는 로직을 구현해야 함
+        card.Use(this, player);
         return true;
     }
 
@@ -78,32 +85,28 @@ public class BattleManager : MonoBehaviour
         currentState = BattleState.EnemyTurn;
         yield return new WaitForSeconds(0.5f);
 
-        if (isBossStunned)
+        if (enemy.IsStunned)
         {
-            Debug.Log("<color=yellow>보스 기절! 턴 스킵</color>");
-            isBossStunned = false;
+            Debug.Log($"<color=yellow>{enemy.CharacterName} 기절! 턴 스킵</color>");
+            enemy.ClearStun();
+        }
+        else if (!RollHit())
+        {
+            Debug.Log($"<color=grey>{enemy.CharacterName} 공격 빗나감!</color>");
         }
         else
         {
-            Debug.Log($"보스 공격! 데미지: {bossAtk}");
-            player.TakeDamage(bossAtk, isBoss: true, this);
+            Debug.Log($"{enemy.CharacterName} 공격! 데미지: {enemy.AttackPower}");
+            player.TakeDamage(enemy.AttackPower, isBoss: enemy.IsBoss, this);
         }
 
         yield return new WaitForSeconds(0.5f);
 
-        // 2. 잡몹 턴
-        currentState = BattleState.EnemyTurn;
-        float minionDmg = 8f;
-        Debug.Log($"잡몹 공격! 데미지: {minionDmg}");
-        player.TakeDamage(minionDmg, isBoss: false, this);
-
-        yield return new WaitForSeconds(0.5f);
-
-        // 3. 웨이브 정산
+        // 2. 웨이브 정산
         currentState = BattleState.WaveEnd;
         currentWave++;
 
-        if (bossHp <= 0)
+        if (enemy.CurrentHp <= 0)
         {
             currentState = BattleState.Victory;
             Debug.Log("<color=green> 승리! </color>");
@@ -121,12 +124,12 @@ public class BattleManager : MonoBehaviour
 
     public void DamageBoss(float amount)
     {
-        bossHp -= amount;
-        Debug.Log($"보스가 {amount:F1} 피해를 입음 (보스 남은 HP: {bossHp:F1})");
+        if (!RollHit())
+        {
+            Debug.Log("<color=grey>플레이어 공격 빗나감!</color>");
+            return;
+        }
+        enemy.TakeDamage(amount);
     }
-
-    public void StunBoss()
-    {
-        isBossStunned = true;
-    }
+    public void StunBoss() => enemy.Stun();
 }

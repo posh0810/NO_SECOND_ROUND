@@ -1,31 +1,26 @@
-using UnityEngine;
+癤퓎sing UnityEngine;
 
 public enum EnemyType { Boss, Jobmob }
 
-public class EnemyController : MonoBehaviour
+public class EnemyController : BattleCharacter
 {
-    [SerializeField] private CharacterStatsSO enemyStatsData;
+    [SerializeField] private EnemyType enemyType = EnemyType.Boss;
 
-    private float currentHp;
-    public bool isStunned = false;
+    public bool IsStunned { get; private set; }
+    public bool IsBoss => enemyType == EnemyType.Boss;
 
-    public float MaxHp => enemyStatsData != null ? enemyStatsData.maxHp : 100f;
-    public float CurrentHp => currentHp;
-    public float AttackPower => enemyStatsData != null ? enemyStatsData.attackPower : 15f;
-    public string EnemyName => enemyStatsData != null ? enemyStatsData.characterName : "Enemy";
-
-    public void Init()
+    public void OverrideStats(CharacterStatsSO data)
     {
-        if (enemyStatsData != null)
-        {
-            currentHp = enemyStatsData.maxHp;
-        }
-        isStunned = false;
+        if (data != null)
+            statsData = data;
     }
 
-    public void TakeDamage(float amount)
+    public override void Init()
     {
-        currentHp -= amount;
-        Debug.Log($"{EnemyName}이(가) {amount:F1} 피해를 입음 (남은 HP: {currentHp:F1}/{MaxHp})");
+        base.Init();
+        IsStunned = false;
     }
+
+    public void Stun() => IsStunned = true;
+    public void ClearStun() => IsStunned = false;
 }

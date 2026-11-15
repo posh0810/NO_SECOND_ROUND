@@ -1,7 +1,6 @@
-using System;
+Ôªøusing System;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 
 [Serializable]
@@ -18,7 +17,7 @@ public class NodeManager : MonoBehaviour
     private bool isInitialized = false;
 
     [Header("Line Renderer Settings")]
-    [SerializeField] private LineRenderer connectionLineRenderer; // ≥ÎµÂ ∞£ ø¨∞· º±¿ª ∫∏ø©¡Ÿ LineRenderer
+    [SerializeField] private LineRenderer connectionLineRenderer;
 
     [Header("Settings")]
     [SerializeField] private GameObject battleNode;
@@ -28,7 +27,7 @@ public class NodeManager : MonoBehaviour
     [SerializeField] private FloorNodeSet[] floorNodeSets;
 
     [Header("Runtime")]
-    [SerializeField] private NodeUI currentNode; // «ˆ¿Á º±≈√µ»(≈¨∏Øµ») ≥ÎµÂ
+    [SerializeField] private NodeUI currentNode;
 
     [Header("Debug")]
     [SerializeField] private bool update = false;
@@ -41,9 +40,8 @@ public class NodeManager : MonoBehaviour
 
     private void Start()
     {
-        
         if (connectionLineRenderer != null)
-            connectionLineRenderer.enabled = false; // Ω√¿€«“ ∂ß¥¬ º± º˚±‚±‚
+            connectionLineRenderer.enabled = false;
 
         NodeInit();
 
@@ -65,9 +63,7 @@ public class NodeManager : MonoBehaviour
                 NodeData data = randomNodeDatas[i];
                 NodeUI nodeUI = randomNode[i].GetComponent<NodeUI>();
                 if (data != null)
-                {
                     nodeUI.Init(data);
-                }
             }
         }
     }
@@ -90,18 +86,13 @@ public class NodeManager : MonoBehaviour
         battleNodeUI.Init(floorNodeSets[GameManager.Instance.roundNumber - 1].battleNodeData);
     }
 
-    // --- ≈¨∏Ø ªÛ»£¿€øÎ ∞¸∑√ ---
-
-    // NodeUIø°º≠ ≈¨∏Øµ«æ˙¿ª ∂ß »£√‚«œ¥¬ ∏ﬁº≠µÂ
     public void OnNodeClicked(NodeUI clickedNode)
     {
-        // 1. √≥¿Ω ≥ÎµÂ∏¶ ≈¨∏Ø«ﬂ¿ª ∂ß (√‚πﬂ¡ˆ º±≈√)
         if (currentNode == null)
         {
             currentNode = clickedNode;
-            Debug.Log($"√‚πﬂ¡ˆ ≥ÎµÂ º±≈√µ : {clickedNode.name}");
+            Debug.Log($"Ï≤´ Î≤àÏß∏ ÎÖ∏Îìú ÏÑ†ÌÉùÎê®: {clickedNode.name}");
 
-            // º±≈√«— ≥ÎµÂø°º≠∫Œ≈Õ º±¿ª ∫∏ø©¡÷∞Ì ΩÕ¥Ÿ∏È »∞º∫»≠
             if (connectionLineRenderer != null)
             {
                 connectionLineRenderer.enabled = true;
@@ -110,39 +101,27 @@ public class NodeManager : MonoBehaviour
                 connectionLineRenderer.SetPosition(1, currentNode.transform.position);
             }
         }
-        // 2. ¿ÃπÃ ≥ÎµÂ∞° º±≈√µ» ªÛ≈¬ø°º≠ ¥Ÿ∏• ≥ÎµÂ∏¶ ≈¨∏Ø«ﬂ¿ª ∂ß (∏Ò¿˚¡ˆ º±≈√)
         else
         {
-            // ∞∞¿∫ ≥ÎµÂ∏¶ ∂« ¥©∏£∏È º±≈√ √Îº“
             if (currentNode == clickedNode)
             {
                 CancelSelection();
-                Debug.Log("≥ÎµÂ º±≈√ √Îº“µ ");
+                Debug.Log("ÎÖ∏Îìú ÏÑ†ÌÉù Ï∑®ÏÜåÎê®");
                 return;
             }
 
-            // ¿Ãµø ∞°¥…«— ¿Ø»ø«— ≥ÎµÂ¿Œ¡ˆ ∞ÀªÁ
             if (IsValidMove(currentNode, clickedNode))
-            {
                 ExecuteMoveToNode(clickedNode);
-            }
             else
-            {
-                Debug.LogWarning($"¿Ãµø«“ ºˆ æ¯¥¬ ∞Ê∑Œ¿‘¥œ¥Ÿ: {currentNode.name} -> {clickedNode.name}");
-                // ¥Ÿ∏• ≥ÎµÂ∑Œ πŸ∑Œ √‚πﬂ¡ˆ∏¶ ∫Ø∞Ê«œ∞Ì ΩÕ¥Ÿ∏È æ∆∑° ¡÷ºÆ «ÿ¡¶
-                // currentNode = clickedNode;
-            }
+                Debug.LogWarning($"Ïù¥ÎèôÌï† Ïàò ÏóÜÎäî ÎÖ∏ÎìúÏûÖÎãàÎã§: {currentNode.name} -> {clickedNode.name}");
         }
     }
 
-    // º±≈√ √Îº“ π◊ º± º˚±‚±‚
     public void CancelSelection()
     {
-        currentNode = null;
+        //currentNode = null;
         if (connectionLineRenderer != null)
-        {
             connectionLineRenderer.enabled = false;
-        }
     }
 
     public bool IsValidMove(NodeUI fromNode, NodeUI targetNode)
@@ -153,17 +132,21 @@ public class NodeManager : MonoBehaviour
 
     public void ExecuteMoveToNode(NodeUI targetNode)
     {
-        Debug.Log($"¿Ãµø º∫∞¯! ¥ÎªÛ: {targetNode.nodeData.nodeName}");
+        Debug.Log($"ÎÖ∏Îìú Ïù¥Îèô: {targetNode.nodeData.nodeName} ({targetNode.nodeData.nodeType})");
+        GameManager.Instance.nodeHistory.Add(targetNode.nodeData.nodeID);
 
         switch (targetNode.nodeData.nodeType)
         {
             case NodeType.SceneNode:
                 SceneManager.LoadScene(targetNode.nodeData.nodeName);
                 break;
-            case NodeType.EffectNode:
-                // »ø∞˙ √≥∏Æ ∑Œ¡˜
+            case NodeType.BattleNode:
+                if (targetNode.nodeData is BattleNodeData battleData && GameManager.Instance != null)
+                    GameManager.Instance.pendingEnemy = battleData.enemyData;
+                SceneManager.LoadScene("BattleScene");
                 break;
-            default:
+            case NodeType.EffectNode:
+                // Ìö®Í≥º Ï≤òÎ¶¨ ÏòàÏ†ï
                 break;
         }
 

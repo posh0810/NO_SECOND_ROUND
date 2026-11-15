@@ -9,6 +9,7 @@ public class NodeUI : MonoBehaviour, IPointerClickHandler
     public NodeData nodeData;
 
     [Header("Settings")]
+    public int nodeIndex;
     public List<NodeUI> connectedNodes = new List<NodeUI>();
 
     [Header("UI Components")]

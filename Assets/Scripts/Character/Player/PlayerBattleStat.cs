@@ -1,41 +1,30 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 
-public class PlayerBattleStat : MonoBehaviour
+public class PlayerBattleStat : BattleCharacter
 {
-    [Header("=== ½ºÅÈ µ¥ÀÌÅÍ (ScriptableObject) ===")]
-    [SerializeField] private CharacterStatsSO statsData;
-
-    [Header("=== ·±Å¸ÀÓ º¯¼ö ===")]
-    private float currentHp;
-    private float shield = 0f;
-
-    [Header("=== ÀÚ¿ø ===")]
+    [Header("=== ìì› ===")]
     public int maxAp = 3;
     public int currentAp = 3;
     public int maxSp = 5;
     public int currentSp = 0;
 
-    [Header("=== ¹öÇÁ ¹× »óÅÂ ÀÌ»ó ===")]
+    [Header("=== í„´ ì¤‘ ë²„í”„ ìƒíƒœ ===")]
     public bool isGuarding = false;
     public bool isEvasion = false;
     public bool isCounter = false;
     public bool hasStraightBuff = false;
 
-    public float MaxHp => statsData != null ? statsData.maxHp : 100f;
-    public float CurrentHp => currentHp;
-    public float AttackPower => statsData != null ? statsData.attackPower : 20f;
-    public float DefensePower => statsData != null ? statsData.defensePower : 10f;
+    private float shield = 0f;
     public float Shield => shield;
 
-    public void Init()
+    public override void Init()
     {
-        currentHp = statsData.maxHp;
+        base.Init();
         currentAp = maxAp;
         currentSp = 0;
-        ResetTurnBuffs();
         shield = 0f;
+        ResetTurnBuffs();
     }
-
 
     public void ResetTurnBuffs()
     {
@@ -49,30 +38,21 @@ public class PlayerBattleStat : MonoBehaviour
         hasStraightBuff = false;
     }
 
-    public void AddShield(float amount)
-    {
-        shield += amount;
-    }
-
-    public void Heal(float amount)
-    {
-        currentHp = Mathf.Min(MaxHp, currentHp + amount);
-    }
+    public void AddShield(float amount) => shield += amount;
 
     public void AddSp(int amount)
     {
         currentSp = Mathf.Min(maxSp, currentSp + amount);
         if (currentSp >= maxSp)
-        {
-            Debug.Log("<color=magenta>¡Ú SP 5 µµ´Ş! ±Ã±Ø±â Ä«µå Áö±Ş ´ë±â ¡Ú</color>");
-        }
+            Debug.Log("<color=magenta>SP 5 ì¶©ì „! ê¶ê·¹ê¸° ì¹´ë“œ ì‚¬ìš© ê°€ëŠ¥ ìƒíƒœ</color>");
     }
 
+    // í”Œë ˆì´ì–´ ì „ìš© TakeDamage: íšŒí”¼/ì¹´ìš´í„°/ê°€ë“œ/ì‹¤ë“œ ë¡œì§ í¬í•¨
     public void TakeDamage(float rawDamage, bool isBoss, BattleManager battleManager)
     {
         if (isEvasion && Random.value < 0.90f)
         {
-            Debug.Log("<color=green>ÇÃ·¹ÀÌ¾î°¡ °ø°İÀ» È¸ÇÇÇß½À´Ï´Ù!</color>");
+            Debug.Log("<color=green>í”Œë ˆì´ì–´ê°€ ê³µê²©ì„ íšŒí”¼í–ˆìŠµë‹ˆë‹¤!</color>");
             return;
         }
 
@@ -80,27 +60,18 @@ public class PlayerBattleStat : MonoBehaviour
         {
             float reflectRate = isBoss ? 0.50f : 0.80f;
             float reflectDamage = rawDamage * reflectRate;
-            //battleManager.DamageBoss(reflectDamage);
-            Debug.Log($"<color=yellow>Ä«¿îÅÍ ¹ßµ¿! {reflectDamage:F1} ¹İ»ç!</color>");
+            Debug.Log($"<color=yellow>ì¹´ìš´í„° ë°œë™! {reflectDamage:F1} ë°˜ì‚¬!</color>");
         }
 
         float finalDamage = isGuarding ? rawDamage * 0.20f : rawDamage;
 
         if (shield > 0)
         {
-            if (shield >= finalDamage)
-            {
-                shield -= finalDamage;
-                finalDamage = 0;
-            }
-            else
-            {
-                finalDamage -= shield;
-                shield = 0;
-            }
+            if (shield >= finalDamage) { shield -= finalDamage; finalDamage = 0; }
+            else { finalDamage -= shield; shield = 0; }
         }
 
-        currentHp -= finalDamage;
-        Debug.Log($"<color=red>ÇÃ·¹ÀÌ¾î ÇÇ°İ! {finalDamage:F1} ÇÇÇØ (³²Àº HP: {currentHp:F1}/{MaxHp})</color>");
+        currentHp = Mathf.Max(0f, currentHp - finalDamage);
+        Debug.Log($"<color=red>í”Œë ˆì´ì–´ í”¼ê²©! {finalDamage:F1} í”¼í•´ (ë‚¨ì€ HP: {currentHp:F1}/{MaxHp})</color>");
     }
 }

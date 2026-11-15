@@ -443,6 +443,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NodeUI
   nodeData: {fileID: 11400000, guid: b0167a88c5eed18418e6d2da16ccf39c, type: 2}
+  nodeIndex: 2
   connectedNodes:
   - {fileID: 1410214339}
 --- !u!114 &165597809
@@ -542,8 +543,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "STR\t15"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 6e81570f1335c81489e2368911e6fe3e, type: 2}
-  m_sharedMaterial: {fileID: 9153944074411844292, guid: 6e81570f1335c81489e2368911e6fe3e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -928,6 +929,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NodeUI
   nodeData: {fileID: 11400000, guid: b0167a88c5eed18418e6d2da16ccf39c, type: 2}
+  nodeIndex: 1
   connectedNodes:
   - {fileID: 1410214339}
 --- !u!114 &906272921
@@ -1154,6 +1156,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NodeUI
   nodeData: {fileID: 11400000, guid: b0167a88c5eed18418e6d2da16ccf39c, type: 2}
+  nodeIndex: 5
   connectedNodes:
   - {fileID: 1193091494}
 --- !u!114 &1114742688
@@ -1264,6 +1267,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NodeUI
   nodeData: {fileID: 11400000, guid: b0167a88c5eed18418e6d2da16ccf39c, type: 2}
+  nodeIndex: 6
   connectedNodes: []
 --- !u!114 &1193091495
 MonoBehaviour:
@@ -1429,6 +1433,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NodeUI
   nodeData: {fileID: 11400000, guid: b0167a88c5eed18418e6d2da16ccf39c, type: 2}
+  nodeIndex: 3
   connectedNodes:
   - {fileID: 1738266251}
   - {fileID: 1114742687}
@@ -1546,6 +1551,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   roundNumber: 1
+  pendingEnemy: {fileID: 0}
+  nodeHistory: 
 --- !u!1 &1610764129
 GameObject:
   m_ObjectHideFlags: 0
@@ -1782,8 +1789,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Lv.1
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 6e81570f1335c81489e2368911e6fe3e, type: 2}
-  m_sharedMaterial: {fileID: 9153944074411844292, guid: 6e81570f1335c81489e2368911e6fe3e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2114,8 +2121,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "DEF\t20"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 6e81570f1335c81489e2368911e6fe3e, type: 2}
-  m_sharedMaterial: {fileID: 9153944074411844292, guid: 6e81570f1335c81489e2368911e6fe3e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2243,6 +2250,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NodeUI
   nodeData: {fileID: 11400000, guid: b0167a88c5eed18418e6d2da16ccf39c, type: 2}
+  nodeIndex: 4
   connectedNodes:
   - {fileID: 1193091494}
 --- !u!114 &1738266252
@@ -2372,6 +2380,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NodeUI
   nodeData: {fileID: 11400000, guid: b0167a88c5eed18418e6d2da16ccf39c, type: 2}
+  nodeIndex: 0
   connectedNodes:
   - {fileID: 906272920}
   - {fileID: 165597808}
