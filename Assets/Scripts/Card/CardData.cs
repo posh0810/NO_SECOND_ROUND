@@ -1,27 +1,28 @@
 using UnityEngine;
 
-public enum CardType { Attack, Defense, Skill, Ultimate }
-public enum SkillEffectType { None, Jab, Tackle, HighKick, Straight, Guard, Ultimate }
+public enum CardType
+{
+    Aikido,
+    Boxing,
+    Instinct,
+}
 
 [CreateAssetMenu(fileName = "CardData", menuName = "Scriptable Objects/CardData")]
 public class CardData : ScriptableObject
 {
     public string cardName;
+    [TextArea(2, 4)]
+    public string description;
     public CardType cardType;
-    public SkillEffectType effectType;
     public int apCost;
-    public float value;
+    public CardEffectSO[] effects;
+    [Header("Card Art")]
+    public Sprite cardArt;
 
     public void Use(BattleManager bm, PlayerBattleStat player)
     {
-        switch (effectType)
-        {
-            case SkillEffectType.Jab:      bm.DamageBoss(value); break;
-            case SkillEffectType.Tackle:   bm.DamageBoss(value); break;
-            case SkillEffectType.HighKick: bm.DamageBoss(value); break;
-            case SkillEffectType.Straight: bm.DamageBoss(value); player.hasStraightBuff = true; break;
-            case SkillEffectType.Guard:    player.isGuarding = true; break;
-            case SkillEffectType.Ultimate: bm.StunBoss(); bm.DamageBoss(value); break;
-        }
+        Debug.Log($"Ä«µå »ç¿ëµÊ: {cardName}");
+        foreach (var effect in effects)
+            effect?.Apply(bm, player);
     }
 }

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e123074617687c048ac75dd11ee4e6dc, type: 3}
+  m_Name: Card_Instinct_Timing
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: "\uB9AC\uB4EC \uB9DE\uCD94\uAE30"
+  description: "\uBC1B\uB294 \uD53C\uD574 80% \uAC10\uC18C\n\uC0AC\uC6A9\uD6C4 \uBC29\uC5B4
+    \uC0C1\uD0DC\uAC00 \uB41C\uB2E4.\n\uBC29\uC5B4 \uC0C1\uD0DC\uB294 \uD53C\uACA9
+    \uD6C4 \uB610\uB294 1\uD134\uC774 \n\uC9C0\uB098\uBA74 \uD480\uB9AC\uBA70, \uC774
+    \uC0C1\uD0DC\uC5D0\uC11C\uB3C4 \n\uB2E4\uB978 \uCE74\uB4DC\uB97C \uC0AC\uC6A9
+    \uAC00\uB2A5\uD558\uB2E4"
+  cardType: 2
+  apCost: 0
+  effects:
+  - {fileID: 11400000, guid: 801cc28b7980ff74da55534ea450383a, type: 2}
+  cardArt: {fileID: 3437886392924188459, guid: 0e6683135afe3d3428a7b6b72a36ed52, type: 3}

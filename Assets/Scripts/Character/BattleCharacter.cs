@@ -7,7 +7,7 @@ public abstract class BattleCharacter : MonoBehaviour
     [FormerlySerializedAs("enemyStatsData")]
     [SerializeField] protected CharacterStatsSO statsData;
 
-    protected float currentHp;
+    [SerializeField] protected float currentHp;
 
     public float MaxHp => statsData != null ? statsData.maxHp : 100f;
     public float CurrentHp => currentHp;

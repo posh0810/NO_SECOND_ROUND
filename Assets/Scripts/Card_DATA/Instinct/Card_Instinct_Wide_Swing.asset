@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e123074617687c048ac75dd11ee4e6dc, type: 3}
+  m_Name: Card_Instinct_Wide_Swing
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: "\uD06C\uAC8C \uD718\uB450\uB974\uAE30"
+  description: "\uAC15\uB825\uD55C \uC624\uB978\uC190 \uACF5\uACA9\uC744 \uB0A0\uB9B0\uB2E4.
+    \n\uD50C\uB808\uC774\uC5B4 \uACF5\uACA9\uB825\uC758 105% \uC758 \uACF5\uACA9\uB825\uC744
+    \uC900\uB2E4."
+  cardType: 2
+  apCost: 0
+  effects:
+  - {fileID: 11400000, guid: 0dfca8484b1a9d447af1bb8b150786a9, type: 2}
+  cardArt: {fileID: 6644548114933513880, guid: 540ce42b8ee9a574085a7de03d2fa8a1, type: 3}

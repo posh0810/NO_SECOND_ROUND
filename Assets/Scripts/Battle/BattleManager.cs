@@ -37,6 +37,7 @@ public class BattleManager : MonoBehaviour
         }
         enemy.Init();
         player.Init();
+        CardHandManager.Instance?.InitDeck();
         StartPlayerTurn();
     }
 
@@ -76,6 +77,8 @@ public class BattleManager : MonoBehaviour
         if (currentState != BattleState.PlayerTurn) return;
 
         player.ResetEndOfTurnBuffs();
+        player.TickSkillBuffs();
+        enemy.TickDebuffs();
         StartCoroutine(EnemyTurnRoutine());
     }
 
@@ -85,7 +88,13 @@ public class BattleManager : MonoBehaviour
         currentState = BattleState.EnemyTurn;
         yield return new WaitForSeconds(0.5f);
 
-        if (enemy.IsStunned)
+        enemy.TickBleed();
+
+        if (enemy.CurrentHp <= 0)
+        {
+            // 출혈로 사망 — 공격 없이 정산으로
+        }
+        else if (enemy.IsStunned)
         {
             Debug.Log($"<color=yellow>{enemy.CharacterName} 기절! 턴 스킵</color>");
             enemy.ClearStun();
@@ -122,14 +131,22 @@ public class BattleManager : MonoBehaviour
         }
     }
 
-    public void DamageBoss(float amount)
+    public void DamageBoss(float amount) => AttackBoss(amount);
+
+    // 보스 공격. 명중 시 true. trueDamage면 방어력 무시
+    public bool AttackBoss(float amount, float ignoreDefensePercent = 0f, bool trueDamage = false, bool rollHit = true)
     {
-        if (!RollHit())
+        if (rollHit && !RollHit())
         {
             Debug.Log("<color=grey>플레이어 공격 빗나감!</color>");
-            return;
+            return false;
         }
-        enemy.TakeDamage(amount);
+        float dmg = trueDamage ? amount : enemy.ApplyDefense(amount, ignoreDefensePercent);
+        enemy.TakeDamage(dmg);
+        return true;
     }
+
+    public void BleedBoss(float damagePerTurn, int turns) => enemy.ApplyBleed(damagePerTurn, turns);
+    public void DefenseDownBoss(float percent, int turns) => enemy.ApplyDefenseDown(percent, turns);
     public void StunBoss() => enemy.Stun();
 }
