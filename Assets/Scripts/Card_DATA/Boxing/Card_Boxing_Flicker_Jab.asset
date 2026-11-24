@@ -19,8 +19,12 @@ MonoBehaviour:
     \uD6C4 2\uD134\uAC04 \uC808\uD638\uC758 \uAE30\uD68C \uC2A4\uD0AC \n\uB370\uBBF8\uC9C0\uB97C
     10% \uAC15\uD654\uD55C\uB2E4."
   cardType: 1
-  apCost: 0
+  category: 1
+  apCost: 1
   effects:
   - {fileID: 11400000, guid: db73901ab04fea342b3d42a8a4cb7c00, type: 2}
   - {fileID: 11400000, guid: 389c03dbf5080864ea0eaae2979aee5c, type: 2}
   cardArt: {fileID: 5413099856902741583, guid: 64de8bec98c25ab49bcdf699b0e53330, type: 3}
+  cardArtActive: {fileID: 0}
+  excludeFromDeck: 0
+  playerAnim: 1

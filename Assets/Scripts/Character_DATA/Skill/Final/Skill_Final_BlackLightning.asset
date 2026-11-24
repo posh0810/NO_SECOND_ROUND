@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4ce37614afd57147b60bb14e12fe029, type: 3}
+  m_Name: Skill_Final_BlackLightning
+  m_EditorClassIdentifier: Assembly-CSharp::BossSkillSO
+  skillName: "\uAC80\uC740 \uB099\uB8B0"
+  description: "\uAC70\uB300\uD55C \uAC80\uC740 \uB099\uB8B0\uB97C \uB5A8\uAD88 \uD070
+    \uB370\uBBF8\uC9C0. \uB099\uB8B0 \uD45C\uC2DD\uC774 \uC788\uC73C\uBA74 \uAC10\uC804\uC2DC\uD0A4\uACE0
+    \uD55C \uBC88 \uB354 \uACF5\uACA9\uD55C\uB2E4."
+  skillType: 0
+  phase: 0
+  damagePercent: 1.2
+  hitCount: 1
+  ignoreDefensePercent: 0
+  instantKill: 0
+  extraHitsIfTargetHas: 6
+  extraHits: 1
+  extraHitPerSummonOf: {fileID: 0}
+  scaleWithMinionCount: 0
+  statusEffects: []
+  summonData: {fileID: 0}
+  summonCount: 0
+  summonMaxCount: 0
+  summonDurationTurns: 0
+  summonIsClone: 0
+  summonAliveDamageBonus: 0
+  onSummonDestroyed: []
+  switchToPhase: 0
+  counterStance: 0
+  healIfNotHit: 0
+  chargeTurns: 0
+  chargeBreakHpPercent: 0.1
+  selfDefeatAfterTurns: 0
+  oncePerBattle: 0
+  condition: 0
+  conditionValue: 0
+  conditionStatus: 0
+  requiredSkill: {fileID: 0}
+  requiredSummonCount: 0
+  fasterIfTargetHas: 0
+  selectionWeight: 10
+  cooldownTurns: 0
+  motion: {fileID: 0}

@@ -13,13 +13,17 @@ MonoBehaviour:
   m_Name: Card_Boxing_Timing
   m_EditorClassIdentifier: Assembly-CSharp::CardData
   cardName: "\uB9AC\uB4EC \uB9DE\uCD94\uAE30"
-  description: "\uBC1B\uB294 \uD53C\uD574 80% \uAC10\uC18C\n\uC0AC\uC6A9\uD6C4 \uBC29\uC5B4
-    \uC0C1\uD0DC\uAC00 \uB41C\uB2E4.\n\uBC29\uC5B4 \uC0C1\uD0DC\uB294 \uD53C\uACA9
-    \uD6C4 \uB610\uB294 1\uD134\uC774 \n\uC9C0\uB098\uBA74 \uD480\uB9AC\uBA70, \uC774
-    \uC0C1\uD0DC\uC5D0\uC11C\uB3C4 \n\uB2E4\uB978 \uCE74\uB4DC\uB97C \uC0AC\uC6A9
-    \uAC00\uB2A5\uD558\uB2E4"
+  description: "\uCE74\uC6B4\uD130 \uC0C1\uD0DC\uAC00 \uB41C\uB2E4.\n\uC0C1\uB300
+    \uACF5\uACA9 \uD53C\uD574\uC758 80%\uB97C \uBC18\uC0AC\uD55C\uB2E4(\uBCF4\uC2A4\uB294
+    50%).\n\uC774\uB54C \uC0C1\uB300 \uACF5\uACA9\uC740 \uBE57\uB098\uAC00\uC9C0
+    \uC54A\uC73C\uBA70\n\uD53C\uACA9 \uD6C4 \uB610\uB294 1\uD134\uC774 \uC9C0\uB098\uBA74
+    \uD480\uB9B0\uB2E4."
   cardType: 1
-  apCost: 0
+  category: 3
+  apCost: 1
   effects:
-  - {fileID: 11400000, guid: 801cc28b7980ff74da55534ea450383a, type: 2}
+  - {fileID: 11400000, guid: 7415499e2d0cf6e4dba4a892a0751b1d, type: 2}
   cardArt: {fileID: 8615093314416566078, guid: cbb3b1ccec8ed2b43817d7123813c5c2, type: 3}
+  cardArtActive: {fileID: 0}
+  excludeFromDeck: 0
+  playerAnim: 5

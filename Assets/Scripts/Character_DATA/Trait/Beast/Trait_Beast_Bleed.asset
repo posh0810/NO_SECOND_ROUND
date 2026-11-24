@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6182696d20ff6d942a841f0a38c5782e, type: 3}
+  m_Name: Trait_Beast_Bleed
+  m_EditorClassIdentifier: Assembly-CSharp::BossTraitSO
+  traitName: "\uCD9C\uD608"
+  description: "\uAD34\uBB3C \uC804\uC6A9 \uD328\uC2DC\uBE0C. \uCCB4\uB825 \uBE44\uB840
+    \uB370\uBBF8\uC9C0. \uC911\uCCA9\uB418\uC9C0 \uC54A\uC73C\uBA70 \uD50C\uB808\uC774\uC5B4
+    \uD134 \uC885\uB8CC \uC2DC \uB370\uBBF8\uC9C0\uAC00 \uB4E4\uC5B4\uC628\uB2E4."
+  trigger: 0
+  conditionValue: 0
+  damageBonus: 0
+  defenseBonus: 0
+  damageTakenBonus: 0
+  maxHpBonus: 0
+  healPercent: 0
+  actsFirst: 0
+  blocksStatus: 0
+  minionsTakeDamage: 0
+  playerHealReduction: 0
+  lifeSteal: 0
+  statusEffects:
+  - type: 3
+    target: 0
+    chance: 1
+    turns: 2
+    value: 0.04
+    stackable: 0

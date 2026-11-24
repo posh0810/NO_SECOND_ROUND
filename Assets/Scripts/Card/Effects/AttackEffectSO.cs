@@ -21,14 +21,18 @@ public class AttackEffectSO : CardEffectSO
     [Header("출혈 (마지막 타 적중 시)")]
     [Range(0f, 1f)] public float lastHitBleedChance = 0f;
     public int bleedTurns = 1;
-    [Tooltip("출혈 1턴당 데미지 = 플레이어 공격력 × 이 값")]
-    public float bleedAttackPercent = 0.3f;
+    [Tooltip("출혈 1턴당 데미지 = 플레이어 공격력 × 이 값 (0이면 아래 비율 사용)")]
+    public float bleedAttackPercent = 0f;
+    [Tooltip("출혈 1턴당 데미지 = 대상 최대 체력 × 이 값 (문서 기준 4%)")]
+    public float bleedTargetMaxHpPercent = 0.04f;
 
     public override void Apply(BattleManager bm, PlayerBattleStat player)
     {
         float bonus = player.GetSkillBonus(skill);
-        float perHit = player.AttackPower * attackPercent * (1f + bonus);
+        float upgrade = bm.CurrentCardDamageBonus;
+        float perHit = player.AttackPower * attackPercent * (1f + bonus + upgrade);
         if (bonus > 0f) Debug.Log($"<color=orange>{skill} 강화 +{bonus * 100f:F0}%</color>");
+        if (upgrade > 0f) Debug.Log($"<color=orange>카드 강화 +{upgrade * 100f:F0}%</color>");
 
         for (int i = 0; i < hitCount; i++)
         {
@@ -39,7 +43,13 @@ public class AttackEffectSO : CardEffectSO
                 bm.AttackBoss(bm.BossHp * targetHpTrueDamagePercent, trueDamage: true, rollHit: false);
 
             if (i == hitCount - 1 && lastHitBleedChance > 0f && Random.value < lastHitBleedChance)
-                bm.BleedBoss(player.AttackPower * bleedAttackPercent, bleedTurns);
+            {
+                var target = bm.CurrentTarget;
+                float bleed = bleedAttackPercent > 0f
+                    ? player.AttackPower * bleedAttackPercent
+                    : (target ? target.MaxHp * bleedTargetMaxHpPercent : 0f);
+                bm.BleedBoss(bleed, bleedTurns);
+            }
         }
     }
 }

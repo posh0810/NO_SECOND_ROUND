@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1df4a1317ac9446bf38b9e6588e7a6, type: 3}
+  m_Name: Boss_Beast
+  m_EditorClassIdentifier: Assembly-CSharp::BossDataSO
+  characterName: "\uC778\uC678"
+  maxHp: 400
+  attackPower: 22
+  defensePower: 10
+  bossTitle: "\uC778\uC678 \uBCF4\uC2A4"
+  personality: "\uC9D0\uC2B9\uC73C\uB85C \uBCC0\uD558\uC5EC \uB9E4\uC11C\uC6B4 \uACF5\uACA9\uC744
+    \uD558\uC9C0\uB9CC, \uB2A5\uB825\uACFC \uB2E4\uB974\uAC8C \uC18C\uC2EC\uD558\uACE0
+    \uC2F8\uC6C0\uC744 \uC2EB\uC5B4\uD55C\uB2E4."
+  traits:
+  - {fileID: 11400000, guid: c183901a942951c4baf72875ad054a66, type: 2}
+  skills:
+  - {fileID: 11400000, guid: f4ca1aaa6273aff4ba592547ea5bab45, type: 2}
+  - {fileID: 11400000, guid: cdd87bfb9ff2dfc40b0960dac6ade1c5, type: 2}
+  - {fileID: 11400000, guid: a1cd156e13a6d3f4d9ec4bcdaeeaa631, type: 2}
+  - {fileID: 11400000, guid: a11c2db2b4506ed4c844d70d8476be85, type: 2}
+  - {fileID: 11400000, guid: 2a64f4efe914f3e4b808019b9f10c44b, type: 2}
+  - {fileID: 11400000, guid: c3b22d6975c6b8843bd3e82a4b20df6d, type: 2}
+  - {fileID: 11400000, guid: 45d87c77688a1ec4fb2c061e9dec12c2, type: 2}
+  - {fileID: 11400000, guid: 8a262d798834b72448db2bc37b4898ce, type: 2}
+  - {fileID: 11400000, guid: b8ebaa73c9190ff438d4dda4e9782785, type: 2}
+  - {fileID: 11400000, guid: f751e2e88116e3b458a48243ea668061, type: 2}
+  - {fileID: 11400000, guid: 4a6e2a67785118149b687150be8eed1a, type: 2}
+  - {fileID: 11400000, guid: d580f5baba0979b4cb57aee3f0416f32, type: 2}
+  companions: []
+  minion: {fileID: 11400000, guid: 4ed36c9e55d953c4eb9da0e221dda1e8, type: 2}
+  goldReward: 1200
+  enhanceStoneReward: 1
+  levelReward: 5
+  isFinalBoss: 0

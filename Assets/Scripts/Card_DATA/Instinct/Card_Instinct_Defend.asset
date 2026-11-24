@@ -19,7 +19,11 @@ MonoBehaviour:
     \uC0C1\uD0DC\uC5D0\uC11C\uB3C4 \n\uB2E4\uB978 \uCE74\uB4DC\uB97C \uC0AC\uC6A9
     \uAC00\uB2A5\uD558\uB2E4"
   cardType: 2
+  category: 2
   apCost: 0
   effects:
   - {fileID: 11400000, guid: 801cc28b7980ff74da55534ea450383a, type: 2}
   cardArt: {fileID: -2784482239901434207, guid: d7ec8b4cf1f692d498e9b1d4ea5f7ee4, type: 3}
+  cardArtActive: {fileID: 0}
+  excludeFromDeck: 0
+  playerAnim: 5

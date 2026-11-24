@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4ce37614afd57147b60bb14e12fe029, type: 3}
+  m_Name: Skill_Cat_FrozenBlossom
+  m_EditorClassIdentifier: Assembly-CSharp::BossSkillSO
+  skillName: "\uBE59\uD654\uB9CC\uAC1C"
+  description: "\uC5BC\uC74C\uAF43\uC744 \uC18C\uD658\uD55C\uB2E4(5\uD134 \uC9C0\uC18D).
+    \uC5B8\uB2C8\uC5D0\uAC8C \uB370\uBBF8\uC9C0 \uBC84\uD504 20%.\n\uAF43\uC774 \uD30C\uAD34\uB418\uBA74
+    \uD50C\uB808\uC774\uC5B4 \uCCB4\uB825 20% \uD68C\uBCF5, \uB3D9\uC0DD\uC5D0\uAC8C
+    \uCCB4\uB825 5% \uBE44\uB840 \uB370\uBBF8\uC9C0.\n\uAF43 \uC2A4\uD0EF: \uCCB4\uB825
+    20 / \uBC29\uC5B4\uB825 5"
+  skillType: 6
+  phase: 0
+  damagePercent: 0
+  hitCount: 1
+  ignoreDefensePercent: 0
+  instantKill: 0
+  extraHitsIfTargetHas: 0
+  extraHits: 0
+  extraHitPerSummonOf: {fileID: 0}
+  scaleWithMinionCount: 0
+  statusEffects:
+  - type: 10
+    target: 2
+    chance: 1
+    turns: 5
+    value: 0.2
+    stackable: 0
+  summonData: {fileID: 11400000, guid: 8a012183708ad51439f810cec77907f9, type: 2}
+  summonCount: 1
+  summonMaxCount: 0
+  summonDurationTurns: 5
+  summonIsClone: 0
+  summonAliveDamageBonus: 0
+  onSummonDestroyed:
+  - type: 13
+    target: 0
+    chance: 1
+    turns: 0
+    value: 0.2
+    stackable: 0
+  - type: 17
+    target: 1
+    chance: 1
+    turns: 0
+    value: 0.05
+    stackable: 0
+  switchToPhase: 0
+  counterStance: 0
+  healIfNotHit: 0
+  chargeTurns: 0
+  chargeBreakHpPercent: 0.1
+  selfDefeatAfterTurns: 0
+  oncePerBattle: 0
+  condition: 0
+  conditionValue: 0
+  conditionStatus: 0
+  requiredSkill: {fileID: 0}
+  requiredSummonCount: 0
+  fasterIfTargetHas: 0
+  selectionWeight: 5
+  cooldownTurns: 0
+  motion: {fileID: 0}

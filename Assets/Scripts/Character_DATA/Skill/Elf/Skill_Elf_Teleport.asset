@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4ce37614afd57147b60bb14e12fe029, type: 3}
+  m_Name: Skill_Elf_Teleport
+  m_EditorClassIdentifier: Assembly-CSharp::BossSkillSO
+  skillName: "\uC21C\uAC04\uC774\uB3D9"
+  description: "\uCE74\uC6B4\uD130 \uAE30\uC220. \uD50C\uB808\uC774\uC5B4\uAC00 \uACF5\uACA9\uD558\uBA74
+    \uC21C\uC2DD\uAC04\uC5D0 \uB4A4\uB85C \uC774\uB3D9\uD574 \uBE5B\uC758 \uAC80\uC73C\uB85C
+    \uCC0C\uB978\uB2E4. \uD50C\uB808\uC774\uC5B4\uB294 \uD654\uC0C1, \uCD9C\uD608,
+    \uBC29\uC5B4\uB825 \uAC10\uC18C(15%)\uB97C \uB3D9\uC2DC\uC5D0 \uC5BB\uB294\uB2E4.
+    \uBD84\uC2E0\uC774 \uC788\uC73C\uBA74 \uCD94\uAC00\uD0C0."
+  skillType: 5
+  phase: 0
+  damagePercent: 1
+  hitCount: 1
+  ignoreDefensePercent: 0
+  instantKill: 0
+  extraHitsIfTargetHas: 0
+  extraHits: 0
+  extraHitPerSummonOf: {fileID: 11400000, guid: f212bf02bd46d1d4d9434b244093cb18, type: 2}
+  scaleWithMinionCount: 0
+  statusEffects:
+  - type: 2
+    target: 0
+    chance: 1
+    turns: 2
+    value: 0.03
+    stackable: 0
+  - type: 3
+    target: 0
+    chance: 1
+    turns: 2
+    value: 0.04
+    stackable: 0
+  - type: 9
+    target: 0
+    chance: 1
+    turns: 2
+    value: 0.15
+    stackable: 0
+  summonData: {fileID: 0}
+  summonCount: 0
+  summonMaxCount: 0
+  summonDurationTurns: 0
+  summonIsClone: 0
+  summonAliveDamageBonus: 0
+  onSummonDestroyed: []
+  switchToPhase: 0
+  counterStance: 1
+  healIfNotHit: 0
+  chargeTurns: 0
+  chargeBreakHpPercent: 0.1
+  selfDefeatAfterTurns: 0
+  oncePerBattle: 0
+  condition: 0
+  conditionValue: 0
+  conditionStatus: 0
+  requiredSkill: {fileID: 0}
+  requiredSummonCount: 0
+  fasterIfTargetHas: 0
+  selectionWeight: 5
+  cooldownTurns: 2
+  motion: {fileID: 0}

@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4ce37614afd57147b60bb14e12fe029, type: 3}
+  m_Name: Skill_Beast_BlackHunger
+  m_EditorClassIdentifier: Assembly-CSharp::BossSkillSO
+  skillName: "\uD751\uC2DD"
+  description: "\uBA39\uC787\uAC10 \uD45C\uC2DD\uC774 \uC788\uACE0 \uCCB4\uB825 10%
+    \uC774\uD558\uC77C \uB54C \uC0AC\uC6A9. \uD06C\uAC8C \uC6B8\uBD80\uC9D6\uC73C\uBA70
+    \uAC15\uB825\uD55C \uACF5\uACA9\uC744 \uC554\uC2DC. \uC989\uC0AC\uB294 \uC544\uB2C8\uC9C0\uB9CC
+    \uD070 \uB370\uBBF8\uC9C0."
+  skillType: 8
+  phase: 2
+  damagePercent: 3
+  hitCount: 1
+  ignoreDefensePercent: 0
+  instantKill: 0
+  extraHitsIfTargetHas: 0
+  extraHits: 0
+  extraHitPerSummonOf: {fileID: 0}
+  scaleWithMinionCount: 0
+  statusEffects: []
+  summonData: {fileID: 0}
+  summonCount: 0
+  summonMaxCount: 0
+  summonDurationTurns: 0
+  summonIsClone: 0
+  summonAliveDamageBonus: 0
+  onSummonDestroyed: []
+  switchToPhase: 0
+  counterStance: 0
+  healIfNotHit: 0
+  chargeTurns: 0
+  chargeBreakHpPercent: 0.1
+  selfDefeatAfterTurns: 0
+  oncePerBattle: 0
+  condition: 1
+  conditionValue: 0.1
+  conditionStatus: 5
+  requiredSkill: {fileID: 0}
+  requiredSummonCount: 0
+  fasterIfTargetHas: 0
+  selectionWeight: 1
+  cooldownTurns: 3
+  motion: {fileID: 0}

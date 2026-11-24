@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4ce37614afd57147b60bb14e12fe029, type: 3}
+  m_Name: Skill_Final_LastEnd
+  m_EditorClassIdentifier: Assembly-CSharp::BossSkillSO
+  skillName: "\uCD5C\uD6C4\uC758 \uC885\uC5B8"
+  description: "\uBCF4\uC2A4 \uCCB4\uB825 10% \uC774\uD558\uC5D0\uC11C \uBC1C\uB3D9
+    \uAC00\uB2A5. 3\uD134\uAC04 \uBAA8\uB4E0 \uACF5\uACA9\uC774 \uAC15\uD654\uB418\uACE0,
+    3\uD134\uC774 \uC9C0\uB098\uBA74 \uC4F0\uB7EC\uC9C4\uB2E4."
+  skillType: 8
+  phase: 0
+  damagePercent: 0
+  hitCount: 1
+  ignoreDefensePercent: 0
+  instantKill: 0
+  extraHitsIfTargetHas: 0
+  extraHits: 0
+  extraHitPerSummonOf: {fileID: 0}
+  scaleWithMinionCount: 0
+  statusEffects:
+  - type: 10
+    target: 1
+    chance: 1
+    turns: 4
+    value: 0.5
+    stackable: 0
+  summonData: {fileID: 0}
+  summonCount: 0
+  summonMaxCount: 0
+  summonDurationTurns: 0
+  summonIsClone: 0
+  summonAliveDamageBonus: 0
+  onSummonDestroyed: []
+  switchToPhase: 0
+  counterStance: 0
+  healIfNotHit: 0
+  chargeTurns: 0
+  chargeBreakHpPercent: 0.1
+  selfDefeatAfterTurns: 3
+  oncePerBattle: 1
+  condition: 1
+  conditionValue: 0.1
+  conditionStatus: 0
+  requiredSkill: {fileID: 0}
+  requiredSummonCount: 0
+  fasterIfTargetHas: 0
+  selectionWeight: 1
+  cooldownTurns: 0
+  motion: {fileID: 0}

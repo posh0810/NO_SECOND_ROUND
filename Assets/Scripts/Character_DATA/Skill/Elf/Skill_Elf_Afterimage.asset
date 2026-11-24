@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4ce37614afd57147b60bb14e12fe029, type: 3}
+  m_Name: Skill_Elf_Afterimage
+  m_EditorClassIdentifier: Assembly-CSharp::BossSkillSO
+  skillName: "\uC794\uC0C1"
+  description: "\uBE5B\uC73C\uB85C \uB9CC\uB4E0 \uBD84\uC2E0 2\uBA85\uC744 \uC18C\uD658\uD55C\uB2E4.
+    \uBD84\uC2E0\uC740 \uBCF8\uCCB4\uB97C \uB54C\uB9AC\uC9C0 \uC54A\uC73C\uBA74 \uACC4\uC18D
+    \uC720\uC9C0\uB41C\uB2E4(\uBD84\uC2E0\uC740 \uD750\uB9BF\uD558\uAC8C, \uBCF8\uCCB4\uB294
+    \uC120\uBA85\uD558\uAC8C).\n\uBCF8\uCCB4 \uACF5\uACA9 \uC131\uACF5 \uC2DC \uBCF4\uC2A4\uAC00
+    \uD070 \uD53C\uD574\uB97C \uC785\uACE0 \uBD84\uC2E0\uC774 \uC0AC\uB77C\uC9C4\uB2E4."
+  skillType: 6
+  phase: 0
+  damagePercent: 0
+  hitCount: 1
+  ignoreDefensePercent: 0
+  instantKill: 0
+  extraHitsIfTargetHas: 0
+  extraHits: 0
+  extraHitPerSummonOf: {fileID: 0}
+  scaleWithMinionCount: 0
+  statusEffects: []
+  summonData: {fileID: 0}
+  summonCount: 2
+  summonMaxCount: 2
+  summonDurationTurns: 0
+  summonIsClone: 1
+  summonAliveDamageBonus: 0
+  onSummonDestroyed: []
+  switchToPhase: 0
+  counterStance: 0
+  healIfNotHit: 0
+  chargeTurns: 0
+  chargeBreakHpPercent: 0.1
+  selfDefeatAfterTurns: 0
+  oncePerBattle: 0
+  condition: 0
+  conditionValue: 0
+  conditionStatus: 0
+  requiredSkill: {fileID: 0}
+  requiredSummonCount: 0
+  fasterIfTargetHas: 0
+  selectionWeight: 5
+  cooldownTurns: 0
+  motion: {fileID: 0}

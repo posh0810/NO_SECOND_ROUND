@@ -1,5 +1,7 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class CardHandManager : MonoBehaviour
@@ -12,6 +14,7 @@ public class CardHandManager : MonoBehaviour
     [SerializeField] private GameObject instinctUI;
 
     [Header("=== Deck Source ===")]
+    [Tooltip("전체 카드 풀. 실제 덱은 해금된 카드 종류(본능/복싱/아이키도)만 사용")]
     [SerializeField] private List<CardData> deckSource;
 
     [Header("=== Layout ===")]
@@ -20,17 +23,26 @@ public class CardHandManager : MonoBehaviour
     [SerializeField] private float cardSpacing = 160f;
     [SerializeField] private float fanRotation = 20f;       // 손패 전체 회전 범위(도)
     [SerializeField] private int maxHandSize = 10;
-    [SerializeField] private int initialDrawCount = 5;      // 시작 시 뽑을 카드 수
+    [SerializeField] private int initialDrawCount = 5;      // (미사용: GameBalance.startHandSize 사용)
     [SerializeField] private float initialDrawInterval = 0.15f; // 연속 드로우 간격(초)
 
     [Header("Runtime")]
     [SerializeField] private CardUI selectedCardUI;
 
     private List<CardData> deck = new();
-    private List<CardData> hand = new();
     private List<CardData> discardPile = new();
-    private List<CardUI> handCardUIs = new();
+    // 손패 칸. 버린 카드 자리는 null로 비워 둠
+    private readonly List<CardData> handData = new();
+    private readonly List<CardUI> handCardUIs = new();
+    private bool refillNextTurn;
 
+    // UI 연결용
+    public event Action HandChanged;
+    public int DeckCount => deck.Count;
+    public int DiscardCount => discardPile.Count;
+    public int HandCount => handData.Count(c => c != null);
+    public IReadOnlyList<CardData> Hand => handData;
+    public CardUI SelectedCard => selectedCardUI;
 
     private void Awake()
     {
@@ -38,28 +50,98 @@ public class CardHandManager : MonoBehaviour
         Instance = this;
     }
 
-    // 배틀 시작 시 호출 — 덱 초기화, 기존 손패 오브젝트 제거 후 셔플
+    private void OnDestroy()
+    {
+        if (Instance == this) Instance = null;
+    }
+
+    // 배틀 시작 시 호출 — 해금된 카드로 덱 구성, 손패 비우고 셔플 (드로우는 BattleManager가 턴 시작에 요청)
     public void InitDeck()
     {
         foreach (var ui in handCardUIs)
             if (ui) Destroy(ui.gameObject);
 
-        deck = new List<CardData>(deckSource);
-        hand.Clear();
-        discardPile.Clear();
+        var gm = GameManager.Instance;
+        deck = deckSource.Where(c => c != null && !c.excludeFromDeck && (gm == null || gm.OwnsCardType(c.cardType))).ToList();
+        if (deck.Count == 0) deck = deckSource.Where(c => c != null && !c.excludeFromDeck).ToList();
+
+        handData.Clear();
         handCardUIs.Clear();
+        discardPile.Clear();
         selectedCardUI = null;
+        refillNextTurn = false;
         ShuffleDeck();
-        StartCoroutine(InitialDrawRoutine());
+        Debug.Log($"<color=cyan>덱 구성: {deck.Count}장</color>");
+        HandChanged?.Invoke();
     }
 
-    private IEnumerator InitialDrawRoutine()
+    // 첫 턴: 기본 공격 2 / 스킬 2 / 방어·회피·카운터 1 비율로 시작 손패
+    public bool DrawOpeningHand()
     {
-        for (int i = 0; i < initialDrawCount; i++)
+        var b = GameBalance.Instance;
+        var picks = new List<CardData>();
+        PickByCategory(picks, c => c.category == CardCategory.BasicAttack, b.startBasicAttacks);
+        PickByCategory(picks, c => c.category == CardCategory.Skill, b.startSkills);
+        PickByCategory(picks, c => c.IsDefensive, b.startDefensives);
+        while (picks.Count < b.startHandSize && deck.Count > 0)
         {
-            OnClickDraw();
+            picks.Add(deck[0]);
+            deck.RemoveAt(0);
+        }
+        StartCoroutine(DrawRoutine(picks));
+        return true;
+    }
+
+    private void PickByCategory(List<CardData> into, Func<CardData, bool> match, int count)
+    {
+        for (int i = 0; i < count; i++)
+        {
+            int idx = deck.FindIndex(c => match(c));
+            if (idx < 0) return;
+            into.Add(deck[idx]);
+            deck.RemoveAt(idx);
+        }
+    }
+
+    // 턴 시작 드로우 (기본 3장). 덱이 비어 있으면 버림 더미를 섞어 넣고 false → 턴 넘김
+    public bool DrawForTurn()
+    {
+        if (deck.Count == 0)
+        {
+            ReshuffleDiscard();
+            refillNextTurn = true;
+            return false;
+        }
+
+        var b = GameBalance.Instance;
+        int count = refillNextTurn ? b.startHandSize : b.drawPerTurn;
+        refillNextTurn = false;
+
+        var picks = new List<CardData>();
+        for (int i = 0; i < count && deck.Count > 0 && HandCount + picks.Count < maxHandSize; i++)
+        {
+            picks.Add(deck[0]);
+            deck.RemoveAt(0);
+        }
+        StartCoroutine(DrawRoutine(picks));
+        return true;
+    }
+
+    private IEnumerator DrawRoutine(List<CardData> cards)
+    {
+        foreach (var c in cards)
+        {
+            AddToHand(c, -1);
             yield return new WaitForSeconds(initialDrawInterval);
         }
+    }
+
+    private void ReshuffleDiscard()
+    {
+        deck.AddRange(discardPile);
+        discardPile.Clear();
+        ShuffleDeck();
+        Debug.Log("<color=cyan>버림 덱을 섞어 새 덱으로 만들었습니다.</color>");
     }
 
     // 덱을 무작위 순서로 섞음 (Fisher-Yates)
@@ -67,49 +149,67 @@ public class CardHandManager : MonoBehaviour
     {
         for (int i = deck.Count - 1; i > 0; i--)
         {
-            int j = Random.Range(0, i + 1);
+            int j = UnityEngine.Random.Range(0, i + 1);
             (deck[i], deck[j]) = (deck[j], deck[i]);
         }
     }
 
-    // 드로우 버튼에 연결 — 덱 맨 위 카드를 손패로 가져옴, 덱 소진 시 버림더미 재활용
-    public void OnClickDraw()
+    // 손패에 카드 추가. slot < 0이면 첫 빈 칸(없으면 끝)
+    private void AddToHand(CardData card, int slot)
     {
-        if (hand.Count >= maxHandSize) { Debug.LogWarning("손패가 가득 찼습니다."); return; }
-
-        if (deck.Count == 0)
+        if (card == null) return;
+        if (slot < 0) slot = handData.IndexOf(null);
+        if (slot < 0)
         {
-            if (discardPile.Count == 0) { Debug.Log("덱에 카드가 없습니다."); return; }
-            deck.AddRange(discardPile);
-            discardPile.Clear();
-            ShuffleDeck();
-            Debug.Log("<color=cyan>버림 덱을 섞어 새 덱으로 만들었습니다.</color>");
+            if (handData.Count >= maxHandSize) { Debug.LogWarning("손패가 가득 찼습니다."); deck.Insert(0, card); return; }
+            handData.Add(null);
+            handCardUIs.Add(null);
+            slot = handData.Count - 1;
         }
 
-        CardData drawn = deck[0];
-        deck.RemoveAt(0);
-        hand.Add(drawn);
+        handData[slot] = card;
+        CardUI cardUI = null;
+        var prefab = GetPrefab(card);
+        if (prefab && handContainer)
+        {
+            cardUI = Instantiate(prefab, handContainer).GetComponent<CardUI>();
+            cardUI.SetCard(card);
+        }
+        handCardUIs[slot] = cardUI;
 
-        GameObject prefab = GetPrefab(drawn);
-        CardUI cardUI = Instantiate(prefab, handContainer).GetComponent<CardUI>();
-        cardUI.SetCard(drawn);
-        handCardUIs.Add(cardUI);
-
-        // 모든 카드 목표 위치 갱신 → 새 카드만 덱에서 날아오도록 덮어씀
         ArrangeHand();
-        cardUI.AnimateDraw(GetDeckLocalPos());
-
-        Debug.Log($"<color=cyan>드로우: {drawn.cardName}</color>");
+        if (cardUI) cardUI.AnimateDraw(GetDeckLocalPos());
+        Debug.Log($"<color=cyan>드로우: {card.cardName}</color>");
+        HandChanged?.Invoke();
     }
 
-    // CardUI.OnPointerClick에서 호출 — 클릭한 카드 선택/선택 해제 토글
+    // 카드 교체 버튼 — 선택한 카드를 버리고 덱에서 새 카드로 바꿈 (최대 3회)
+    public void OnClickDraw() => OnClickExchange();
+
+    public void OnClickExchange()
+    {
+        if (selectedCardUI == null) { Debug.LogWarning("교체할 카드를 먼저 선택하세요."); return; }
+        if (deck.Count == 0 && discardPile.Count == 0) { Debug.LogWarning("덱에 카드가 없습니다."); return; }
+        var bm = BattleManager.Instance;
+        if (bm != null && !bm.TryConsumeExchange()) return;
+
+        int slot = handCardUIs.IndexOf(selectedCardUI);
+        var old = handData[slot];
+        discardPile.Add(old);
+        ClearSlot(slot);
+        if (deck.Count == 0) ReshuffleDiscard();
+        var drawn = deck[0];
+        deck.RemoveAt(0);
+        AddToHand(drawn, slot);
+        Debug.Log($"<color=cyan>카드 교체: {old.cardName} → {drawn.cardName}</color>");
+    }
+
+    // CardUI.OnPointerClick에서 호출 — 클릭한 카드 선택, 같은 카드를 다시 누르면 사용
     public void SelectCard(CardUI cardUI)
     {
         if (selectedCardUI == cardUI)
         {
-            //selectedCardUI.SetSelected(false);
-            OnClickUse(); // 선택된 카드를 사용
-            selectedCardUI = null;
+            OnClickUse();
             return;
         }
         if (selectedCardUI != null) selectedCardUI.SetSelected(false);
@@ -122,43 +222,58 @@ public class CardHandManager : MonoBehaviour
     {
         if (selectedCardUI == null) { Debug.LogWarning("선택된 카드가 없습니다."); return; }
         CardData card = selectedCardUI.CardData;
+        int slot = handCardUIs.IndexOf(selectedCardUI);
         if (!BattleManager.Instance.TryUseCard(card)) return;
 
         discardPile.Add(card);
-        RemoveFromHand(card);
+        // 사용한 카드는 칸을 당겨서 정렬
+        ClearSlot(slot);
+        handData.RemoveAt(slot);
+        handCardUIs.RemoveAt(slot);
+        TrimEmptyTail();
+        ArrangeHand();
+        HandChanged?.Invoke();
     }
 
-    // 버림 버튼에 연결 — 선택된 카드를 사용하지 않고 버림더미로 이동, SP +1
+    // 버림 버튼에 연결 — 사용하지 않고 버림, SP +1. 버린 카드 자리는 비워 둠
     public void OnClickDiscard()
     {
         if (selectedCardUI == null) { Debug.LogWarning("선택된 카드가 없습니다."); return; }
-        CardData card = selectedCardUI.CardData;
-
-        discardPile.Add(card);
-        RemoveFromHand(card);
-        BattleManager.Instance.DiscardCard();
-    }
-
-    // 손패에서 카드 제거 — UI 오브젝트 파괴 후 나머지 카드 재정렬
-    private void RemoveFromHand(CardData card)
-    {
-        int idx = hand.IndexOf(card);
-        if (idx < 0) return;
-
-        hand.RemoveAt(idx);
-        Destroy(handCardUIs[idx].gameObject);
-        handCardUIs.RemoveAt(idx);
-        selectedCardUI = null;
-
+        if (BattleManager.Instance && BattleManager.Instance.currentState != BattleState.PlayerTurn) return;
+        int slot = handCardUIs.IndexOf(selectedCardUI);
+        discardPile.Add(handData[slot]);
+        ClearSlot(slot);
+        TrimEmptyTail();
         ArrangeHand();
+        BattleManager.Instance?.DiscardCard();
+        HandChanged?.Invoke();
     }
 
-    // 손패 카드들을 일정 간격으로 가로 정렬
+    private void ClearSlot(int slot)
+    {
+        if (slot < 0 || slot >= handData.Count) return;
+        if (handCardUIs[slot]) Destroy(handCardUIs[slot].gameObject);
+        handCardUIs[slot] = null;
+        handData[slot] = null;
+        selectedCardUI = null;
+    }
+
+    private void TrimEmptyTail()
+    {
+        while (handData.Count > 0 && handData[^1] == null)
+        {
+            handData.RemoveAt(handData.Count - 1);
+            handCardUIs.RemoveAt(handCardUIs.Count - 1);
+        }
+    }
+
+    // 손패 카드들을 칸 순서대로 가로 정렬 (빈 칸도 자리 유지)
     private void ArrangeHand()
     {
         int n = handCardUIs.Count;
         for (int i = 0; i < n; i++)
         {
+            if (handCardUIs[i] == null) continue;
             float x = (i - (n - 1) / 2f) * cardSpacing;
             handCardUIs[i].SetBaseTransform(new Vector2(x, 0f), 0f);
         }
@@ -167,7 +282,7 @@ public class CardHandManager : MonoBehaviour
     // 덱 스폰 포인트 위치를 handContainer 로컬 좌표로 변환 (드로우 애니메이션 시작점)
     private Vector2 GetDeckLocalPos()
     {
-        if (deckSpawnPoint == null) return new Vector2(-600f, -300f);
+        if (deckSpawnPoint == null || handContainer == null) return new Vector2(-600f, -300f);
 
         RectTransformUtility.ScreenPointToLocalPointInRectangle(
             handContainer, deckSpawnPoint.position, null, out Vector2 localPos);

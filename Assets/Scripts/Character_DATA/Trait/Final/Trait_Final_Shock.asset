@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6182696d20ff6d942a841f0a38c5782e, type: 3}
+  m_Name: Trait_Final_Shock
+  m_EditorClassIdentifier: Assembly-CSharp::BossTraitSO
+  traitName: "\uAC10\uC804"
+  description: "20% \uD655\uB960\uB85C \uD134\uC744 \uB118\uAE34\uB2E4."
+  trigger: 4
+  conditionValue: 0
+  damageBonus: 0
+  defenseBonus: 0
+  damageTakenBonus: 0
+  maxHpBonus: 0
+  healPercent: 0
+  actsFirst: 0
+  blocksStatus: 0
+  minionsTakeDamage: 0
+  playerHealReduction: 0
+  lifeSteal: 0
+  statusEffects:
+  - type: 4
+    target: 0
+    chance: 0.2
+    turns: 1
+    value: 0
+    stackable: 1

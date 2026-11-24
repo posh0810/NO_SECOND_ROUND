@@ -17,7 +17,11 @@ MonoBehaviour:
     \n\uD50C\uB808\uC774\uC5B4 \uACF5\uACA9\uB825\uC758 105% \uC758 \n\uACF5\uACA9\uB825\uC744
     \uC900\uB2E4."
   cardType: 0
+  category: 0
   apCost: 0
   effects:
   - {fileID: 11400000, guid: 0dfca8484b1a9d447af1bb8b150786a9, type: 2}
   cardArt: {fileID: -917732363699635614, guid: e5b84e8ce10d9c447ba4e377319f050a, type: 3}
+  cardArtActive: {fileID: 0}
+  excludeFromDeck: 0
+  playerAnim: 1

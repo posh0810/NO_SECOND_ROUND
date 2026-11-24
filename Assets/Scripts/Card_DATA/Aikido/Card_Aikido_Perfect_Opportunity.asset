@@ -17,8 +17,12 @@ MonoBehaviour:
     \uAC15\uB825\uD55C \uC2A4\uD2B8\uB808\uC774\uD2B8\uB97C \uB0A0\uB9B0\uB2E4 \uD6C4\uC5D0
     \uBC29\uC5B4\uB825\uC744 2\uD134\uAC04 30% \uAC10\uC18C\uC2DC\uD0A8\uB2E4."
   cardType: 0
-  apCost: 0
+  category: 1
+  apCost: 1
   effects:
   - {fileID: 11400000, guid: 613f71ba5a1ca6742aee3d5ee47366ef, type: 2}
   - {fileID: 11400000, guid: 1256fff2e19a0234ea8e10ccb15e62ec, type: 2}
   cardArt: {fileID: -3026154753475799274, guid: bbb05f321f799074598b22251918106b, type: 3}
+  cardArtActive: {fileID: 0}
+  excludeFromDeck: 0
+  playerAnim: 1

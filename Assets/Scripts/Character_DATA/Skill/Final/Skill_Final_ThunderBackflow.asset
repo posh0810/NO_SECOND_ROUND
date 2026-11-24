@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4ce37614afd57147b60bb14e12fe029, type: 3}
+  m_Name: Skill_Final_ThunderBackflow
+  m_EditorClassIdentifier: Assembly-CSharp::BossSkillSO
+  skillName: "\uD751\uB8B0 \uC5ED\uB958"
+  description: "\uBC29\uC5B4 \uAE30\uC220. 2\uD134\uAC04 \uD589\uB3D9\uC744 \uBA48\uCD94\uACE0
+    \uD751\uB8B0\uB97C \uCD95\uC801\uD55C\uB2E4. \uCD95\uC801 \uC131\uACF5 \uC2DC
+    \uD070 \uB370\uBBF8\uC9C0. \uD50C\uB808\uC774\uC5B4\uAC00 \uC77C\uC815 \uC218\uC900
+    \uB370\uBBF8\uC9C0\uB97C \uB123\uC73C\uBA74 \uCD95\uC801 \uC2E4\uD328 \uD6C4
+    \uAE30\uC808."
+  skillType: 4
+  phase: 0
+  damagePercent: 2
+  hitCount: 1
+  ignoreDefensePercent: 0
+  instantKill: 0
+  extraHitsIfTargetHas: 0
+  extraHits: 0
+  extraHitPerSummonOf: {fileID: 0}
+  scaleWithMinionCount: 0
+  statusEffects: []
+  summonData: {fileID: 0}
+  summonCount: 0
+  summonMaxCount: 0
+  summonDurationTurns: 0
+  summonIsClone: 0
+  summonAliveDamageBonus: 0
+  onSummonDestroyed: []
+  switchToPhase: 0
+  counterStance: 0
+  healIfNotHit: 0
+  chargeTurns: 2
+  chargeBreakHpPercent: 0.1
+  selfDefeatAfterTurns: 0
+  oncePerBattle: 0
+  condition: 0
+  conditionValue: 0
+  conditionStatus: 0
+  requiredSkill: {fileID: 0}
+  requiredSummonCount: 0
+  fasterIfTargetHas: 0
+  selectionWeight: 5
+  cooldownTurns: 4
+  motion: {fileID: 0}

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1df4a1317ac9446bf38b9e6588e7a6, type: 3}
+  m_Name: Boss_Final
+  m_EditorClassIdentifier: Assembly-CSharp::BossDataSO
+  characterName: "\uD30C\uC774\uB110 \uBCF4\uC2A4"
+  maxHp: 600
+  attackPower: 32
+  defensePower: 15
+  bossTitle: "FINAL BOSS - \uAC80\uC740 \uB099\uB8B0"
+  personality: "\uC2A4\uD1A0\uB9AC \uCD08\uBC18 \uC8FC\uC778\uACF5\uC5D0\uAC8C \uAD74\uC695\uC744
+    \uC900 \uC7A5\uBCF8\uC778. \uAC80\uC740 \uB099\uB8B0\uB97C \uC4F0\uB294 \uAC15\uB825\uD55C
+    \uADC0\uC871. \uB9E4\uC6B0 \uC624\uB9CC\uD558\uBA70 \uC8FC\uC778\uACF5\uC744
+    \uAE54\uBCF4\uACE0 \uB2E4\uB978 \uBCF4\uC2A4\uB4E4\uAE4C\uC9C0 \uBE44\uB09C\uD55C\uB2E4(\uD638\uAC10\uC744
+    \uC313\uC544 \uB370\uB824\uC628 \uBCF4\uC2A4\uB4E4\uC740 \uC9C1\uC811 \uBC18\uBC15)."
+  traits:
+  - {fileID: 11400000, guid: a28d16263fb164249b50229b38779bef, type: 2}
+  - {fileID: 11400000, guid: 37e05859b893bae419231e5fcc86a080, type: 2}
+  - {fileID: 11400000, guid: ecfc3aca7f23e414aac526d2ff068fd9, type: 2}
+  - {fileID: 11400000, guid: 03d97c03fc08d6c4ca9947dd975a448f, type: 2}
+  - {fileID: 11400000, guid: ddbc851b9b4a2454e8c7777d8956cc82, type: 2}
+  - {fileID: 11400000, guid: 03caaa3cca456a34b9b87f9b9e674f80, type: 2}
+  skills:
+  - {fileID: 11400000, guid: ea61bd79cf8f0c7499df51dc25e148fd, type: 2}
+  - {fileID: 11400000, guid: 786b32d4d46224e48abbabe2d8a11efb, type: 2}
+  - {fileID: 11400000, guid: ace5d8ef14c05ad42ba48d6c6a8ea881, type: 2}
+  - {fileID: 11400000, guid: 1a9085d3408591d4b86c74ee7972dabc, type: 2}
+  - {fileID: 11400000, guid: 59957b5ec401b6943b92e9f25f194211, type: 2}
+  - {fileID: 11400000, guid: 7c77c7878e1b8d64e93809e9d621f7c4, type: 2}
+  - {fileID: 11400000, guid: 6af1a521e544a7849babdece4e0b2727, type: 2}
+  companions:
+  - {fileID: 11400000, guid: 4a0184bfaec732c4bb65d9430d9c41da, type: 2}
+  - {fileID: 11400000, guid: 4a0184bfaec732c4bb65d9430d9c41da, type: 2}
+  - {fileID: 11400000, guid: 4a0184bfaec732c4bb65d9430d9c41da, type: 2}
+  - {fileID: 11400000, guid: 4a0184bfaec732c4bb65d9430d9c41da, type: 2}
+  minion: {fileID: 11400000, guid: 4a0184bfaec732c4bb65d9430d9c41da, type: 2}
+  goldReward: 0
+  enhanceStoneReward: 0
+  levelReward: 5
+  isFinalBoss: 1

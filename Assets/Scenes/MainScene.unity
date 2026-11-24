@@ -1553,6 +1553,19 @@ MonoBehaviour:
   roundNumber: 1
   pendingEnemy: {fileID: 0}
   nodeHistory: 
+  randomNodeLayout: []
+  run:
+    currentHp: -1
+    gold: 0
+    level: 1
+    bossesDefeated: 0
+    inventory:
+      slots: []
+    weapon: {fileID: 0}
+    armor: {fileID: 0}
+    ownedCardTypes: 
+    cardUpgrades: []
+    equipUpgrades: []
 --- !u!1 &1610764129
 GameObject:
   m_ObjectHideFlags: 0
@@ -1724,11 +1737,14 @@ MonoBehaviour:
   floorNodeSets:
   - bossNodeData: {fileID: 11400000, guid: 3deffa9aa2f36b543974e917f853df1f, type: 2}
     battleNodeData: {fileID: 11400000, guid: 0ff20d00d9c2ad14684fb23fcb7834ba, type: 2}
+  - bossNodeData: {fileID: 11400000, guid: c5361d889bb091045aba41b64ff3e350, type: 2}
+    battleNodeData: {fileID: 11400000, guid: 2908f6406eb463b4ba279e30c3d7a641, type: 2}
   - bossNodeData: {fileID: 11400000, guid: 29e54b7941c46734f8312b7386bbaadc, type: 2}
     battleNodeData: {fileID: 11400000, guid: 7a823d37c6d9868499cc2f4606f40aa9, type: 2}
   - bossNodeData: {fileID: 11400000, guid: 614ac976c90c36c439f0fd7631025c52, type: 2}
     battleNodeData: {fileID: 11400000, guid: 4ad64e270ff32d54d891fc1f7bb14337, type: 2}
   currentNode: {fileID: 2095447032}
+  selectedNode: {fileID: 0}
   update: 0
 --- !u!1 &1617549384
 GameObject:

@@ -9,10 +9,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a0a8ca8ca0a4445428aae01e45f23359, type: 3}
+  m_Script: {fileID: 11500000, guid: cb75f9112225feb42bdada88aff178fa, type: 3}
   m_Name: Battle_Elf Node
   m_EditorClassIdentifier: Assembly-CSharp::NodeData
   nodeID: 0
   nodeName: BattleNode
   nodeType: 2
   nodeIcon: {fileID: -4277708979041889816, guid: a7dd119f05cbbc84a8822ee27865ef22, type: 3}
+  enemyData: {fileID: 11400000, guid: 0d6b19d06731f764c9e78dc154971428, type: 2}

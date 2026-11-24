@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4ce37614afd57147b60bb14e12fe029, type: 3}
+  m_Name: Skill_Beast_Transform
+  m_EditorClassIdentifier: Assembly-CSharp::BossSkillSO
+  skillName: "\uBCC0\uC2E0"
+  description: "\uACBD\uACE0\uD558\uAE30 \uC0AC\uC6A9 \uD6C4 \uBC14\uB85C \uC0AC\uC6A9.
+    \uAD34\uBB3C \uD615\uD0DC\uB85C \uBCC0\uC2E0\uD55C\uB2E4."
+  skillType: 2
+  phase: 1
+  damagePercent: 0
+  hitCount: 1
+  ignoreDefensePercent: 0
+  instantKill: 0
+  extraHitsIfTargetHas: 0
+  extraHits: 0
+  extraHitPerSummonOf: {fileID: 0}
+  scaleWithMinionCount: 0
+  statusEffects: []
+  summonData: {fileID: 0}
+  summonCount: 0
+  summonMaxCount: 0
+  summonDurationTurns: 0
+  summonIsClone: 0
+  summonAliveDamageBonus: 0
+  onSummonDestroyed: []
+  switchToPhase: 2
+  counterStance: 0
+  healIfNotHit: 0
+  chargeTurns: 0
+  chargeBreakHpPercent: 0.1
+  selfDefeatAfterTurns: 0
+  oncePerBattle: 1
+  condition: 4
+  conditionValue: 0
+  conditionStatus: 0
+  requiredSkill: {fileID: 11400000, guid: 2a64f4efe914f3e4b808019b9f10c44b, type: 2}
+  requiredSummonCount: 0
+  fasterIfTargetHas: 0
+  selectionWeight: 5
+  cooldownTurns: 0
+  motion: {fileID: 0}

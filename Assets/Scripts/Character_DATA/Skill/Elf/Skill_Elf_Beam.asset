@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4ce37614afd57147b60bb14e12fe029, type: 3}
+  m_Name: Skill_Elf_Beam
+  m_EditorClassIdentifier: Assembly-CSharp::BossSkillSO
+  skillName: "\uBE54 \uACF5\uACA9"
+  description: "\uC190\uBC14\uB2E5\uC744 \uD3B4\uBA70 \uC5EC\uB7EC \uAC15\uB825\uD55C
+    \uBE5B\uC744 \uC3DC\uB2E4. \uBD84\uC2E0\uC774 \uC788\uC73C\uBA74 \uAC19\uC774
+    \uACF5\uACA9\uD55C\uB2E4."
+  skillType: 0
+  phase: 0
+  damagePercent: 0.9
+  hitCount: 1
+  ignoreDefensePercent: 0
+  instantKill: 0
+  extraHitsIfTargetHas: 0
+  extraHits: 0
+  extraHitPerSummonOf: {fileID: 11400000, guid: f212bf02bd46d1d4d9434b244093cb18, type: 2}
+  scaleWithMinionCount: 0
+  statusEffects: []
+  summonData: {fileID: 0}
+  summonCount: 0
+  summonMaxCount: 0
+  summonDurationTurns: 0
+  summonIsClone: 0
+  summonAliveDamageBonus: 0
+  onSummonDestroyed: []
+  switchToPhase: 0
+  counterStance: 0
+  healIfNotHit: 0
+  chargeTurns: 0
+  chargeBreakHpPercent: 0.1
+  selfDefeatAfterTurns: 0
+  oncePerBattle: 0
+  condition: 0
+  conditionValue: 0
+  conditionStatus: 0
+  requiredSkill: {fileID: 0}
+  requiredSummonCount: 0
+  fasterIfTargetHas: 0
+  selectionWeight: 10
+  cooldownTurns: 0
+  motion: {fileID: 0}

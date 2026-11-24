@@ -9,10 +9,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a0a8ca8ca0a4445428aae01e45f23359, type: 3}
+  m_Script: {fileID: 11500000, guid: cb75f9112225feb42bdada88aff178fa, type: 3}
   m_Name: Battle_Final Node
   m_EditorClassIdentifier: Assembly-CSharp::NodeData
   nodeID: 0
   nodeName: BattleNode
   nodeType: 2
   nodeIcon: {fileID: 3140553074752776763, guid: cea255b5146a73347b41e71239726977, type: 3}
+  enemyData: {fileID: 11400000, guid: 4a0184bfaec732c4bb65d9430d9c41da, type: 2}

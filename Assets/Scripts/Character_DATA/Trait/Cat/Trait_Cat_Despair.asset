@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6182696d20ff6d942a841f0a38c5782e, type: 3}
+  m_Name: Trait_Cat_Despair
+  m_EditorClassIdentifier: Assembly-CSharp::BossTraitSO
+  traitName: "\uBB34\uB825\uAC10"
+  description: "\uB3D9\uC0DD\uC744 \uBA3C\uC800 \uC4F0\uB7EC\uB728\uB9AC\uBA74 \uBC1C\uB3D9.
+    \uC5B8\uB2C8\uC758 \uBD88\uAE38\uC774 \uC57D\uD574\uC9C4\uB2E4: \uCCB4\uB825
+    20% \uAC10\uC18C, \uD654\uC0C1 \uD6A8\uACFC \uC5C6\uC5B4\uC9D0, \uB370\uBBF8\uC9C0
+    75% \uAC10\uC18C, \uBC29\uC5B4\uB825 80% \uAC10\uC18C, \uBC1B\uB294 \uB370\uBBF8\uC9C0
+    50% \uC99D\uAC00."
+  trigger: 2
+  conditionValue: 0
+  damageBonus: -0.75
+  defenseBonus: -0.8
+  damageTakenBonus: 0.5
+  maxHpBonus: -0.2
+  healPercent: 0
+  actsFirst: 0
+  blocksStatus: 2
+  minionsTakeDamage: 0
+  playerHealReduction: 0
+  lifeSteal: 0
+  statusEffects: []

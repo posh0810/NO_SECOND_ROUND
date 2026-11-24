@@ -17,4 +17,4 @@ MonoBehaviour:
   nodeType: 1
   nodeIcon: {fileID: 8369393032777847898, guid: 2d9fb7ec865e546419721f470d6f1d4c, type: 3}
   effectType: 0
-  amount: 15
+  amount: 25

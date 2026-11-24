@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01d71b82fc90e644385c8e77141d3b06, type: 3}
+  m_Name: GameBalance
+  m_EditorClassIdentifier: Assembly-CSharp::GameBalance
+  titleScene: TitleScene
+  storyScene: StoryScene
+  mainScene: MainScene
+  battleScene: BattleScene
+  endingScene: 
+  playStoryOnStart: 1
+  playerBaseStats: {fileID: 11400000, guid: fc834a0e28208ff47b3002c44fac91ef, type: 2}
+  startingCardTypes: 02000000
+  startLevel: 1
+  maxLevel: 15
+  inventorySlots: 15
+  baseHitRate: 0.95
+  startHandSize: 5
+  drawPerTurn: 3
+  startBasicAttacks: 2
+  startSkills: 2
+  startDefensives: 1
+  exchangeLimit: 3
+  exchangeResetsEachTurn: 0
+  apBasicAttack: 0
+  apDefense: 0
+  apCounterEvade: 1
+  apSkill: 1
+  apUltimate: 2
+  guardDamageReduction: 0.8
+  counterReflect: 0.8
+  counterReflectBoss: 0.5
+  defaultBurnPercent: 0.03
+  defaultBleedPercent: 0.04
+  defaultBleedTurns: 2
+  defaultStunProcChance: 0.3
+  defaultAccuracyDown: 0.2
+  defaultDamageTakenUp: 0.2
+  enhanceStone: {fileID: 11400000, guid: a7813b5326cb6d046b3b3a218a528d8e, type: 2}
+  mysticFeather: {fileID: 11400000, guid: 6858995a2d175bc49b43a6ddfa4f116e, type: 2}
+  mobGold: 500
+  mobFeather: 1
+  returnToMainDelay: 2
+  healNodePercent: 0.25
+  armors:
+  - {fileID: 11400000, guid: d1c888c8d74d99548a73ece5d47c1b5a, type: 2}
+  - {fileID: 11400000, guid: af6b4671475912d4d889a299143f3e78, type: 2}
+  - {fileID: 11400000, guid: 2d3d419a4cea2d742a8808dfc7180c9e, type: 2}
+  - {fileID: 11400000, guid: 953bf22258fb28146a6fc1d9b7064b74, type: 2}
+  weapons:
+  - {fileID: 11400000, guid: 858f6c46ddb81f1438f274862d1f200c, type: 2}
+  - {fileID: 11400000, guid: f66eff5db2f2b224c8c322d0b54ed0aa, type: 2}
+  - {fileID: 11400000, guid: 5083c4a0a77e4cf43a4ad6183abcc7dc, type: 2}
+  - {fileID: 11400000, guid: 85f28b1ac3c045348993617261162a79, type: 2}
+  apPotion: {fileID: 11400000, guid: ed2bf39fc61ea734bb259f5584b42daf, type: 2}
+  hpPotion: {fileID: 11400000, guid: b71c0e50f855f16479c6ef0f92629199, type: 2}
+  boxingCardUnlock: {fileID: 11400000, guid: 11ed0487b3c76204b968525def387355, type: 2}
+  aikidoCardUnlock: {fileID: 11400000, guid: 4b08aec488c148e4896774be3ee359b9, type: 2}
+  cardUpgradeMax: 3
+  stonePerCardUpgrade: 1
+  cardUpgradeDamageBonus: 0.2
+  equipUpgradeMax: 3
+  featherPerEquipUpgrade: 1
+  equipUpgradeStatBonus: 0.5
+  defaultBgmVolume: 7
+  defaultSfxVolume: 7

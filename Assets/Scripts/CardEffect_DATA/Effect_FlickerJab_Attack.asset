@@ -19,4 +19,5 @@ MonoBehaviour:
   targetHpTrueDamagePercent: 0
   lastHitBleedChance: 0.8
   bleedTurns: 1
-  bleedAttackPercent: 0.3
+  bleedAttackPercent: 0
+  bleedTargetMaxHpPercent: 0.04

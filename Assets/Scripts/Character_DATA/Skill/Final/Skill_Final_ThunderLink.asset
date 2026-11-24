@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4ce37614afd57147b60bb14e12fe029, type: 3}
+  m_Name: Skill_Final_ThunderLink
+  m_EditorClassIdentifier: Assembly-CSharp::BossSkillSO
+  skillName: "\uD751\uB8B0\uC5F0\uACC4"
+  description: "\uC218\uD558\uB4E4\uACFC \uD568\uAED8 \uAC80\uC740 \uBC88\uAC1C\uB97C
+    \uC5F0\uACB0\uD574 \uD55C \uBC88\uC5D0 \uACF5\uACA9\uD55C\uB2E4. \uC218\uD558\uAC00
+    \uC904\uC5B4\uB4E4\uC218\uB85D \uC704\uB825\uC774 \uAE09\uAC10\uD55C\uB2E4."
+  skillType: 1
+  phase: 0
+  damagePercent: 1.5
+  hitCount: 1
+  ignoreDefensePercent: 0
+  instantKill: 0
+  extraHitsIfTargetHas: 0
+  extraHits: 0
+  extraHitPerSummonOf: {fileID: 0}
+  scaleWithMinionCount: 1
+  statusEffects: []
+  summonData: {fileID: 0}
+  summonCount: 0
+  summonMaxCount: 0
+  summonDurationTurns: 0
+  summonIsClone: 0
+  summonAliveDamageBonus: 0
+  onSummonDestroyed: []
+  switchToPhase: 0
+  counterStance: 0
+  healIfNotHit: 0
+  chargeTurns: 0
+  chargeBreakHpPercent: 0.1
+  selfDefeatAfterTurns: 0
+  oncePerBattle: 0
+  condition: 0
+  conditionValue: 0
+  conditionStatus: 0
+  requiredSkill: {fileID: 0}
+  requiredSummonCount: 0
+  fasterIfTargetHas: 0
+  selectionWeight: 5
+  cooldownTurns: 2
+  motion: {fileID: 0}

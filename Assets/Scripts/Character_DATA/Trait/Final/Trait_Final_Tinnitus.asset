@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6182696d20ff6d942a841f0a38c5782e, type: 3}
+  m_Name: Trait_Final_Tinnitus
+  m_EditorClassIdentifier: Assembly-CSharp::BossTraitSO
+  traitName: "\uC774\uBA85"
+  description: "\uD50C\uB808\uC774\uC5B4\uC758 \uD68C\uBCF5 \uD6A8\uACFC\uB97C \uAC10\uC18C\uC2DC\uD0A8\uB2E4.
+    \uAC80\uC740 \uB099\uB8B0\uB97C \uC774\uC6A9\uD574 \uBCF4\uC2A4\uB97C \uD68C\uBCF5\uC2DC\uD0A8\uB2E4."
+  trigger: 0
+  conditionValue: 0
+  damageBonus: 0
+  defenseBonus: 0
+  damageTakenBonus: 0
+  maxHpBonus: 0
+  healPercent: 0
+  actsFirst: 0
+  blocksStatus: 0
+  minionsTakeDamage: 0
+  playerHealReduction: 0.5
+  lifeSteal: 0.1
+  statusEffects: []
