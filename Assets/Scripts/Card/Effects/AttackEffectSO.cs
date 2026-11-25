@@ -29,10 +29,8 @@ public class AttackEffectSO : CardEffectSO
     public override void Apply(BattleManager bm, PlayerBattleStat player)
     {
         float bonus = player.GetSkillBonus(skill);
-        float upgrade = bm.CurrentCardDamageBonus;
-        float perHit = player.AttackPower * attackPercent * (1f + bonus + upgrade);
+        float perHit = player.AttackPower * attackPercent * (1f + bonus);
         if (bonus > 0f) Debug.Log($"<color=orange>{skill} 강화 +{bonus * 100f:F0}%</color>");
-        if (upgrade > 0f) Debug.Log($"<color=orange>카드 강화 +{upgrade * 100f:F0}%</color>");
 
         for (int i = 0; i < hitCount; i++)
         {

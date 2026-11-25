@@ -3,9 +3,6 @@ using System.Collections.Generic;
 using UnityEngine;
 
 [Serializable]
-public class CardUpgradeEntry { public CardData card; public int level; }
-
-[Serializable]
 public class EquipUpgradeEntry { public ItemData item; public int level; }
 
 // 한 판(런) 동안 유지되는 플레이어 진행 데이터
@@ -23,21 +20,9 @@ public class PlayerRunData
     public ItemData armor;
 
     public List<CardType> ownedCardTypes = new();
-    public List<CardUpgradeEntry> cardUpgrades = new();
+    [Tooltip("이벤트 노드 강화로 해금한 궁극기 종류")]
+    public List<CardType> unlockedUltimates = new();
     public List<EquipUpgradeEntry> equipUpgrades = new();
-
-    public int CardUpgradeLevel(CardData card)
-    {
-        if (card == null) return 0;
-        foreach (var e in cardUpgrades) if (e.card == card) return e.level;
-        return 0;
-    }
-
-    public void SetCardUpgradeLevel(CardData card, int level)
-    {
-        foreach (var e in cardUpgrades) if (e.card == card) { e.level = level; return; }
-        cardUpgrades.Add(new CardUpgradeEntry { card = card, level = level });
-    }
 
     public int EquipUpgradeLevel(ItemData item)
     {

@@ -15,7 +15,8 @@ MonoBehaviour:
   itemName: "\uC544\uC774\uD0A4\uB3C4 \uCE74\uB4DC"
   description: "\uC544\uC774\uD0A4\uB3C4(\uD558\uC580\uC0C9) \uCE74\uB4DC\uAC00 \uB371\uC5D0
     \uB4F1\uC7A5\uD55C\uB2E4."
-  icon: {fileID: 0}
+  icon: {fileID: -8760065612549411460, guid: 94aeabbe65b441747821e8f9b27b7079, type: 3}
+  iconSelected: {fileID: 6426029165062238939, guid: 8f9a7a153fe031642bd9c7eca62c669a, type: 3}
   itemType: 4
   price: 200
   tier: 1

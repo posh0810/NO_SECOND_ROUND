@@ -87,15 +87,15 @@ public class GameBalance : ScriptableObject
     public List<ItemData> weapons = new();
     public ItemData apPotion;
     public ItemData hpPotion;
+    public ItemData instinctCardUnlock;
     public ItemData boxingCardUnlock;
     public ItemData aikidoCardUnlock;
 
     [Header("=== 강화 (이벤트 노드) ===")]
-    [Tooltip("카드 디자인별 최대 강화 수")]
-    public int cardUpgradeMax = 3;
-    public int stonePerCardUpgrade = 1;
-    [Tooltip("카드 강화 1단계당 데미지 증가")]
-    public float cardUpgradeDamageBonus = 0.2f;
+    [Tooltip("종류별 궁극기 카드 (본능/복싱/아이키도). 이벤트 노드 강화로 해금, 전투 중 SP가 차면 전용 자리에 등장")]
+    public List<CardData> ultimateCards = new();
+    [Tooltip("궁극기 해금 1회에 드는 강화의 돌")]
+    public int stonePerUltimateUnlock = 1;
     public int equipUpgradeMax = 3;
     public int featherPerEquipUpgrade = 1;
     [Tooltip("장비 강화 1단계당 장비 능력치 증가 비율")]

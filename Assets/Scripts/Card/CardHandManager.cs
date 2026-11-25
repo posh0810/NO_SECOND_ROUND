@@ -61,9 +61,11 @@ public class CardHandManager : MonoBehaviour
         foreach (var ui in handCardUIs)
             if (ui) Destroy(ui.gameObject);
 
+        // 궁극기 카드는 덱에 넣지 않음 (SP가 차면 전용 자리에 등장)
         var gm = GameManager.Instance;
-        deck = deckSource.Where(c => c != null && !c.excludeFromDeck && (gm == null || gm.OwnsCardType(c.cardType))).ToList();
-        if (deck.Count == 0) deck = deckSource.Where(c => c != null && !c.excludeFromDeck).ToList();
+        bool InDeck(CardData c) => c != null && !c.excludeFromDeck && c.category != CardCategory.Ultimate;
+        deck = deckSource.Where(c => InDeck(c) && (gm == null || gm.OwnsCardType(c.cardType))).ToList();
+        if (deck.Count == 0) deck = deckSource.Where(InDeck).ToList();
 
         handData.Clear();
         handCardUIs.Clear();

@@ -15,6 +15,8 @@ public class ItemData : ScriptableObject
     public string itemName;
     [TextArea(2, 4)] public string description;
     public Sprite icon;
+    [Tooltip("상점 등에서 선택됐을 때 그림 (_on). 비우면 icon 사용")]
+    public Sprite iconSelected;
     public ItemType itemType;
 
     [Header("상점")]

@@ -59,11 +59,54 @@ public class BattleManager : MonoBehaviour
     public float BossHp => CurrentTarget ? CurrentTarget.CurrentHp : 0f;
     public float PlayerHealReduction => enemies.Where(e => !e.IsDead).Select(e => e.PlayerHealReduction).DefaultIfEmpty(0f).Max();
 
-    // 현재 사용 중인 카드의 강화 데미지 보너스
-    public float CurrentCardDamageBonus
-        => CurrentCard && GameManager.Instance
-            ? GameManager.Instance.run.CardUpgradeLevel(CurrentCard) * GameBalance.Instance.cardUpgradeDamageBonus
-            : 0f;
+    // ───────── 궁극기 (전용 자리) ─────────
+    // SP가 차면 해금된 궁극기 카드 목록, 아니면 빈 목록을 보냄
+    public event Action<IReadOnlyList<CardData>> UltimatesAvailable;
+    private readonly List<CardData> availableUltimates = new();
+    public IReadOnlyList<CardData> AvailableUltimates => availableUltimates;
+
+    private void RefreshUltimates()
+    {
+        var gm = GameManager.Instance;
+        var next = new List<CardData>();
+        if (player.IsUltimateReady && gm != null)
+            foreach (var c in GameBalance.Instance.ultimateCards)
+                if (c != null && gm.IsUltimateUnlocked(c.cardType)) next.Add(c);
+
+        if (next.SequenceEqual(availableUltimates)) return;
+        availableUltimates.Clear();
+        availableUltimates.AddRange(next);
+        if (availableUltimates.Count > 0)
+            Debug.Log($"<color=magenta>궁극기 등장: {string.Join(", ", availableUltimates.Select(c => $"{c.cardType} {c.cardName}"))}</color>");
+        UltimatesAvailable?.Invoke(availableUltimates);
+    }
+
+    // 궁극기 전용 자리의 카드를 눌렀을 때 호출
+    public bool TryUseUltimate(CardData card)
+    {
+        if (currentState != BattleState.PlayerTurn || battleOver) return false;
+        if (card == null || !availableUltimates.Contains(card))
+        {
+            Debug.LogWarning("사용할 수 없는 궁극기입니다.");
+            return false;
+        }
+        if (player.currentAp < card.apCost)
+        {
+            Debug.LogWarning("AP 부족!");
+            return false;
+        }
+
+        player.currentAp -= card.apCost;
+        player.currentSp = 0;
+        CurrentCard = card;
+        card.Use(this, player);
+        CurrentCard = null;
+        if (player.Anim) player.Anim.Play(card.playerAnim);
+
+        RefreshUltimates();
+        CheckBattleEnd();
+        return true;
+    }
 
     private bool battleOver;
 
@@ -95,6 +138,7 @@ public class BattleManager : MonoBehaviour
         foreach (var e in enemies) e.OnBattleStart();
 
         SetTarget(enemy);
+        RefreshUltimates();
         ExchangesLeft = GameBalance.Instance.exchangeLimit;
         CardHandManager.Instance?.InitDeck();
 
@@ -204,6 +248,7 @@ public class BattleManager : MonoBehaviour
         CurrentCard = null;
         if (player.Anim) player.Anim.Play(card.playerAnim);
 
+        RefreshUltimates();
         CheckBattleEnd();
         return true;
     }
@@ -217,6 +262,7 @@ public class BattleManager : MonoBehaviour
     {
         player.AddSp(1);
         Debug.Log("카드 버림 (SP +1)");
+        RefreshUltimates();
     }
 
     // 카드 교체 횟수 사용 (CardHandManager에서 호출)

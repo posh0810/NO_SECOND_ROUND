@@ -169,6 +169,15 @@ public class GameManager : MonoBehaviour
         NotifyRunChanged();
     }
 
+    public bool IsUltimateUnlocked(CardType type) => run.unlockedUltimates.Contains(type);
+
+    public void UnlockUltimate(CardType type)
+    {
+        if (IsUltimateUnlocked(type)) return;
+        run.unlockedUltimates.Add(type);
+        NotifyRunChanged();
+    }
+
     // ───────── 전투 ─────────
 
     public void StartBattle(CharacterStatsSO enemy)

@@ -9,7 +9,7 @@ public class EventUI : MonoBehaviour
     [SerializeField] private CardData selectedCard;
     [SerializeField] private ItemData selectedEquipment;
 
-    // UI 연결용: 성공 여부, 강화된 카드(장비면 null), 강화된 장비(카드면 null)
+    // UI 연결용: 성공 여부, 해금된 궁극기 카드(장비 강화면 null), 강화된 장비(카드면 null)
     public event Action<bool, CardData, ItemData> UpgradeFinished;
 
     public CardData SelectedCard => selectedCard;
@@ -35,11 +35,17 @@ public class EventUI : MonoBehaviour
     // 강화하기 버튼
     public void OnClickUpgrade()
     {
-        bool ok = false;
-        if (selectedCard) ok = UpgradeService.TryUpgradeCard(selectedCard);
-        else if (selectedEquipment) ok = UpgradeService.TryUpgradeEquipment(selectedEquipment);
+        if (selectedCard)
+        {
+            var ultimate = UpgradeService.TryUpgradeCard(selectedCard);
+            UpgradeFinished?.Invoke(ultimate != null, ultimate, null);
+        }
+        else if (selectedEquipment)
+        {
+            bool ok = UpgradeService.TryUpgradeEquipment(selectedEquipment);
+            UpgradeFinished?.Invoke(ok, null, selectedEquipment);
+        }
         else Debug.LogWarning("강화할 카드나 장비를 올려주세요.");
-        UpgradeFinished?.Invoke(ok, selectedCard, selectedEquipment);
     }
 
     public void OnClickExit()

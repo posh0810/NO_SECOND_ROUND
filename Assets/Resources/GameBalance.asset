@@ -63,11 +63,14 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 85f28b1ac3c045348993617261162a79, type: 2}
   apPotion: {fileID: 11400000, guid: ed2bf39fc61ea734bb259f5584b42daf, type: 2}
   hpPotion: {fileID: 11400000, guid: b71c0e50f855f16479c6ef0f92629199, type: 2}
+  instinctCardUnlock: {fileID: 11400000, guid: 4f881381a5ce5e34c82c5bbe4d3efff4, type: 2}
   boxingCardUnlock: {fileID: 11400000, guid: 11ed0487b3c76204b968525def387355, type: 2}
   aikidoCardUnlock: {fileID: 11400000, guid: 4b08aec488c148e4896774be3ee359b9, type: 2}
-  cardUpgradeMax: 3
-  stonePerCardUpgrade: 1
-  cardUpgradeDamageBonus: 0.2
+  ultimateCards:
+  - {fileID: 11400000, guid: b4f15be5700fe6a46a6efc763de175df, type: 2}
+  - {fileID: 11400000, guid: ab73ceac5133986449984ffad78b4336, type: 2}
+  - {fileID: 11400000, guid: 37be0db3187bfb34fa3d9089d8e2e8cc, type: 2}
+  stonePerUltimateUnlock: 1
   equipUpgradeMax: 3
   featherPerEquipUpgrade: 1
   equipUpgradeStatBonus: 0.5

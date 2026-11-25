@@ -17,6 +17,7 @@ public static class ShopService
         if (weapon) list.Add(weapon);
         if (b.apPotion) list.Add(b.apPotion);
         if (b.hpPotion) list.Add(b.hpPotion);
+        if (b.instinctCardUnlock) list.Add(b.instinctCardUnlock);
         if (b.boxingCardUnlock) list.Add(b.boxingCardUnlock);
         if (b.aikidoCardUnlock) list.Add(b.aikidoCardUnlock);
         return list;

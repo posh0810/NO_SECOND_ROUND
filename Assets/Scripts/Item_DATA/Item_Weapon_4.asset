@@ -14,7 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "\uBB34\uAE30 4\uB2E8\uACC4"
   description: "\uACF5\uACA9\uB825 +12"
-  icon: {fileID: 0}
+  icon: {fileID: -6788239905888142981, guid: 692d835062ecd6745b64e00e47850751, type: 3}
+  iconSelected: {fileID: -3136956860001546168, guid: 883205b4b817e8143ab57c084bd3cc0b, type: 3}
   itemType: 1
   price: 300
   tier: 4

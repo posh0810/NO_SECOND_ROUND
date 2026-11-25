@@ -14,7 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "AP \uD3EC\uC158"
   description: "\uC804\uD22C \uC911 AP\uB97C 1 \uD68C\uBCF5\uD55C\uB2E4."
-  icon: {fileID: 0}
+  icon: {fileID: 4216637196868240892, guid: 5b5693f75856032449dd0da897f6af2f, type: 3}
+  iconSelected: {fileID: 0}
   itemType: 0
   price: 70
   tier: 1

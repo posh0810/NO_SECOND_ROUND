@@ -14,7 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "HP \uD3EC\uC158"
   description: "\uCCB4\uB825\uC744 30% \uD68C\uBCF5\uD55C\uB2E4."
-  icon: {fileID: 0}
+  icon: {fileID: -8929975133125545193, guid: d9a1401878e9afb43a1327b84d45464c, type: 3}
+  iconSelected: {fileID: 0}
   itemType: 0
   price: 50
   tier: 1
