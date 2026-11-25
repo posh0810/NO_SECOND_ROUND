@@ -115,37 +115,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Enemy_Slashing_0
-      rect:
-        serializedVersion: 2
-        x: 27
-        y: 0
-        width: 186
-        height: 211
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 89130fd6a50a8d390800000000000000
-      internalID: -7793302844912684648
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Enemy_Slashing_1
       rect:
         serializedVersion: 2
-        x: 214
-        y: 187
-        width: 7
-        height: 12
+        x: 341
+        y: 0
+        width: 341
+        height: 284
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -159,22 +137,44 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Enemy_Slashing_2
+      name: Enemy_Slashing_0
       rect:
         serializedVersion: 2
-        x: 340
-        y: 4
-        width: 256
-        height: 202
+        x: 0
+        y: 0
+        width: 341
+        height: 284
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e20ad639eb180ada0800000000000000
+      spriteID: daafbabd4ec906b408bc0e8dd8b700d3
+      internalID: -7793302844912684648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Slashing_2
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 0
+        width: 341
+        height: 284
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba4c5696134f6dd47aad5619cb7a6d63
       internalID: -5935601653357109202
       vertices: []
       indices: 
@@ -184,64 +184,20 @@ TextureImporter:
       name: Enemy_Slashing_3
       rect:
         serializedVersion: 2
-        x: 681
+        x: 1023
         y: 0
-        width: 279
-        height: 228
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3b0f0e9ef1f0de8f0800000000000000
-      internalID: -509734553080762189
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Slashing_4
-      rect:
-        serializedVersion: 2
-        x: 1032
-        y: 0
-        width: 332
+        width: 341
         height: 284
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1843ede045a3d5e90800000000000000
-      internalID: -7035402910181739391
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Slashing_5
-      rect:
-        serializedVersion: 2
-        x: 1022
-        y: 59
-        width: 7
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ee71f3d489c32be00800000000000000
-      internalID: 1058975487214163950
+      spriteID: 76e394c4a9422b04bb3b5cf2563b8745
+      internalID: -509734553080762189
       vertices: []
       indices: 
       edges: []
@@ -250,7 +206,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 908fa2d95c489ed4d948c54eacf148df
     internalID: 0
     vertices: []
     indices: 
@@ -258,14 +214,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":341.0,"y":284.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Enemy_Slashing_0: -7793302844912684648
       Enemy_Slashing_1: 3013262940140938245
       Enemy_Slashing_2: -5935601653357109202
       Enemy_Slashing_3: -509734553080762189
-      Enemy_Slashing_4: -7035402910181739391
-      Enemy_Slashing_5: 1058975487214163950
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

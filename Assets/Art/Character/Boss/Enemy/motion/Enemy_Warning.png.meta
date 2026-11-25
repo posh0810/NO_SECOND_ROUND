@@ -115,12 +115,12 @@ TextureImporter:
       name: Enemy_Warning_0
       rect:
         serializedVersion: 2
-        x: 53
+        x: 0
         y: 0
-        width: 184
-        height: 220
+        width: 279
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -137,12 +137,12 @@ TextureImporter:
       name: Enemy_Warning_1
       rect:
         serializedVersion: 2
-        x: 305
+        x: 279
         y: 0
-        width: 238
-        height: 224
+        width: 279
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -159,12 +159,12 @@ TextureImporter:
       name: Enemy_Warning_2
       rect:
         serializedVersion: 2
-        x: 572
+        x: 558
         y: 0
-        width: 261
+        width: 279
         height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -181,12 +181,12 @@ TextureImporter:
       name: Enemy_Warning_3
       rect:
         serializedVersion: 2
-        x: 836
+        x: 837
         y: 0
-        width: 276
+        width: 279
         height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -199,33 +199,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Enemy_Warning_4
-      rect:
-        serializedVersion: 2
-        x: 837
-        y: 154
-        width: 6
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e0ceb96a1b58be060800000000000000
-      internalID: 6983822645219027982
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 1b0b8eba51713ef489d64c1c1f16e3f9
     internalID: 0
     vertices: []
     indices: 
@@ -233,13 +211,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":279.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Enemy_Warning_0: -4764847792922835309
       Enemy_Warning_1: 7901865033800723759
       Enemy_Warning_2: -7828621750608845968
       Enemy_Warning_3: 6205280411611162424
-      Enemy_Warning_4: 6983822645219027982
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

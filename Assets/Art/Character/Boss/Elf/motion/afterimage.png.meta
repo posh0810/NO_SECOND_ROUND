@@ -112,12 +112,12 @@ TextureImporter:
       name: afterimage_0
       rect:
         serializedVersion: 2
-        x: 126
-        y: 2
-        width: 213
-        height: 269
+        x: 0
+        y: 0
+        width: 505
+        height: 290
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -134,12 +134,12 @@ TextureImporter:
       name: afterimage_1
       rect:
         serializedVersion: 2
-        x: 570
-        y: 6
-        width: 371
-        height: 273
+        x: 505
+        y: 0
+        width: 505
+        height: 290
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -156,12 +156,12 @@ TextureImporter:
       name: afterimage_2
       rect:
         serializedVersion: 2
-        x: 1011
-        y: 7
-        width: 480
-        height: 271
+        x: 1010
+        y: 0
+        width: 505
+        height: 290
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -178,12 +178,12 @@ TextureImporter:
       name: afterimage_3
       rect:
         serializedVersion: 2
-        x: 1528
-        y: 8
-        width: 479
-        height: 273
+        x: 1515
+        y: 0
+        width: 505
+        height: 290
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -200,7 +200,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a17dc6c8a54742a46aad1e66b714abfd
     internalID: 0
     vertices: []
     indices: 
@@ -208,7 +208,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":505.0,"y":290.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       afterimage_0: -6886599473656841822
       afterimage_1: 5316242238253085489

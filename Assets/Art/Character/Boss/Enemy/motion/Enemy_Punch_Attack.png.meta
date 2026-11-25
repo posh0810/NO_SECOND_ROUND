@@ -121,12 +121,12 @@ TextureImporter:
       name: Enemy_Punch_Attack_0
       rect:
         serializedVersion: 2
-        x: 3
+        x: 0
         y: 0
-        width: 179
+        width: 220
         height: 269
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -143,12 +143,12 @@ TextureImporter:
       name: Enemy_Punch_Attack_1
       rect:
         serializedVersion: 2
-        x: 219
-        y: 2
-        width: 207
-        height: 267
+        x: 220
+        y: 0
+        width: 220
+        height: 269
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -165,12 +165,12 @@ TextureImporter:
       name: Enemy_Punch_Attack_2
       rect:
         serializedVersion: 2
-        x: 439
+        x: 440
         y: 0
-        width: 219
-        height: 268
+        width: 220
+        height: 269
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -187,12 +187,12 @@ TextureImporter:
       name: Enemy_Punch_Attack_3
       rect:
         serializedVersion: 2
-        x: 670
-        y: 1
-        width: 186
-        height: 267
+        x: 660
+        y: 0
+        width: 220
+        height: 269
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -205,77 +205,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Enemy_Punch_Attack_4
-      rect:
-        serializedVersion: 2
-        x: 847
-        y: 247
-        width: 8
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e16ed15160817e540800000000000000
-      internalID: 5037021122640340510
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Punch_Attack_5
-      rect:
-        serializedVersion: 2
-        x: 850
-        y: 108
-        width: 7
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9bf9fce7088a89600800000000000000
-      internalID: 475315030524403641
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_Punch_Attack_6
-      rect:
-        serializedVersion: 2
-        x: 842
-        y: 1
-        width: 7
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9bfe7bdbce5c82d00800000000000000
-      internalID: 948225342147391417
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: b7bba6aa41ee4c84ca1543f43e696bb0
     internalID: 0
     vertices: []
     indices: 
@@ -283,15 +217,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":220.0,"y":269.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Enemy_Punch_Attack_0: -2924215582727913809
       Enemy_Punch_Attack_1: -3922633157053989413
       Enemy_Punch_Attack_2: 1383549956575303870
       Enemy_Punch_Attack_3: 1046799577706013489
-      Enemy_Punch_Attack_4: 5037021122640340510
-      Enemy_Punch_Attack_5: 475315030524403641
-      Enemy_Punch_Attack_6: 948225342147391417
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

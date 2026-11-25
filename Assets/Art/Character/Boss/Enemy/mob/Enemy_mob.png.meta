@@ -112,12 +112,12 @@ TextureImporter:
       name: Enemy_mob_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 1
-        width: 136
-        height: 163
+        x: 0
+        y: 0
+        width: 134
+        height: 164
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -134,12 +134,12 @@ TextureImporter:
       name: Enemy_mob_1
       rect:
         serializedVersion: 2
-        x: 143
-        y: 2
-        width: 124
-        height: 158
+        x: 134
+        y: 0
+        width: 134
+        height: 164
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -156,12 +156,12 @@ TextureImporter:
       name: Enemy_mob_2
       rect:
         serializedVersion: 2
-        x: 269
-        y: 4
-        width: 133
-        height: 148
+        x: 268
+        y: 0
+        width: 134
+        height: 164
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -178,12 +178,12 @@ TextureImporter:
       name: Enemy_mob_3
       rect:
         serializedVersion: 2
-        x: 404
-        y: 1
-        width: 135
-        height: 148
+        x: 402
+        y: 0
+        width: 134
+        height: 164
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -200,7 +200,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c33eba3946cd6434d8f5e510af826f80
     internalID: 0
     vertices: []
     indices: 
@@ -208,7 +208,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":134.0,"y":164.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Enemy_mob_0: -5397261215667940702
       Enemy_mob_1: 5810845225628000082

@@ -112,19 +112,19 @@ TextureImporter:
       name: black_lightning_0
       rect:
         serializedVersion: 2
-        x: 8
-        y: 8
-        width: 678
-        height: 460
+        x: 0
+        y: 0
+        width: 749
+        height: 482
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7ca66c3cd0ad43ea0800000000000000
+      spriteID: d42d1d7803fadc84b9358a88c01a1fc1
       internalID: -5893846259667146041
       vertices: []
       indices: 
@@ -134,19 +134,19 @@ TextureImporter:
       name: black_lightning_1
       rect:
         serializedVersion: 2
-        x: 757
+        x: 749
         y: 0
-        width: 729
-        height: 473
+        width: 749
+        height: 482
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 29346bfa15a1ca150800000000000000
+      spriteID: 2df5aa4b2ec895942b96a773e32aace3
       internalID: 5885107751209026450
       vertices: []
       indices: 
@@ -156,19 +156,19 @@ TextureImporter:
       name: black_lightning_2
       rect:
         serializedVersion: 2
-        x: 1506
+        x: 1498
         y: 0
-        width: 733
-        height: 464
+        width: 749
+        height: 482
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a8ca22306039befd0800000000000000
+      spriteID: e22030660374e774fbf9d38908342220
       internalID: -2311592329692926838
       vertices: []
       indices: 
@@ -178,19 +178,19 @@ TextureImporter:
       name: black_lightning_3
       rect:
         serializedVersion: 2
-        x: 2255
+        x: 2247
         y: 0
-        width: 733
-        height: 473
+        width: 749
+        height: 482
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 76ded2ce6e30b81f0800000000000000
+      spriteID: b262c2e73c7057e409e3fa46dfcd8062
       internalID: -1041734598466343577
       vertices: []
       indices: 
@@ -200,7 +200,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7c4c2d3739c52c3459136da654380c26
     internalID: 0
     vertices: []
     indices: 
@@ -208,7 +208,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":749.0,"y":482.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       black_lightning_0: -5893846259667146041
       black_lightning_1: 5885107751209026450

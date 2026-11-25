@@ -664,6 +664,7 @@ GameObject:
   - component: {fileID: 103012360}
   - component: {fileID: 103012362}
   - component: {fileID: 103012361}
+  - component: {fileID: 103012363}
   m_Layer: 5
   m_Name: Idle
   m_TagString: Untagged
@@ -728,6 +729,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 103012359}
   m_CullTransparentMesh: 1
+--- !u!95 &103012363
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 103012359}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 28daffb967efa05409a6b4c5a65b4897, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &106183467
 GameObject:
   m_ObjectHideFlags: 0
@@ -2065,6 +2088,7 @@ GameObject:
   - component: {fileID: 239144777}
   - component: {fileID: 239144779}
   - component: {fileID: 239144778}
+  - component: {fileID: 239144780}
   m_Layer: 5
   m_Name: Idle
   m_TagString: Untagged
@@ -2129,6 +2153,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 239144776}
   m_CullTransparentMesh: 1
+--- !u!95 &239144780
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 239144776}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: ee8625bfab423444aab7ba9a71c632df, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &283859904
 GameObject:
   m_ObjectHideFlags: 0
@@ -7188,6 +7234,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerBattleStat
   statsData: {fileID: 11400000, guid: fc834a0e28208ff47b3002c44fac91ef, type: 2}
   currentHp: 0
+  statuses:
+    statuses: []
   maxAp: 3
   currentAp: 3
   maxSp: 5
@@ -7199,6 +7247,7 @@ MonoBehaviour:
   evasionChance: 0
   counterAttackPercent: 0
   playerAnimator: {fileID: 1900542884}
+  skipNextTurn: 0
 --- !u!4 &1070322374
 Transform:
   m_ObjectHideFlags: 0
@@ -9857,6 +9906,7 @@ GameObject:
   - component: {fileID: 1415920832}
   - component: {fileID: 1415920834}
   - component: {fileID: 1415920833}
+  - component: {fileID: 1415920835}
   m_Layer: 5
   m_Name: Idle
   m_TagString: Untagged
@@ -9921,6 +9971,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1415920831}
   m_CullTransparentMesh: 1
+--- !u!95 &1415920835
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1415920831}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 2877b43754faaa442963fff9f64d6649, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1420281724
 GameObject:
   m_ObjectHideFlags: 0
@@ -14843,6 +14915,7 @@ MonoBehaviour:
   player: {fileID: 1070322373}
   enemy: {fileID: 2116869673}
   baseHitRate: 0.95
+  enemyActionDelay: 0.5
   currentState: 0
   currentWave: 1
   waveText: {fileID: 445793516}
@@ -15981,11 +16054,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyController
   statsData: {fileID: 11400000, guid: 7cb4e77c683eebc4fa7e8c6a3188c7eb, type: 2}
   currentHp: 0
+  statuses:
+    statuses: []
   enemyType: 0
-  defenseDownPercent: 0
-  defenseDownTurns: 0
-  bleedDamage: 0
-  bleedTurns: 0
+  phase: 1
+  summons: []
+  activeTraits: []
 --- !u!4 &2116869674
 Transform:
   m_ObjectHideFlags: 0

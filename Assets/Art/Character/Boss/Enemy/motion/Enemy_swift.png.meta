@@ -130,12 +130,12 @@ TextureImporter:
       name: Enemy_swift_0
       rect:
         serializedVersion: 2
-        x: 8
-        y: 1
-        width: 231
-        height: 152
+        x: 0
+        y: 0
+        width: 373
+        height: 164
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,12 +152,12 @@ TextureImporter:
       name: Enemy_swift_1
       rect:
         serializedVersion: 2
-        x: 18
-        y: 130
-        width: 47
-        height: 33
+        x: 373
+        y: 0
+        width: 373
+        height: 164
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -174,12 +174,12 @@ TextureImporter:
       name: Enemy_swift_2
       rect:
         serializedVersion: 2
-        x: 428
+        x: 746
         y: 0
-        width: 253
-        height: 153
+        width: 373
+        height: 164
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -192,165 +192,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Enemy_swift_3
-      rect:
-        serializedVersion: 2
-        x: 777
-        y: 25
-        width: 308
-        height: 129
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4da213405e06deaa0800000000000000
-      internalID: -6130136981047268652
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_swift_4
-      rect:
-        serializedVersion: 2
-        x: 1035
-        y: 102
-        width: 53
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 784b7a25d29a808e0800000000000000
-      internalID: -1726944444971240313
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_swift_5
-      rect:
-        serializedVersion: 2
-        x: 385
-        y: 52
-        width: 68
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c469d4c0272f960d0800000000000000
-      internalID: -3428943069619317172
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_swift_6
-      rect:
-        serializedVersion: 2
-        x: 789
-        y: 15
-        width: 259
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d8f32bccd0a8b9f20800000000000000
-      internalID: 3430487333046206349
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_swift_7
-      rect:
-        serializedVersion: 2
-        x: 775
-        y: 27
-        width: 9
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 18983c70a5ad77490800000000000000
-      internalID: -7748484553655481983
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_swift_8
-      rect:
-        serializedVersion: 2
-        x: 414
-        y: 12
-        width: 11
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ce5291eb7868ea790800000000000000
-      internalID: -7516922810466753044
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Enemy_swift_9
-      rect:
-        serializedVersion: 2
-        x: 426
-        y: 4
-        width: 14
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 798d8076642052a50800000000000000
-      internalID: 6495600538951407767
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 49d7cab7ddda9084bbffbc9b2d795066
     internalID: 0
     vertices: []
     indices: 
@@ -358,18 +204,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":373.0,"y":164.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Enemy_swift_0: 8984948015701751314
       Enemy_swift_1: 3013371791168378391
       Enemy_swift_2: 2981499376339432950
-      Enemy_swift_3: -6130136981047268652
-      Enemy_swift_4: -1726944444971240313
-      Enemy_swift_5: -3428943069619317172
-      Enemy_swift_6: 3430487333046206349
-      Enemy_swift_7: -7748484553655481983
-      Enemy_swift_8: -7516922810466753044
-      Enemy_swift_9: 6495600538951407767
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

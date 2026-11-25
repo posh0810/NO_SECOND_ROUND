@@ -117,10 +117,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 232
-        height: 308
+        width: 257
+        height: 318
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -137,12 +137,12 @@ TextureImporter:
       name: Enemy_Scream_1
       rect:
         serializedVersion: 2
-        x: 223
-        y: 76
-        width: 9
-        height: 40
+        x: 257
+        y: 0
+        width: 257
+        height: 318
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -159,12 +159,12 @@ TextureImporter:
       name: Enemy_Scream_2
       rect:
         serializedVersion: 2
-        x: 257
-        y: 1
-        width: 232
-        height: 307
+        x: 514
+        y: 0
+        width: 257
+        height: 318
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -181,12 +181,12 @@ TextureImporter:
       name: Enemy_Scream_3
       rect:
         serializedVersion: 2
-        x: 513
-        y: 2
-        width: 256
-        height: 316
+        x: 771
+        y: 0
+        width: 257
+        height: 318
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -199,33 +199,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Enemy_Scream_4
-      rect:
-        serializedVersion: 2
-        x: 783
-        y: 0
-        width: 215
-        height: 318
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 585920017e852d800800000000000000
-      internalID: 635668246841955717
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: fe2f3b4781b865849a8e74695fe31bf9
     internalID: 0
     vertices: []
     indices: 
@@ -233,13 +211,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":257.0,"y":318.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Enemy_Scream_0: -4918877748424476185
       Enemy_Scream_1: 4607088674107237783
       Enemy_Scream_2: 5690639253359196716
       Enemy_Scream_3: -8673921337494920701
-      Enemy_Scream_4: 635668246841955717
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -109,12 +109,12 @@ TextureImporter:
       name: Beam_0
       rect:
         serializedVersion: 2
-        x: 8
-        y: 3
-        width: 311
-        height: 308
+        x: 0
+        y: 0
+        width: 638
+        height: 314
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -131,13 +131,13 @@ TextureImporter:
       name: Beam_1
       rect:
         serializedVersion: 2
-        x: 643
-        y: 1
-        width: 533
-        height: 310
+        x: 638
+        y: 0
+        width: 638
+        height: 314
       alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 409, y: 0, z: 103, w: 0}
       customData: 
       outline: []
       physicsShape: []
@@ -153,13 +153,13 @@ TextureImporter:
       name: Beam_2
       rect:
         serializedVersion: 2
-        x: 1275
-        y: 1
-        width: 639
-        height: 313
+        x: 1276
+        y: 0
+        width: 638
+        height: 314
       alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 535, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
@@ -175,7 +175,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: e11ad6d4b1253f44ca84f206765dd9ff
     internalID: 0
     vertices: []
     indices: 
@@ -183,7 +183,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":638.0,"y":314.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Beam_0: -7357873357605312705
       Beam_1: -385687906828721642
