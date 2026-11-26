@@ -51,3 +51,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: Cat_Final_Spark
+  sfx:
+    use: {fileID: 8300000, guid: af2207181e003fa46ba8e2069b51c4a8, type: 3}
+    hit: {fileID: 0}
+    volume: 1

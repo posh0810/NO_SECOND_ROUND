@@ -76,4 +76,7 @@ public class BossSkillSO : ScriptableObject
     public RuntimeAnimatorController motion;
     [Tooltip("BattleActionScene에서 재생할 오브젝트 이름 (보스 actionGroup 기준)")]
     public string actionMotion;
+
+    [Header("효과음")]
+    public SkillSfx sfx = new();
 }

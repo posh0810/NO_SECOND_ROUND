@@ -18,4 +18,8 @@ public class CharacterStatsSO : ScriptableObject
     public string actionHit;
     [Tooltip("그룹 안 기본 공격 오브젝트 이름 (스킬 없는 적의 공격 / 플레이어 방어 카드에 대한 반응)")]
     public string actionAttack;
+
+    [Header("=== 효과음 ===")]
+    [Tooltip("스킬 없이 기본 공격할 때 효과음 (스킬은 각 스킬 데이터에 넣음)")]
+    public SkillSfx attackSfx = new();
 }

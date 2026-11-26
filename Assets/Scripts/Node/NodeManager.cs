@@ -179,7 +179,9 @@ public class NodeManager : MonoBehaviour
         switch (targetNode.nodeData.nodeType)
         {
             case NodeType.SceneNode:
-                SceneManager.LoadScene(targetNode.nodeData.nodeName);
+                // 스토리 노드: 이번 라운드 스토리를 보여주고 '봤음' 기록
+                if (targetNode.nodeData.nodeName == GameBalance.Instance.storyScene) StoryFlow.PlayStoryNode();
+                else SceneManager.LoadScene(targetNode.nodeData.nodeName);
                 break;
 
             case NodeType.BattleNode:

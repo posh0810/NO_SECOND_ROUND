@@ -51,3 +51,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: Beam
+  sfx:
+    use: {fileID: 8300000, guid: 4e09f66bd36196440a82f222a8002cfa, type: 3}
+    hit: {fileID: 0}
+    volume: 1

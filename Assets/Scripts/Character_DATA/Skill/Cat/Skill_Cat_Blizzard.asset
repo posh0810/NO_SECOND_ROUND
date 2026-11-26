@@ -55,3 +55,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: Cat_Blizzard_1
+  sfx:
+    use: {fileID: 8300000, guid: a7400432e61e74c4cbf39b9a369e0da5, type: 3}
+    hit: {fileID: 0}
+    volume: 1

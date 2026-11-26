@@ -49,3 +49,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: Cat_Flamethrower
+  sfx:
+    use: {fileID: 8300000, guid: 6b9aa2fdc4bf5b046bfd38da3b4cee6a, type: 3}
+    hit: {fileID: 0}
+    volume: 1

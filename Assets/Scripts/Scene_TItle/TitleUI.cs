@@ -8,8 +8,8 @@ public class TitleUI : MonoBehaviour
     {
         if (GameManager.Instance != null) GameManager.Instance.NewRun();
         var b = GameBalance.Instance;
-        StoryUI.ReturnToMainAfterStory = true;
-        SceneManager.LoadScene(b.playStoryOnStart && !string.IsNullOrEmpty(b.storyScene) ? b.storyScene : b.mainScene);
+        if (b.playStoryOnStart) StoryFlow.PlayIntro();
+        else SceneManager.LoadScene(b.mainScene);
     }
 
     // 나가기: 게임 종료

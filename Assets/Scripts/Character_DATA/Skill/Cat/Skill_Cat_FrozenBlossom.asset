@@ -71,3 +71,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: Cat_Frozen_Blossom
+  sfx:
+    use: {fileID: 8300000, guid: 62d42f7304205934c890fc9b20708500, type: 3}
+    hit: {fileID: 0}
+    volume: 1

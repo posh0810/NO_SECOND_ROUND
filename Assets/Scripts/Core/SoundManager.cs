@@ -78,8 +78,11 @@ public class SoundManager : MonoBehaviour
         bgmSource.Play();
     }
 
-    public void PlaySfx(AudioClip clip)
+    public void PlaySfx(AudioClip clip) => PlaySfx(clip, 1f);
+
+    // volumeScale: 클립별 크기 (설정 효과음 볼륨에 곱해짐)
+    public void PlaySfx(AudioClip clip, float volumeScale)
     {
-        if (clip) sfxSource.PlayOneShot(clip, SfxLinear);
+        if (clip) sfxSource.PlayOneShot(clip, SfxLinear * Mathf.Clamp01(volumeScale));
     }
 }

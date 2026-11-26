@@ -62,3 +62,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: Cat_Playing_With_Fire_1
+  sfx:
+    use: {fileID: 8300000, guid: 822691023c3d137428c62d0132eb930a, type: 3}
+    hit: {fileID: 0}
+    volume: 1

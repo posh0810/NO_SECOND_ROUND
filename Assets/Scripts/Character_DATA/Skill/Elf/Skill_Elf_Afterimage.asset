@@ -53,3 +53,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: afterimage
+  sfx:
+    use: {fileID: 8300000, guid: d0b3f762013175a4f9a875b0dea6b568, type: 3}
+    hit: {fileID: 0}
+    volume: 1

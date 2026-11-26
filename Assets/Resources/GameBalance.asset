@@ -92,7 +92,22 @@ MonoBehaviour:
     path: Apollon_Dodge_Animation
   - anim: 7
     path: Apollon_hit
+  moveToStagePosition: 1
+  playerStagePosition: {x: -450, y: -120}
+  enemyStagePosition: {x: 450, y: -120}
+  flipEnemies: 1
+  flipPlayer: 0
+  enemyStageSpacing: {x: 320, y: 0}
   actionMotionMinSeconds: 0.8
   actionGapSeconds: 0.25
   defaultBgmVolume: 7
   defaultSfxVolume: 7
+  defaultCardSfx:
+    use: {fileID: 0}
+    hit: {fileID: 0}
+    volume: 1
+  defaultEnemySfx:
+    use: {fileID: 0}
+    hit: {fileID: 0}
+    volume: 1
+  playerDodgeSfx: {fileID: 8300000, guid: 18aa193337c0ea44486e80035f417a9f, type: 3}

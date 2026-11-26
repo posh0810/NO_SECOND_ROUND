@@ -23,6 +23,8 @@ public class PlayerRunData
     [Tooltip("이벤트 노드 강화로 해금한 궁극기 종류")]
     public List<CardType> unlockedUltimates = new();
     public List<EquipUpgradeEntry> equipUpgrades = new();
+    [Tooltip("스토리 노드를 본 라운드 번호 (전부 보고 최종 보스를 잡으면 해피엔딩)")]
+    public List<int> storyNodesSeen = new();
 
     public int EquipUpgradeLevel(ItemData item)
     {
