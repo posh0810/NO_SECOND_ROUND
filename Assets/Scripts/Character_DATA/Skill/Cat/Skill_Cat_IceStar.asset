@@ -78,3 +78,4 @@ MonoBehaviour:
   selectionWeight: 2
   cooldownTurns: 0
   motion: {fileID: 0}
+  actionMotion: Cat_Ice_Star

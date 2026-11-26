@@ -16,3 +16,7 @@ MonoBehaviour:
   maxHp: 200
   attackPower: 15
   defensePower: 5
+  actionGroup: Cat
+  actionIdle: boss_Cat_idle_2_motion
+  actionHit: boss_Cat_hit_2
+  actionAttack: Cat_Flamethrower

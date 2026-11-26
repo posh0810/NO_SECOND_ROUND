@@ -74,4 +74,6 @@ public class BossSkillSO : ScriptableObject
 
     [Header("연출")]
     public RuntimeAnimatorController motion;
+    [Tooltip("BattleActionScene에서 재생할 오브젝트 이름 (보스 actionGroup 기준)")]
+    public string actionMotion;
 }

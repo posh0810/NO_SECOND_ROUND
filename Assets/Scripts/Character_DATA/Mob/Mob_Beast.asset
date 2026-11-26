@@ -16,3 +16,7 @@ MonoBehaviour:
   maxHp: 100
   attackPower: 20
   defensePower: 5
+  actionGroup: Enemy
+  actionIdle: mob
+  actionHit: 
+  actionAttack: mob

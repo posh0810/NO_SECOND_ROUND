@@ -56,3 +56,4 @@ MonoBehaviour:
   selectionWeight: 1
   cooldownTurns: 0
   motion: {fileID: 0}
+  actionMotion: The_Final_Demise

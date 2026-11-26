@@ -1,6 +1,8 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
+public enum HitReaction { None, Hit, Guard, Evade }
+
 public class PlayerBattleStat : BattleCharacter
 {
     [Header("=== 자원 ===")]
@@ -19,9 +21,8 @@ public class PlayerBattleStat : BattleCharacter
     public float evasionChance = 0f;
     public float counterAttackPercent = 0f;
 
-    [Header("=== 모션 ===")]
-    [SerializeField] private PlayerAnimator playerAnimator;
-    public PlayerAnimator Anim => playerAnimator;
+    // 적 행동을 받은 결과 (BattleActionScene 반응 모션용). BattleManager가 적 행동 전에 None으로 초기화
+    public HitReaction LastReaction { get; set; } = HitReaction.None;
 
     [Header("=== 런타임 ===")]
     [Tooltip("스턴/감전으로 다음 턴을 건너뜀")]
@@ -185,7 +186,7 @@ public class PlayerBattleStat : BattleCharacter
         {
             Debug.Log("<color=red>즉사 공격! 플레이어 쓰러짐</color>");
             Kill();
-            if (playerAnimator) playerAnimator.Play(PlayerAnim.Hit);
+            LastReaction = HitReaction.Hit;
             return true;
         }
 
@@ -199,9 +200,8 @@ public class PlayerBattleStat : BattleCharacter
                 float counter = rawDamage * counterAttackPercent;
                 Debug.Log($"<color=yellow>회피 반격 하이킥! {counter:F1}</color>");
                 bm.DamageEnemy(attacker, counter, 0f, false);
-                if (playerAnimator) playerAnimator.PlaySequence(PlayerAnim.Dodge, PlayerAnim.HighKick);
             }
-            else if (playerAnimator) playerAnimator.Play(PlayerAnim.Dodge);
+            LastReaction = HitReaction.Evade;
             return false;
         }
 
@@ -223,9 +223,9 @@ public class PlayerBattleStat : BattleCharacter
             dmg *= 1f - GameBalance.Instance.guardDamageReduction;
             isGuarding = false; // 방어 상태는 피격 후 해제
             Debug.Log("<color=cyan>방어로 피해 감소 (방어 해제)</color>");
-            if (playerAnimator) playerAnimator.Play(PlayerAnim.Defense);
+            LastReaction = HitReaction.Guard;
         }
-        else if (playerAnimator) playerAnimator.Play(PlayerAnim.Hit);
+        else if (LastReaction != HitReaction.Guard) LastReaction = HitReaction.Hit;
 
         if (shield > 0)
         {

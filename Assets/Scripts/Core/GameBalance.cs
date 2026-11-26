@@ -1,6 +1,14 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+[System.Serializable]
+public class PlayerMotionEntry
+{
+    public PlayerAnim anim;
+    [Tooltip("BattleActionScene Canvas 기준 오브젝트 경로")]
+    public string path;
+}
+
 // 게임 전체 수치/설정. Assets/Resources/GameBalance.asset 하나만 두고 코드에서 GameBalance.Instance로 사용
 [CreateAssetMenu(fileName = "GameBalance", menuName = "Scriptable Objects/Game Balance")]
 public class GameBalance : ScriptableObject
@@ -100,6 +108,36 @@ public class GameBalance : ScriptableObject
     public int featherPerEquipUpgrade = 1;
     [Tooltip("장비 강화 1단계당 장비 능력치 증가 비율")]
     public float equipUpgradeStatBonus = 0.5f;
+
+    [Header("=== 전투 연출 (BattleActionScene) ===")]
+    public string battleActionScene = "BattleActionScene";
+    [Tooltip("끄면 연출 씬 없이 바로 적용")]
+    public bool useBattleActionScene = true;
+    [Tooltip("BattleActionScene Canvas 기준 플레이어 오브젝트 경로")]
+    public string playerIdleMotion = "Apollon_Idle";
+    public List<PlayerMotionEntry> playerMotions = new();
+    [Tooltip("켜는 오브젝트를 아래 무대 위치로 옮김 (씬에서 직접 배치했다면 끄기)")]
+    public bool moveToStagePosition = true;
+    [Tooltip("Canvas 중심 기준 플레이어 위치")]
+    public Vector2 playerStagePosition = new(-450f, -120f);
+    [Tooltip("Canvas 중심 기준 첫 번째 적 위치")]
+    public Vector2 enemyStagePosition = new(450f, -120f);
+    [Tooltip("적 이미지를 좌우 반전해 플레이어 쪽을 보게 함")]
+    public bool flipEnemies = true;
+    [Tooltip("플레이어 이미지를 좌우 반전")]
+    public bool flipPlayer = false;
+    [Tooltip("적이 여럿일 때(쌍둥이) 다음 적까지 간격")]
+    public Vector2 enemyStageSpacing = new(320f, 0f);
+    [Tooltip("모션 1개 최소 재생 시간(초)")]
+    public float actionMotionMinSeconds = 0.8f;
+    [Tooltip("모션 사이 대기(초)")]
+    public float actionGapSeconds = 0.25f;
+
+    public string PlayerMotionPath(PlayerAnim anim)
+    {
+        foreach (var e in playerMotions) if (e.anim == anim) return e.path;
+        return null;
+    }
 
     [Header("=== 사운드 ===")]
     [Range(1, 10)] public int defaultBgmVolume = 7;

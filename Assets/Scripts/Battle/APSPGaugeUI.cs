@@ -9,12 +9,6 @@ public class APSPGaugeUI : MonoBehaviour
     [SerializeField] private Transform apGauge;  // cost_AP/gauge
     [SerializeField] private Transform spGauge;  // cost_SP/gauge
 
-    [Header("=== Colors ===")]
-    [SerializeField] private Color apFilled  = Color.white;
-    [SerializeField] private Color apEmpty   = new Color(1f, 1f, 1f, 0.2f);
-    [SerializeField] private Color spFilled  = Color.white;
-    [SerializeField] private Color spEmpty   = new Color(1f, 1f, 1f, 0.2f);
-
     private Image[] apPips;
     private Image[] spPips;
     private int prevAp = -1;
@@ -39,14 +33,16 @@ public class APSPGaugeUI : MonoBehaviour
 
     private void Refresh()
     {
-        UpdatePips(apPips, player.currentAp, apFilled, apEmpty);
-        UpdatePips(spPips, player.currentSp, spFilled, spEmpty);
+        UpdatePips(apPips, player.currentAp);
+        UpdatePips(spPips, player.currentSp);
     }
 
-    private void UpdatePips(Image[] pips, int current, Color filled, Color empty)
+    // 칸을 반투명으로 만드는 대신 Image를 꺼서 즉시 숨김.
+    // GameObject를 끄면 LayoutGroup 때문에 남은 칸들이 당겨지므로 Image만 끈다.
+    private void UpdatePips(Image[] pips, int current)
     {
         for (int i = 0; i < pips.Length; i++)
-            pips[i].color = i < current ? filled : empty;
+            pips[i].enabled = i < current;
     }
 
     private Image[] GetPips(Transform container)

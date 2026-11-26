@@ -192,10 +192,10 @@ public class CardHandManager : MonoBehaviour
     {
         if (selectedCardUI == null) { Debug.LogWarning("교체할 카드를 먼저 선택하세요."); return; }
         if (deck.Count == 0 && discardPile.Count == 0) { Debug.LogWarning("덱에 카드가 없습니다."); return; }
+        int slot = handCardUIs.IndexOf(selectedCardUI);
+        if (slot < 0) { selectedCardUI = null; return; }
         var bm = BattleManager.Instance;
         if (bm != null && !bm.TryConsumeExchange()) return;
-
-        int slot = handCardUIs.IndexOf(selectedCardUI);
         var old = handData[slot];
         discardPile.Add(old);
         ClearSlot(slot);
@@ -209,6 +209,9 @@ public class CardHandManager : MonoBehaviour
     // CardUI.OnPointerClick에서 호출 — 클릭한 카드 선택, 같은 카드를 다시 누르면 사용
     public void SelectCard(CardUI cardUI)
     {
+        if (cardUI == null || !handCardUIs.Contains(cardUI)) return;
+        // 연출 중에는 선택 불가
+        if (BattleManager.Instance && BattleManager.Instance.currentState != BattleState.PlayerTurn) return;
         if (selectedCardUI == cardUI)
         {
             OnClickUse();
@@ -225,6 +228,7 @@ public class CardHandManager : MonoBehaviour
         if (selectedCardUI == null) { Debug.LogWarning("선택된 카드가 없습니다."); return; }
         CardData card = selectedCardUI.CardData;
         int slot = handCardUIs.IndexOf(selectedCardUI);
+        if (slot < 0) { selectedCardUI = null; return; }
         if (!BattleManager.Instance.TryUseCard(card)) return;
 
         discardPile.Add(card);
@@ -243,6 +247,7 @@ public class CardHandManager : MonoBehaviour
         if (selectedCardUI == null) { Debug.LogWarning("선택된 카드가 없습니다."); return; }
         if (BattleManager.Instance && BattleManager.Instance.currentState != BattleState.PlayerTurn) return;
         int slot = handCardUIs.IndexOf(selectedCardUI);
+        if (slot < 0) { selectedCardUI = null; return; }
         discardPile.Add(handData[slot]);
         ClearSlot(slot);
         TrimEmptyTail();

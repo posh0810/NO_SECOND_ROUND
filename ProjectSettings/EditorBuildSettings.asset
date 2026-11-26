@@ -18,6 +18,9 @@ EditorBuildSettings:
     path: Assets/Scenes/ShopScene_out.unity
     guid: 3f0a2d547a424ad4c88509cf15e13685
   - enabled: 1
+    path: Assets/Scenes/EventScene_out.unity
+    guid: 20b945a86a936314b968bb5053330980
+  - enabled: 1
     path: Assets/Scenes/EventScene_in_f.unity
     guid: 413b8cd365b503b4ca9b970a96616116
   - enabled: 1

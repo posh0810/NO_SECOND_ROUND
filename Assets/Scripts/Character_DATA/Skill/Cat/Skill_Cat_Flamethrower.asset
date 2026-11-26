@@ -20,15 +20,32 @@ MonoBehaviour:
   hitCount: 1
   ignoreDefensePercent: 0
   instantKill: 0
+  extraHitsIfTargetHas: 0
+  extraHits: 0
+  extraHitPerSummonOf: {fileID: 0}
+  scaleWithMinionCount: 0
   statusEffects: []
   summonData: {fileID: 0}
   summonCount: 0
   summonMaxCount: 0
   summonDurationTurns: 0
+  summonIsClone: 0
+  summonAliveDamageBonus: 0
+  onSummonDestroyed: []
+  switchToPhase: 0
+  counterStance: 0
+  healIfNotHit: 0
+  chargeTurns: 0
+  chargeBreakHpPercent: 0.1
+  selfDefeatAfterTurns: 0
+  oncePerBattle: 0
   condition: 0
   conditionValue: 0
   conditionStatus: 0
   requiredSkill: {fileID: 0}
+  requiredSummonCount: 0
+  fasterIfTargetHas: 0
   selectionWeight: 10
   cooldownTurns: 0
   motion: {fileID: 0}
+  actionMotion: Cat_Flamethrower

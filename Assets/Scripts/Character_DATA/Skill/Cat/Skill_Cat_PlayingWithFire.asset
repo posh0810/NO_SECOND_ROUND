@@ -61,3 +61,4 @@ MonoBehaviour:
   selectionWeight: 5
   cooldownTurns: 0
   motion: {fileID: 0}
+  actionMotion: Cat_Playing_With_Fire_1

@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Event Node
   m_EditorClassIdentifier: Assembly-CSharp::NodeData
   nodeID: 0
-  nodeName: EventScene_in_f
+  nodeName: EventScene_out
   nodeType: 0
   nodeIcon: {fileID: 5289057776172358211, guid: b0cb5c9ac6cebeb4eaa2fd3a9c02cf06, type: 3}

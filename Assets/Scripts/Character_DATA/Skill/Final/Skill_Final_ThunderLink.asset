@@ -50,3 +50,4 @@ MonoBehaviour:
   selectionWeight: 5
   cooldownTurns: 2
   motion: {fileID: 0}
+  actionMotion: Black_Thunder_Link

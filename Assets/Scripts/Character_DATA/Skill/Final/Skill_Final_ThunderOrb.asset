@@ -58,3 +58,4 @@ MonoBehaviour:
   selectionWeight: 5
   cooldownTurns: 0
   motion: {fileID: 0}
+  actionMotion: thunder_orb

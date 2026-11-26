@@ -74,5 +74,25 @@ MonoBehaviour:
   equipUpgradeMax: 3
   featherPerEquipUpgrade: 1
   equipUpgradeStatBonus: 0.5
+  battleActionScene: BattleActionScene
+  useBattleActionScene: 1
+  playerIdleMotion: Apollon_Idle
+  playerMotions:
+  - anim: 1
+    path: Apolllon_Attack/Apollon_Attack_Animation
+  - anim: 2
+    path: Apolllon_Attack/Apollon_High_Kick_attack_Animation
+  - anim: 3
+    path: Apolllon_Attack/Apollon_Attack_Dash
+  - anim: 4
+    path: Apolllon_Attack/Apollon_Charge
+  - anim: 5
+    path: Apollon_Defense
+  - anim: 6
+    path: Apollon_Dodge_Animation
+  - anim: 7
+    path: Apollon_hit
+  actionMotionMinSeconds: 0.8
+  actionGapSeconds: 0.25
   defaultBgmVolume: 7
   defaultSfxVolume: 7

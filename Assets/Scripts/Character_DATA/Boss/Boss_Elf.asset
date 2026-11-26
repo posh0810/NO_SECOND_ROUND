@@ -16,6 +16,10 @@ MonoBehaviour:
   maxHp: 450
   attackPower: 26
   defensePower: 12
+  actionGroup: ELF
+  actionIdle: ElF_idle
+  actionHit: hit
+  actionAttack: Beam
   bossTitle: "\uC5D8\uD504 \uBCF4\uC2A4 - \uBE5B"
   personality: "\uC138\uACC4\uAD00 \uC0C1\uC704\uAD8C \uAC15\uC790\uB2E4\uC6B4 \uC790\uC2E0\uAC10
     \uC788\uB294 \uC131\uACA9. \uC624\uB9CC\uD558\uC9C0 \uC54A\uC73C\uBA70 \uC8FC\uC778\uACF5\uC744

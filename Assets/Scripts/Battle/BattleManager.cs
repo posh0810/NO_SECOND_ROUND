@@ -5,7 +5,7 @@ using System.Linq;
 using TMPro;
 using UnityEngine;
 
-public enum BattleState { PlayerTurn, EnemyTurn, WaveEnd, Victory, Defeat }
+public enum BattleState { PlayerTurn, EnemyTurn, WaveEnd, Victory, Defeat, Action }
 
 public class BattleManager : MonoBehaviour
 {
@@ -98,14 +98,21 @@ public class BattleManager : MonoBehaviour
 
         player.currentAp -= card.apCost;
         player.currentSp = 0;
-        CurrentCard = card;
-        card.Use(this, player);
-        CurrentCard = null;
-        if (player.Anim) player.Anim.Play(card.playerAnim);
-
+        QueueCard(card);
         RefreshUltimates();
-        CheckBattleEnd();
         return true;
+    }
+
+    // ───────── 사용 예약 (효과는 BattleActionScene에서 적용) ─────────
+    public event Action<CardData> CardQueued;
+    private readonly List<CardData> queuedCards = new();
+    public IReadOnlyList<CardData> QueuedCards => queuedCards;
+
+    private void QueueCard(CardData card)
+    {
+        queuedCards.Add(card);
+        Debug.Log($"<color=cyan>사용 예약: {card.cardName} (예약 {queuedCards.Count}장)</color>");
+        CardQueued?.Invoke(card);
     }
 
     private bool battleOver;
@@ -118,6 +125,8 @@ public class BattleManager : MonoBehaviour
         baseHitRate = GameBalance.Instance.baseHitRate;
         currentWave = 0;
         battleOver = false;
+        pendingResult = null;
+        queuedCards.Clear();
 
         if (gm.pendingEnemy != null)
         {
@@ -145,7 +154,7 @@ public class BattleManager : MonoBehaviour
         if (enemies.Any(e => e.ActsFirst))
         {
             Debug.Log("<color=yellow>광속! 적이 선공권을 가져갑니다.</color>");
-            StartCoroutine(EnemyPhase());
+            StartCoroutine(ResolveTurn(playerActed: false));
         }
         else StartPlayerTurn();
     }
@@ -243,13 +252,8 @@ public class BattleManager : MonoBehaviour
         if (isUltimate) player.currentSp = 0;
         else player.AddSp(1);
 
-        CurrentCard = card;
-        card.Use(this, player);
-        CurrentCard = null;
-        if (player.Anim) player.Anim.Play(card.playerAnim);
-
+        QueueCard(card);
         RefreshUltimates();
-        CheckBattleEnd();
         return true;
     }
 
@@ -302,39 +306,143 @@ public class BattleManager : MonoBehaviour
 
     private void EndPlayerTurn()
     {
-        player.ResetEndOfTurnBuffs();
-        player.EndTurnTick();
-        if (CheckBattleEnd()) return;
-        StartCoroutine(EnemyPhase());
+        StartCoroutine(ResolveTurn(playerActed: true));
     }
 
-    // ───────── 적 턴 ─────────
+    // ───────── 턴 정산 (BattleActionScene) ─────────
+    // 예약한 카드 → 플레이어 모션 + 효과 적용, 그다음 적 행동 + 모션, 끝나면 BattleScene으로 복귀
 
-    private IEnumerator EnemyPhase()
+    public event Action ActionPhaseStarted;
+    public event Action ActionPhaseEnded;
+    public bool IsResolving { get; private set; }
+
+    private bool? pendingResult; // 정산 중 전투가 끝나면 복귀 후 처리
+    private BattleActionDirector director;
+    private readonly List<GameObject> hiddenRoots = new();
+
+    private IEnumerator ResolveTurn(bool playerActed)
     {
-        currentState = BattleState.EnemyTurn;
-        EnemyTurnStarted?.Invoke();
-        yield return new WaitForSeconds(enemyActionDelay);
+        IsResolving = true;
+        currentState = BattleState.Action;
+        ActionPhaseStarted?.Invoke();
 
-        foreach (var e in enemies.ToList())
+        yield return OpenActionScene();
+        var gap = new WaitForSeconds(Mathf.Max(0.01f, GameBalance.Instance.actionGapSeconds));
+
+        // 1. 플레이어 카드
+        foreach (var card in queuedCards.ToList())
         {
-            if (battleOver) yield break;
-            if (e.IsDead) continue;
+            if (battleOver) break;
+            var target = CurrentTarget;
+            if (director) yield return director.PlayPlayerCard(card, target, () => ApplyCard(card));
+            else ApplyCard(card);
+            yield return gap;
+        }
+        queuedCards.Clear();
 
-            e.TickBleed();
-            if (CheckBattleEnd()) yield break;
-            if (e.IsDead) continue;
-
-            yield return e.TakeTurn();
-            if (CheckBattleEnd()) yield break;
-            yield return new WaitForSeconds(enemyActionDelay);
+        if (playerActed && !battleOver)
+        {
+            player.ResetEndOfTurnBuffs();
+            player.EndTurnTick();
+            CheckBattleEnd();
         }
 
-        foreach (var e in enemies) if (!e.IsDead) e.TickDebuffs();
+        // 2. 적 행동
+        if (!battleOver)
+        {
+            currentState = BattleState.EnemyTurn;
+            EnemyTurnStarted?.Invoke();
+            foreach (var e in enemies.ToList())
+            {
+                if (battleOver) break;
+                if (e.IsDead) continue;
 
+                e.TickBleed();
+                if (CheckBattleEnd()) break;
+                if (e.IsDead) continue;
+
+                BossSkillSO used = null;
+                void OnUsed(EnemyController _, BossSkillSO s) => used = s;
+                e.SkillUsed += OnUsed;
+                player.LastReaction = HitReaction.None;
+                yield return e.TakeTurn();
+                e.SkillUsed -= OnUsed;
+
+                if (director) yield return director.PlayEnemyAction(e, used, player.LastReaction);
+                else yield return new WaitForSeconds(enemyActionDelay);
+                CheckBattleEnd();
+                yield return gap;
+            }
+            foreach (var e in enemies) if (!e.IsDead) e.TickDebuffs();
+        }
+
+        yield return CloseActionScene();
+        IsResolving = false;
+        ActionPhaseEnded?.Invoke();
+
+        if (pendingResult.HasValue) { EndBattle(pendingResult.Value); yield break; }
         currentState = BattleState.WaveEnd;
         if (CheckBattleEnd()) yield break;
         StartPlayerTurn();
+    }
+
+    private void ApplyCard(CardData card)
+    {
+        CurrentCard = card;
+        card.Use(this, player);
+        CurrentCard = null;
+        CheckBattleEnd();
+    }
+
+    private IEnumerator OpenActionScene()
+    {
+        director = null;
+        var b = GameBalance.Instance;
+        if (!b.useBattleActionScene || string.IsNullOrEmpty(b.battleActionScene)) yield break;
+        if (!Application.CanStreamedLevelBeLoaded(b.battleActionScene))
+        {
+            Debug.LogWarning($"{b.battleActionScene}을(를) 불러올 수 없어 연출 없이 진행합니다. (Build Settings 확인)");
+            yield break;
+        }
+
+        // BattleScene 화면(카메라/캔버스/이벤트시스템)만 숨김 — 전투 상태는 그대로 유지
+        hiddenRoots.Clear();
+        foreach (var root in gameObject.scene.GetRootGameObjects())
+        {
+            if (!root.activeSelf) continue;
+            if (root.GetComponent<Canvas>() || root.GetComponent<Camera>() || root.GetComponent<UnityEngine.EventSystems.EventSystem>())
+            {
+                root.SetActive(false);
+                hiddenRoots.Add(root);
+            }
+        }
+
+        if (!UnityEngine.SceneManagement.SceneManager.GetSceneByName(b.battleActionScene).isLoaded)
+        {
+            var op = UnityEngine.SceneManagement.SceneManager.LoadSceneAsync(b.battleActionScene, UnityEngine.SceneManagement.LoadSceneMode.Additive);
+            while (!op.isDone) yield return null;
+        }
+
+        var scene = UnityEngine.SceneManagement.SceneManager.GetSceneByName(b.battleActionScene);
+        var go = new GameObject("BattleActionDirector");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(go, scene);
+        director = go.AddComponent<BattleActionDirector>();
+        director.Init(scene, this);
+        yield return null;
+    }
+
+    private IEnumerator CloseActionScene()
+    {
+        var b = GameBalance.Instance;
+        director = null;
+        var scene = UnityEngine.SceneManagement.SceneManager.GetSceneByName(b.battleActionScene);
+        if (scene.isLoaded)
+        {
+            var op = UnityEngine.SceneManagement.SceneManager.UnloadSceneAsync(scene);
+            while (op != null && !op.isDone) yield return null;
+        }
+        foreach (var r in hiddenRoots) if (r) r.SetActive(true);
+        hiddenRoots.Clear();
     }
 
     // 일반 공격 (스킬이 없는 잡몹)
@@ -470,14 +578,18 @@ public class BattleManager : MonoBehaviour
     private bool CheckBattleEnd()
     {
         if (battleOver) return true;
-        if (player.IsDead) { EndBattle(false); return true; }
 
         // 지속 피해 등으로 죽은 적 처리
         foreach (var e in enemies.ToList())
             if (e.IsDead) OnEnemyDefeated(e);
 
-        if (enemies.All(e => e.IsDead)) { EndBattle(true); return true; }
-        return false;
+        bool? result = player.IsDead ? false : enemies.All(e => e.IsDead) ? true : (bool?)null;
+        if (!result.HasValue) return false;
+
+        // 연출 중이면 BattleScene으로 돌아온 뒤 처리
+        if (IsResolving) { battleOver = true; pendingResult = result; return true; }
+        EndBattle(result.Value);
+        return true;
     }
 
     private void EndBattle(bool won)

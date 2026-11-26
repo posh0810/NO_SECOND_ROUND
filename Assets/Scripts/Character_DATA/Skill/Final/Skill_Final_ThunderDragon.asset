@@ -51,3 +51,4 @@ MonoBehaviour:
   selectionWeight: 1
   cooldownTurns: 0
   motion: {fileID: 0}
+  actionMotion: thunder_dragon

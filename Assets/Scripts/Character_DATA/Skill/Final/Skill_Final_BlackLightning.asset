@@ -50,3 +50,4 @@ MonoBehaviour:
   selectionWeight: 10
   cooldownTurns: 0
   motion: {fileID: 0}
+  actionMotion: black_lightning

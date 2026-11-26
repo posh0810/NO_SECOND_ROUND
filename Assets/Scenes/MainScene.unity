@@ -182,7 +182,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5.4
+  orthographic size: 2.53
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -1564,7 +1564,7 @@ MonoBehaviour:
     weapon: {fileID: 0}
     armor: {fileID: 0}
     ownedCardTypes: 
-    cardUpgrades: []
+    unlockedUltimates: 
     equipUpgrades: []
 --- !u!1 &1610764129
 GameObject:
@@ -1577,6 +1577,7 @@ GameObject:
   - component: {fileID: 1610764130}
   - component: {fileID: 1610764132}
   - component: {fileID: 1610764131}
+  - component: {fileID: 1610764133}
   m_Layer: 0
   m_Name: NodeManager
   m_TagString: Untagged
@@ -1746,6 +1747,36 @@ MonoBehaviour:
   currentNode: {fileID: 2095447032}
   selectedNode: {fileID: 0}
   update: 0
+--- !u!114 &1610764133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1610764129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f028da21bc6d25c42b39ca0103b8c646, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NodeMapView
+  nodesRoot: {fileID: 2130807335}
+  markerSprite: {fileID: 3061358059919455034, guid: 3e33d9db065f6e046be3d09d828b87cc, type: 3}
+  markerSize: {x: 90, y: 90}
+  markerOffset: {x: -150, y: 0}
+  pathWidth: 18
+  pathColor: {r: 0.78, g: 0.22, b: 0.12, a: 1}
+  reachableWidth: 14
+  reachableColor: {r: 1, g: 0.82, b: 0.25, a: 1}
+  otherWidth: 7
+  otherColor: {r: 0.35, g: 0.22, b: 0.12, a: 0.45}
+  visitedTint: {r: 0.55, g: 0.5, b: 0.45, a: 1}
+  lockedTint: {r: 1, g: 1, b: 1, a: 0.45}
+  reachableOutline: {r: 1, g: 0.82, b: 0.25, a: 1}
+  selectedOutline: {r: 1, g: 0.4, b: 0.15, a: 1}
+  currentScale: 1.12
+  selectedScale: 1.18
+  pulseAmount: 0.06
+  pulseSpeed: 4
 --- !u!1 &1617549384
 GameObject:
   m_ObjectHideFlags: 0
@@ -1757,6 +1788,7 @@ GameObject:
   - component: {fileID: 1617549385}
   - component: {fileID: 1617549387}
   - component: {fileID: 1617549386}
+  - component: {fileID: 1617549388}
   m_Layer: 5
   m_Name: Lv
   m_TagString: Untagged
@@ -1883,6 +1915,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1617549384}
   m_CullTransparentMesh: 1
+--- !u!114 &1617549388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1617549384}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4297525b848cd8d4ea24e494ba2afaad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RunInfoText
+  info: 0
+  format: '{0}'
 --- !u!1 &1645650709
 GameObject:
   m_ObjectHideFlags: 0

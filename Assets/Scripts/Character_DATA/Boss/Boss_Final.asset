@@ -16,6 +16,10 @@ MonoBehaviour:
   maxHp: 600
   attackPower: 32
   defensePower: 15
+  actionGroup: Final
+  actionIdle: Final_idle
+  actionHit: hit
+  actionAttack: black_lightning
   bossTitle: "FINAL BOSS - \uAC80\uC740 \uB099\uB8B0"
   personality: "\uC2A4\uD1A0\uB9AC \uCD08\uBC18 \uC8FC\uC778\uACF5\uC5D0\uAC8C \uAD74\uC695\uC744
     \uC900 \uC7A5\uBCF8\uC778. \uAC80\uC740 \uB099\uB8B0\uB97C \uC4F0\uB294 \uAC15\uB825\uD55C

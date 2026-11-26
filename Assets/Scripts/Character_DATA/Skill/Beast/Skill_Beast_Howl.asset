@@ -68,3 +68,4 @@ MonoBehaviour:
   selectionWeight: 5
   cooldownTurns: 3
   motion: {fileID: 0}
+  actionMotion: Enemy_Howl

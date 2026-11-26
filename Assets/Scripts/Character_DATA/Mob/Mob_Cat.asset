@@ -16,3 +16,7 @@ MonoBehaviour:
   maxHp: 80
   attackPower: 15
   defensePower: 3
+  actionGroup: Cat/Mob
+  actionIdle: Boss_Cat_Mob_1
+  actionHit: 
+  actionAttack: Boss_Cat_Mob_2

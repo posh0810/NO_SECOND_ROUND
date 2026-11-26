@@ -51,3 +51,4 @@ MonoBehaviour:
   selectionWeight: 1
   cooldownTurns: 3
   motion: {fileID: 0}
+  actionMotion: Enemy_Slashing
