@@ -58,3 +58,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: White_Night
+  sfx:
+    use: {fileID: 8300000, guid: 6553138dce3c6b544bc58014bbf247c4, type: 3}
+    hit: {fileID: 0}
+    volume: 1

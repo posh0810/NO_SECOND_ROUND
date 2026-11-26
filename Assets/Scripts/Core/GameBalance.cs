@@ -142,4 +142,10 @@ public class GameBalance : ScriptableObject
     [Header("=== 사운드 ===")]
     [Range(1, 10)] public int defaultBgmVolume = 7;
     [Range(1, 10)] public int defaultSfxVolume = 7;
+    [Tooltip("카드에 효과음이 없을 때 쓸 기본 효과음")]
+    public SkillSfx defaultCardSfx = new();
+    [Tooltip("적 스킬/기본 공격에 효과음이 없을 때 쓸 기본 효과음")]
+    public SkillSfx defaultEnemySfx = new();
+    [Tooltip("플레이어가 적 공격을 회피했을 때")]
+    public AudioClip playerDodgeSfx;
 }

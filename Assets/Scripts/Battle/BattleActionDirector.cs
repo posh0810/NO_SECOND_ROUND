@@ -196,6 +196,7 @@ public class BattleActionDirector : MonoBehaviour
     public IEnumerator PlayPlayerCard(CardData card, EnemyController target, Action apply)
     {
         ShowPlayer(B.PlayerMotionPath(card.playerAnim), once: true);
+        BattleSfx.CardUse(card);
         float dur = Duration(playerShown);
 
         if (target && !target.IsDead)
@@ -212,6 +213,7 @@ public class BattleActionDirector : MonoBehaviour
         }
 
         yield return new WaitForSeconds(dur * 0.5f);
+        BattleSfx.CardHit(card);
         apply?.Invoke();
         yield return new WaitForSeconds(dur * 0.5f);
         BackToIdle();
@@ -232,8 +234,12 @@ public class BattleActionDirector : MonoBehaviour
             _ => B.playerIdleMotion,
         };
         ShowPlayer(playerMotion, once: reaction != HitReaction.None);
+        BattleSfx.EnemyUse(e, skill);
 
-        yield return new WaitForSeconds(dur);
+        // 모션 중간에 맞는 소리 (회피했으면 회피음)
+        yield return new WaitForSeconds(dur * 0.5f);
+        BattleSfx.EnemyResult(e, skill, reaction);
+        yield return new WaitForSeconds(dur * 0.5f);
         BackToIdle();
     }
 }

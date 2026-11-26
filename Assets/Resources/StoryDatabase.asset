@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b0e21a8731d76e4aaeb70291446e3ce, type: 3}
+  m_Name: StoryDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::StoryDatabase
+  intro:
+    pages: []
+  storyNodes:
+  - pages:
+    - {fileID: -887460451496594129, guid: b952c76a6093a264dbf8975f522dfa17, type: 3}
+  - pages:
+    - {fileID: -5703942033571326492, guid: 97c071df7b9da0e438261cdeb4b6d011, type: 3}
+  - pages:
+    - {fileID: 3144637793244010393, guid: 26416d12cb1b4f147a203d95910d17ae, type: 3}
+  - pages:
+    - {fileID: 3098073225218296609, guid: da1bb251853e1664dbbcd9e402f94cd3, type: 3}
+  victoryStories:
+  - character: {fileID: 11400000, guid: 31cc010330db5454eac1f7534e5cfac3, type: 2}
+    story:
+      pages: []
+  - character: {fileID: 11400000, guid: b3eab1ef81eb21349a5ec927fe1fe678, type: 2}
+    story:
+      pages: []
+  - character: {fileID: 11400000, guid: 28b7f0314f67ac9438bf5b2c4bc29606, type: 2}
+    story:
+      pages: []
+  - character: {fileID: 11400000, guid: c54fb2960e8288b43a2fbf75ee5ebb39, type: 2}
+    story:
+      pages: []
+  - character: {fileID: 11400000, guid: 0d6b19d06731f764c9e78dc154971428, type: 2}
+    story:
+      pages: []
+  - character: {fileID: 11400000, guid: 4ed36c9e55d953c4eb9da0e221dda1e8, type: 2}
+    story:
+      pages: []
+  - character: {fileID: 11400000, guid: 4a0184bfaec732c4bb65d9430d9c41da, type: 2}
+    story:
+      pages: []
+  happyEnding:
+    pages:
+    - {fileID: -8131335789442090701, guid: 0698b261897c4cb48a0aabde3fe4c6ba, type: 3}
+  normalEnding:
+    pages:
+    - {fileID: 5924052112299203750, guid: d028916c99db0174e8ef6f00bb46cd8d, type: 3}
+  badEnding:
+    pages:
+    - {fileID: -4288641510789964588, guid: be771566f9a4639459ede675fc16c107, type: 3}

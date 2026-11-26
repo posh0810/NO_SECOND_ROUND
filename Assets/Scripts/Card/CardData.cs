@@ -35,6 +35,8 @@ public class CardData : ScriptableObject
     public bool excludeFromDeck = false;
     [Header("Player Motion")]
     public PlayerAnim playerAnim = PlayerAnim.None;
+    [Header("효과음")]
+    public SkillSfx sfx = new();
 
     public bool IsDefensive => category is CardCategory.Defense or CardCategory.CounterEvade;
 

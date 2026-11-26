@@ -335,7 +335,13 @@ public class BattleManager : MonoBehaviour
             if (battleOver) break;
             var target = CurrentTarget;
             if (director) yield return director.PlayPlayerCard(card, target, () => ApplyCard(card));
-            else ApplyCard(card);
+            else
+            {
+                // 연출 씬 없이 진행할 때도 효과음은 재생
+                BattleSfx.CardUse(card);
+                BattleSfx.CardHit(card);
+                ApplyCard(card);
+            }
             yield return gap;
         }
         queuedCards.Clear();
@@ -369,7 +375,12 @@ public class BattleManager : MonoBehaviour
                 e.SkillUsed -= OnUsed;
 
                 if (director) yield return director.PlayEnemyAction(e, used, player.LastReaction);
-                else yield return new WaitForSeconds(enemyActionDelay);
+                else
+                {
+                    BattleSfx.EnemyUse(e, used);
+                    BattleSfx.EnemyResult(e, used, player.LastReaction);
+                    yield return new WaitForSeconds(enemyActionDelay);
+                }
                 CheckBattleEnd();
                 yield return gap;
             }
@@ -622,12 +633,13 @@ public class BattleManager : MonoBehaviour
     }
 
     // 결과 화면의 확인 버튼 등에 연결 (자동 복귀를 끈 경우)
+    // 최종 보스 처치 → 해피/노말 엔딩, 패배 → 배드 엔딩, 그 외 승리 → 잡은 적의 스토리 (비어 있으면 바로 메인)
     public void ContinueAfterBattle()
     {
-        var gm = GameManager.Ensure();
-        if (currentState == BattleState.Victory && LastReward != null && LastReward.gameCleared) gm.OnGameCleared();
-        else if (currentState == BattleState.Defeat) gm.GiveUp();
-        else gm.ReturnToMain();
+        GameManager.Ensure();
+        if (currentState == BattleState.Victory && LastReward != null && LastReward.gameCleared) StoryFlow.PlayEnding(defeated: false);
+        else if (currentState == BattleState.Defeat) StoryFlow.PlayEnding(defeated: true);
+        else StoryFlow.PlayVictory(enemy != null ? enemy.StatsData : null);
     }
 
     // 설정 창의 포기하기

@@ -71,3 +71,7 @@ MonoBehaviour:
   cooldownTurns: 2
   motion: {fileID: 0}
   actionMotion: Teleportation
+  sfx:
+    use: {fileID: 8300000, guid: 184a1738116373347ac01a91e124cc27, type: 3}
+    hit: {fileID: 0}
+    volume: 1

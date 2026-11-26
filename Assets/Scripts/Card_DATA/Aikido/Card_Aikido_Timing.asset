@@ -27,3 +27,7 @@ MonoBehaviour:
   cardArtActive: {fileID: 0}
   excludeFromDeck: 0
   playerAnim: 5
+  sfx:
+    use: {fileID: 8300000, guid: e6a64260078449044ad96ea708e76ed5, type: 3}
+    hit: {fileID: 0}
+    volume: 1

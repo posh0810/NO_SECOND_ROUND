@@ -79,3 +79,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: Cat_Ice_Star
+  sfx:
+    use: {fileID: 8300000, guid: 7bcecf8c3e4bf264cb92eca9246dc763, type: 3}
+    hit: {fileID: 8300000, guid: 7d6820f483a7f59468ac27544f11e692, type: 3}
+    volume: 1

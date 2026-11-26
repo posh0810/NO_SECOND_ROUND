@@ -57,3 +57,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: Cat_Ice_Slash
+  sfx:
+    use: {fileID: 8300000, guid: 5fb9f5a22e530074bb2d07980f07fcc5, type: 3}
+    hit: {fileID: 0}
+    volume: 1
