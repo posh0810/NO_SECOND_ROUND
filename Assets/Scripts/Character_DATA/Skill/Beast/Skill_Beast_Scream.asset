@@ -55,3 +55,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: Enemy_Scream
+  sfx:
+    use: {fileID: 8300000, guid: 64a7f873a1482014db060821188bcbbd, type: 3}
+    hit: {fileID: 0}
+    volume: 1

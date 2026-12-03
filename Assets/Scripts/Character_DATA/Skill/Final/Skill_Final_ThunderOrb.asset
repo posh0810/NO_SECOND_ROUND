@@ -59,3 +59,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: thunder_orb
+  sfx:
+    use: {fileID: 8300000, guid: 6cddf4e323b30e84b90b90a531ed2d5a, type: 3}
+    hit: {fileID: 0}
+    volume: 1

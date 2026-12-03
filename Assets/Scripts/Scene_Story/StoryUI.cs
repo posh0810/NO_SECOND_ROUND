@@ -40,24 +40,45 @@ public class StoryUI : MonoBehaviour
         if (string.IsNullOrEmpty(nextScene)) nextScene = GameBalance.Instance.mainScene;
 
         if (story == null || story.IsEmpty || page == null || viewport == null) { Finish(); return; }
+        if (story.bgm) SoundManager.Instance.PlayBgm(story.bgm);
         StartCoroutine(PlayAll(story));
     }
 
     private IEnumerator PlayAll(StoryPages story)
     {
-        foreach (var sprite in story.pages.Where(p => p != null))
-            yield return PlayPage(sprite);
+        yield return PlayStrip(BuildStrip(story.pages.Where(p => p != null).ToList()));
         Finish();
     }
 
-    private IEnumerator PlayPage(Sprite sprite)
+    // 이미지 여러 장(잘라 놓은 긴 만화)을 위에서 아래로 이어 붙여 한 줄로 만듦. 같은 너비로 맞춤
+    private RectTransform BuildStrip(System.Collections.Generic.List<Sprite> sprites)
     {
-        page.sprite = sprite;
-        page.preserveAspect = true;
-        var rt = page.rectTransform;
-        float h = displayWidth * sprite.rect.height / sprite.rect.width;
-        rt.sizeDelta = new Vector2(displayWidth, h);
+        var strip = new GameObject("Strip", typeof(RectTransform)).GetComponent<RectTransform>();
+        strip.SetParent(viewport, false);
+        strip.anchorMin = strip.anchorMax = strip.pivot = new Vector2(0.5f, 1f);
 
+        float y = 0f;
+        for (int i = 0; i < sprites.Count; i++)
+        {
+            var img = i == 0 ? page : Instantiate(page, strip);
+            img.name = $"Page_{i + 1}";
+            img.sprite = sprites[i];
+            img.preserveAspect = true;
+            var rt = img.rectTransform;
+            rt.SetParent(strip, false);
+            rt.anchorMin = rt.anchorMax = rt.pivot = new Vector2(0.5f, 1f);
+            float h = displayWidth * sprites[i].rect.height / sprites[i].rect.width;
+            rt.sizeDelta = new Vector2(displayWidth, h);
+            rt.anchoredPosition = new Vector2(0f, -y);
+            y += h;
+        }
+        strip.sizeDelta = new Vector2(displayWidth, y);
+        return strip;
+    }
+
+    private IEnumerator PlayStrip(RectTransform rt)
+    {
+        float h = rt.sizeDelta.y;
         float view = viewport.rect.height;
         if (h <= view)
         {

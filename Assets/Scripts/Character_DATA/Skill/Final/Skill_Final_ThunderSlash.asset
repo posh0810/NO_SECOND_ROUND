@@ -50,3 +50,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: thunder_slash
+  sfx:
+    use: {fileID: 8300000, guid: 4317d44718714364aad80e2b5a85e4d7, type: 3}
+    hit: {fileID: 0}
+    volume: 1

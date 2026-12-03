@@ -138,6 +138,10 @@ public class BattleManager : MonoBehaviour
         enemies.Add(enemy);
         SpawnCompanionBosses();
 
+        // 적 전용 배경음이 있으면 그것으로 (없으면 씬 기본 배경음 유지)
+        var bgm = enemy.StatsData != null ? enemy.StatsData.battleBgm : null;
+        if (bgm) SoundManager.Instance.PlayBgm(bgm);
+
         player.Init();
         foreach (var e in enemies)
         {
@@ -438,6 +442,9 @@ public class BattleManager : MonoBehaviour
         var go = new GameObject("BattleActionDirector");
         UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(go, scene);
         director = go.AddComponent<BattleActionDirector>();
+        // 전투 씬 카메라(오디오 리스너 포함)를 숨겼으므로, 연출 중에도 소리가 들리도록 리스너가 없으면 하나 둠
+        if (FindObjectsByType<AudioListener>(FindObjectsInactive.Exclude, FindObjectsSortMode.None).Length == 0)
+            go.AddComponent<AudioListener>();
         director.Init(scene, this);
         yield return null;
     }

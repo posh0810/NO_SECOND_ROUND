@@ -22,4 +22,8 @@ public class CharacterStatsSO : ScriptableObject
     [Header("=== 효과음 ===")]
     [Tooltip("스킬 없이 기본 공격할 때 효과음 (스킬은 각 스킬 데이터에 넣음)")]
     public SkillSfx attackSfx = new();
+
+    [Header("=== 배경음 ===")]
+    [Tooltip("이 적과 싸울 때 배경음 (비우면 전투 씬 기본 배경음)")]
+    public AudioClip battleBgm;
 }

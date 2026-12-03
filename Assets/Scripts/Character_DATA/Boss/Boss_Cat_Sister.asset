@@ -20,6 +20,11 @@ MonoBehaviour:
   actionIdle: boss_Cat_idle_2_motion
   actionHit: boss_Cat_hit_2
   actionAttack: Cat_Flamethrower
+  attackSfx:
+    use: {fileID: 0}
+    hit: {fileID: 0}
+    volume: 1
+  battleBgm: {fileID: 8300000, guid: e9a709167d9389b4e835b4df27e9c545, type: 3}
   bossTitle: "\uC30D\uB465\uC774 \uBCF4\uC2A4 - \uBD88"
   personality: "\uBD88 \uB2A5\uB825\uC790. \uD56D\uC0C1 \uAE30\uC6B4\uC774 \uB118\uCE5C\uB2E4.
     \uB3D9\uC0DD\uACFC\uC758 \uAE4A\uC740 \uC720\uB300\uB85C \uB2E4\uC838\uC9C4 \uC6D0\uC18C

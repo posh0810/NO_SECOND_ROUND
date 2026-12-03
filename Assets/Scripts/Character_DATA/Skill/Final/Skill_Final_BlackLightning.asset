@@ -51,3 +51,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: black_lightning
+  sfx:
+    use: {fileID: 8300000, guid: 00a61b95077d2894abf4c77c9041652b, type: 3}
+    hit: {fileID: 0}
+    volume: 1

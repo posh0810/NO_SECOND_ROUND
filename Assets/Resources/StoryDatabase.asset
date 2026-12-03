@@ -14,43 +14,82 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StoryDatabase
   intro:
     pages: []
+    bgm: {fileID: 0}
   storyNodes:
   - pages:
     - {fileID: -887460451496594129, guid: b952c76a6093a264dbf8975f522dfa17, type: 3}
+    bgm: {fileID: 8300000, guid: 475dc2bd280dc2f42b73e58b4bfe5879, type: 3}
   - pages:
     - {fileID: -5703942033571326492, guid: 97c071df7b9da0e438261cdeb4b6d011, type: 3}
+    bgm: {fileID: 8300000, guid: 75a264479d35fbc4f83a0e4870aca9cb, type: 3}
   - pages:
     - {fileID: 3144637793244010393, guid: 26416d12cb1b4f147a203d95910d17ae, type: 3}
+    bgm: {fileID: 8300000, guid: 8eb33239095ec0a429d66f468f87162d, type: 3}
   - pages:
     - {fileID: 3098073225218296609, guid: da1bb251853e1664dbbcd9e402f94cd3, type: 3}
+    bgm: {fileID: 8300000, guid: 2fd911520b1ffcb4d8044bd8a23818e1, type: 3}
   victoryStories:
   - character: {fileID: 11400000, guid: 31cc010330db5454eac1f7534e5cfac3, type: 2}
     story:
-      pages: []
+      pages:
+      - {fileID: -4635398950287995245, guid: 390f5bf4775a4ec44b76742f7795790a, type: 3}
+      - {fileID: 8111281379279345492, guid: fbc5ca0fa1e19274593f536681210f7f, type: 3}
+      - {fileID: -4443468825471663729, guid: 5d142300bfd6a704a8a431617f0d75db, type: 3}
+      - {fileID: 7616305543086313901, guid: 593e3607ad27c4d458fc937f331e609a, type: 3}
+      - {fileID: -1505906958748138084, guid: d03667a111ac2214cbcd2576e718efa0, type: 3}
+      - {fileID: -8185603677989549887, guid: 7c718bdd47be10747a1788a0ff069e7e, type: 3}
+      - {fileID: -5856647512650001546, guid: e8fc340bc4e7ffe4388e6014fde384e7, type: 3}
+      - {fileID: -3841324576297402351, guid: 76d969caacef41c478cad4470461534e, type: 3}
+      - {fileID: 4525038486591799560, guid: f70705f3ae5f9154b9fde9d7b1bdee82, type: 3}
+      - {fileID: -277921170151328021, guid: 205d15667b67616468f1a773082587a1, type: 3}
+      bgm: {fileID: 8300000, guid: 91da2eab7dd8cfd4e9f034d73f7b8eaf, type: 3}
   - character: {fileID: 11400000, guid: b3eab1ef81eb21349a5ec927fe1fe678, type: 2}
     story:
-      pages: []
+      pages:
+      - {fileID: 1313128001877254326, guid: 28b11e4c077a78a42ad941f625b76d23, type: 3}
+      - {fileID: 1944105445994886323, guid: f8d4af8f181d5a04192f5e8a7e95d5a1, type: 3}
+      - {fileID: 2548300021210033526, guid: b19657b52caefbe488e6759702a5c17d, type: 3}
+      - {fileID: 7968609939800784645, guid: 9d0cf3df19f71e348aba7421e35cbe53, type: 3}
+      - {fileID: 6341714049730979582, guid: cf1b52a72dd57354689ad4edb517be38, type: 3}
+      - {fileID: -6550671036997990107, guid: 0c5db7afb89aeb54b9ba9d64277ca3f2, type: 3}
+      - {fileID: -8247335841849860826, guid: 49c80fb621f618146a1f21211b26e872, type: 3}
+      - {fileID: -976910456680492708, guid: 58050d3db2b12fd4e8d3d10a761d9f22, type: 3}
+      - {fileID: -7535278070624260482, guid: b9413b6800066a6428900abb07b94a50, type: 3}
+      - {fileID: 2633294153565200837, guid: aa9c7489dc1b9954796a7760d408ead7, type: 3}
+      - {fileID: -1172929951581619633, guid: 22f6aef0e7d2c394b981e9fccb7708c9, type: 3}
+      bgm: {fileID: 8300000, guid: aaf5e4369b954a34ba4018bf11490344, type: 3}
   - character: {fileID: 11400000, guid: 28b7f0314f67ac9438bf5b2c4bc29606, type: 2}
     story:
-      pages: []
+      pages:
+      - {fileID: -333377569487243594, guid: ddab1c88b4055a74eb70dc4c4ba0bb97, type: 3}
+      - {fileID: -5216012791138325822, guid: 1a0f0c63da278494794bad3e8d376292, type: 3}
+      - {fileID: 5011930037978696726, guid: a1fda008bbb06fb4b890e66f4949b282, type: 3}
+      bgm: {fileID: 8300000, guid: 35695b1fb8395ac48acdac882831419f, type: 3}
   - character: {fileID: 11400000, guid: c54fb2960e8288b43a2fbf75ee5ebb39, type: 2}
     story:
       pages: []
+      bgm: {fileID: 0}
   - character: {fileID: 11400000, guid: 0d6b19d06731f764c9e78dc154971428, type: 2}
     story:
       pages: []
+      bgm: {fileID: 0}
   - character: {fileID: 11400000, guid: 4ed36c9e55d953c4eb9da0e221dda1e8, type: 2}
     story:
       pages: []
+      bgm: {fileID: 0}
   - character: {fileID: 11400000, guid: 4a0184bfaec732c4bb65d9430d9c41da, type: 2}
     story:
       pages: []
+      bgm: {fileID: 0}
   happyEnding:
     pages:
     - {fileID: -8131335789442090701, guid: 0698b261897c4cb48a0aabde3fe4c6ba, type: 3}
+    bgm: {fileID: 8300000, guid: 640882811dd589e4297b3736a5a0d1fe, type: 3}
   normalEnding:
     pages:
     - {fileID: 5924052112299203750, guid: d028916c99db0174e8ef6f00bb46cd8d, type: 3}
+    bgm: {fileID: 8300000, guid: 640882811dd589e4297b3736a5a0d1fe, type: 3}
   badEnding:
     pages:
     - {fileID: -4288641510789964588, guid: be771566f9a4639459ede675fc16c107, type: 3}
+    bgm: {fileID: 0}

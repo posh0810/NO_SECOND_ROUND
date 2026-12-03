@@ -49,3 +49,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: Enemy_Punch_Attack
+  sfx:
+    use: {fileID: 8300000, guid: f5bd989518302244aba3b2238e532ac2, type: 3}
+    hit: {fileID: 0}
+    volume: 1

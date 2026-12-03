@@ -69,3 +69,7 @@ MonoBehaviour:
   cooldownTurns: 3
   motion: {fileID: 0}
   actionMotion: Enemy_Howl
+  sfx:
+    use: {fileID: 8300000, guid: c525824bc2a452649a5e49f33cebb014, type: 3}
+    hit: {fileID: 0}
+    volume: 1

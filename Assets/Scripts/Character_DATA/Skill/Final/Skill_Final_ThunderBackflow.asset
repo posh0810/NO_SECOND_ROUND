@@ -53,3 +53,7 @@ MonoBehaviour:
   cooldownTurns: 4
   motion: {fileID: 0}
   actionMotion: Black_Thunder_Reversal
+  sfx:
+    use: {fileID: 8300000, guid: cd5694844354ca244bb3b83a1da36b6d, type: 3}
+    hit: {fileID: 0}
+    volume: 1

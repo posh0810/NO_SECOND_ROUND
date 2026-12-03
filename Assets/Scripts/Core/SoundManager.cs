@@ -71,18 +71,46 @@ public class SoundManager : MonoBehaviour
         VolumeChanged?.Invoke(BgmVolume, SfxVolume);
     }
 
+    // 같은 곡이면 처음부터 다시 틀지 않음. null이면 배경음 끔
     public void PlayBgm(AudioClip clip)
     {
-        if (clip == null || bgmSource.clip == clip) return;
+        if (bgmSource.clip == clip && (clip == null || bgmSource.isPlaying)) return;
         bgmSource.clip = clip;
-        bgmSource.Play();
+        if (clip) bgmSource.Play();
+        else bgmSource.Stop();
     }
+
+    public AudioClip CurrentBgm => bgmSource ? bgmSource.clip : null;
 
     public void PlaySfx(AudioClip clip) => PlaySfx(clip, 1f);
 
-    // volumeScale: 클립별 크기 (설정 효과음 볼륨에 곱해짐)
+    // volumeScale: 클립별 크기 (설정 효과음 볼륨은 sfxSource.volume에 이미 반영됨)
     public void PlaySfx(AudioClip clip, float volumeScale)
     {
-        if (clip) sfxSource.PlayOneShot(clip, SfxLinear * Mathf.Clamp01(volumeScale));
+        if (clip) sfxSource.PlayOneShot(clip, Mathf.Clamp01(volumeScale));
+    }
+
+    // ───────── 씬별 배경음 ─────────
+
+    // 게임 시작 시 자동 생성 + 씬이 바뀔 때마다 GameBalance의 씬 배경음 재생
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+    private static void Boot()
+    {
+        var sm = Instance;
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded -= sm.OnSceneLoaded;
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded += sm.OnSceneLoaded;
+        sm.PlayBgm(GameBalance.Instance.BgmForScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name));
+    }
+
+    private void OnSceneLoaded(UnityEngine.SceneManagement.Scene scene, UnityEngine.SceneManagement.LoadSceneMode mode)
+    {
+        // 설정/가방/전투 연출처럼 겹쳐 여는 씬은 배경음 유지
+        if (mode != UnityEngine.SceneManagement.LoadSceneMode.Single) return;
+        PlayBgm(GameBalance.Instance.BgmForScene(scene.name));
+    }
+
+    private void OnDestroy()
+    {
+        if (instance == this) UnityEngine.SceneManagement.SceneManager.sceneLoaded -= OnSceneLoaded;
     }
 }
