@@ -26,3 +26,4 @@ MonoBehaviour:
     volume: 1
   battleBgm: {fileID: 8300000, guid: 9e0296d699aeb9e418234c0f869b98c9, type: 3}
   battleBackground: {fileID: -4705396188752692365, guid: 8cd56659a7719704facfb303617a5a7f, type: 3}
+  actionBackground: {fileID: -4351772582563442727, guid: abe0d577f031dbb4e91dda122e48ba40, type: 3}

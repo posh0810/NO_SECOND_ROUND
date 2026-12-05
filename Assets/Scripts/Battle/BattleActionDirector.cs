@@ -41,7 +41,8 @@ public class BattleActionDirector : MonoBehaviour
         // 상대(첫 번째 적)에 맞는 배경
         var bgImage = canvas.Find("Background") ? canvas.Find("Background").GetComponent<Image>() : null;
         var first = bm.Enemies.Count > 0 ? bm.Enemies[0] : null;
-        var bg = first != null && first.StatsData != null ? first.StatsData.battleBackground : null;
+        var data = first != null ? first.StatsData : null;
+        var bg = data != null ? (data.actionBackground ? data.actionBackground : data.battleBackground) : null;
         if (bgImage && bg) bgImage.sprite = bg;
 
         ShowPlayer(B.playerIdleMotion);

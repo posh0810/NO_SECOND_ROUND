@@ -28,6 +28,8 @@ public class CharacterStatsSO : ScriptableObject
     public AudioClip battleBgm;
 
     [Header("=== 배경 ===")]
-    [Tooltip("이 적과 싸울 때 전투 씬 / 전투 연출 씬 배경 (비우면 씬에 놓인 배경 그대로)")]
+    [Tooltip("이 적과 싸울 때 전투 씬(BattleScene) 배경 (비우면 씬에 놓인 배경 그대로)")]
     public Sprite battleBackground;
+    [Tooltip("전투 연출 씬(BattleActionScene) 배경. 비우면 battleBackground 사용")]
+    public Sprite actionBackground;
 }
