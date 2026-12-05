@@ -15089,8 +15089,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c7d5157fd932314384a5a523cd593a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimator
-  animator: {fileID: 1900542883}
-  sequenceDelay: 0.35
 --- !u!1 &1911610373
 GameObject:
   m_ObjectHideFlags: 0

@@ -117,7 +117,7 @@ MonoBehaviour:
   - scene: StoryScene
     clip: {fileID: 0}
   - scene: MainScene
-    clip: {fileID: 0}
+    clip: {fileID: 8300000, guid: 19fe4d9bd550eb54bb0c8ac8245211c0, type: 3}
   - scene: BattleScene
     clip: {fileID: 0}
   - scene: ShopScene_in
