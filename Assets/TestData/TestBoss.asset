@@ -25,3 +25,4 @@ MonoBehaviour:
     hit: {fileID: 0}
     volume: 1
   battleBgm: {fileID: 8300000, guid: e9a709167d9389b4e835b4df27e9c545, type: 3}
+  battleBackground: {fileID: -8290853440974968435, guid: d6f6212707c461c4a9c7902df09fe092, type: 3}

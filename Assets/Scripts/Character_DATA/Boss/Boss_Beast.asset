@@ -25,6 +25,7 @@ MonoBehaviour:
     hit: {fileID: 0}
     volume: 1
   battleBgm: {fileID: 8300000, guid: 11d31ac8220727743a8a1bc3babaf830, type: 3}
+  battleBackground: {fileID: -4999193139958134348, guid: c964163b860949a4490b4323b147120e, type: 3}
   bossTitle: "\uC778\uC678 \uBCF4\uC2A4"
   personality: "\uC9D0\uC2B9\uC73C\uB85C \uBCC0\uD558\uC5EC \uB9E4\uC11C\uC6B4 \uACF5\uACA9\uC744
     \uD558\uC9C0\uB9CC, \uB2A5\uB825\uACFC \uB2E4\uB974\uAC8C \uC18C\uC2EC\uD558\uACE0

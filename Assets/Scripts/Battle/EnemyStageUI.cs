@@ -12,6 +12,8 @@ public class EnemyStageUI : MonoBehaviour
     [SerializeField] private RectTransform canvas;
     [Tooltip("시작할 때 전부 끌 적 그룹 이름")]
     [SerializeField] private string[] enemyGroups = { "Cat", "ELF", "Final", "Enemy" };
+    [Tooltip("적 데이터의 battleBackground로 바꿀 배경 이미지 (Canvas/Background)")]
+    [SerializeField] private UnityEngine.UI.Image background;
 
     [Header("=== 배치 (Canvas 중심 기준) ===")]
     [Tooltip("첫 번째 적의 발 위치 (그림 아래쪽 가운데). 크기가 다른 그림도 같은 바닥에 섬")]
@@ -48,6 +50,12 @@ public class EnemyStageUI : MonoBehaviour
     private void Show()
     {
         if (battleManager == null || canvas == null) return;
+
+        // 상대(첫 번째 적)에 맞는 배경
+        var first = battleManager.Enemies.Count > 0 ? battleManager.Enemies[0] : null;
+        var bg = first != null && first.StatsData != null ? first.StatsData.battleBackground : null;
+        if (background && bg) background.sprite = bg;
+
         int i = 0;
         foreach (var e in battleManager.Enemies)
         {

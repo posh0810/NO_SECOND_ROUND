@@ -38,6 +38,12 @@ public class BattleActionDirector : MonoBehaviour
             if (t.GetComponent<Graphic>()) t.gameObject.SetActive(false);
         }
 
+        // 상대(첫 번째 적)에 맞는 배경
+        var bgImage = canvas.Find("Background") ? canvas.Find("Background").GetComponent<Image>() : null;
+        var first = bm.Enemies.Count > 0 ? bm.Enemies[0] : null;
+        var bg = first != null && first.StatsData != null ? first.StatsData.battleBackground : null;
+        if (bgImage && bg) bgImage.sprite = bg;
+
         ShowPlayer(B.playerIdleMotion);
         foreach (var e in bm.Enemies) if (!e.IsDead) ShowEnemy(e, Path(e, e.StatsData?.actionIdle));
     }
