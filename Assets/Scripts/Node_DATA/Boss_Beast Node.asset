@@ -15,5 +15,5 @@ MonoBehaviour:
   nodeID: 0
   nodeName: BossNode
   nodeType: 2
-  nodeIcon: {fileID: 8120907878791510467, guid: 3f1309124f981454eb716bd10388985c, type: 3}
+  nodeIcon: {fileID: 4706155005845240356, guid: bf20109fea2dc8446b55b85921ca89a0, type: 3}
   enemyData: {fileID: 11400000, guid: 28b7f0314f67ac9438bf5b2c4bc29606, type: 2}
