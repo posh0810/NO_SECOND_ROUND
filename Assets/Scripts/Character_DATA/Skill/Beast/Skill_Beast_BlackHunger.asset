@@ -52,3 +52,7 @@ MonoBehaviour:
   cooldownTurns: 3
   motion: {fileID: 0}
   actionMotion: Enemy_Slashing
+  sfx:
+    use: {fileID: 8300000, guid: 9839ed30df2f2dc4aa1ade92824a5a45, type: 3}
+    hit: {fileID: 0}
+    volume: 1

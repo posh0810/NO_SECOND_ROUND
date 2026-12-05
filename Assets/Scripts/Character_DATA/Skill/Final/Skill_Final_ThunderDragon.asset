@@ -52,3 +52,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: thunder_dragon
+  sfx:
+    use: {fileID: 8300000, guid: 36377384058a7b64989fcffa2dc6e6d5, type: 3}
+    hit: {fileID: 0}
+    volume: 1

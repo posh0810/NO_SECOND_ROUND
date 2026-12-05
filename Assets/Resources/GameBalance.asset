@@ -111,3 +111,18 @@ MonoBehaviour:
     hit: {fileID: 0}
     volume: 1
   playerDodgeSfx: {fileID: 8300000, guid: 18aa193337c0ea44486e80035f417a9f, type: 3}
+  sceneBgms:
+  - scene: TitleScene
+    clip: {fileID: 8300000, guid: 19fe4d9bd550eb54bb0c8ac8245211c0, type: 3}
+  - scene: StoryScene
+    clip: {fileID: 0}
+  - scene: MainScene
+    clip: {fileID: 0}
+  - scene: BattleScene
+    clip: {fileID: 0}
+  - scene: ShopScene_in
+    clip: {fileID: 8300000, guid: 9359dc306713c7347af09675e4c811c3, type: 3}
+  - scene: EventScene_out
+    clip: {fileID: 8300000, guid: 01fdf41b8e259d144949bd5d8fa39dbe, type: 3}
+  - scene: EventScene_in_f
+    clip: {fileID: 8300000, guid: 01fdf41b8e259d144949bd5d8fa39dbe, type: 3}

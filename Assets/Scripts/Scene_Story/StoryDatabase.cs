@@ -8,6 +8,8 @@ using UnityEngine;
 public class StoryPages
 {
     public List<Sprite> pages = new();
+    [Tooltip("이 스토리 동안 배경음 (비우면 스토리 씬 기본 배경음)")]
+    public AudioClip bgm;
     public bool IsEmpty => pages == null || pages.All(p => p == null);
 }
 

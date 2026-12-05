@@ -51,3 +51,7 @@ MonoBehaviour:
   cooldownTurns: 2
   motion: {fileID: 0}
   actionMotion: Black_Thunder_Link
+  sfx:
+    use: {fileID: 8300000, guid: 63744c256e2b1c74888bb4f5d9eab7a2, type: 3}
+    hit: {fileID: 0}
+    volume: 1

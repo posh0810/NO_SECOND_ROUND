@@ -2,6 +2,13 @@ using System.Collections.Generic;
 using UnityEngine;
 
 [System.Serializable]
+public class SceneBgm
+{
+    public string scene;
+    public AudioClip clip;
+}
+
+[System.Serializable]
 public class PlayerMotionEntry
 {
     public PlayerAnim anim;
@@ -148,4 +155,14 @@ public class GameBalance : ScriptableObject
     public SkillSfx defaultEnemySfx = new();
     [Tooltip("플레이어가 적 공격을 회피했을 때")]
     public AudioClip playerDodgeSfx;
+
+    [Header("=== 배경음 (씬별) ===")]
+    [Tooltip("씬이 바뀌면 해당 씬 배경음 재생. 비어 있으면 배경음 끔. 설정/가방처럼 겹쳐 여는 씬은 영향 없음")]
+    public List<SceneBgm> sceneBgms = new();
+
+    public AudioClip BgmForScene(string sceneName)
+    {
+        foreach (var s in sceneBgms) if (s != null && s.scene == sceneName) return s.clip;
+        return null;
+    }
 }

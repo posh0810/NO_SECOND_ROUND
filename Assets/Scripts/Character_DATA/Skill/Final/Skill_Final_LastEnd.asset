@@ -57,3 +57,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: The_Final_Demise
+  sfx:
+    use: {fileID: 8300000, guid: f979289c1fa236448b738499c9fc32b6, type: 3}
+    hit: {fileID: 0}
+    volume: 1

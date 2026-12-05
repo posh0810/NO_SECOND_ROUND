@@ -20,3 +20,8 @@ MonoBehaviour:
   actionIdle: mob
   actionHit: 
   actionAttack: mob
+  attackSfx:
+    use: {fileID: 0}
+    hit: {fileID: 0}
+    volume: 1
+  battleBgm: {fileID: 8300000, guid: 11d31ac8220727743a8a1bc3babaf830, type: 3}

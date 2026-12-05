@@ -56,3 +56,7 @@ MonoBehaviour:
   cooldownTurns: 0
   motion: {fileID: 0}
   actionMotion: Enemy_Warning
+  sfx:
+    use: {fileID: 8300000, guid: e78a464fd7c563f4881efbf47b62e13c, type: 3}
+    hit: {fileID: 0}
+    volume: 1
