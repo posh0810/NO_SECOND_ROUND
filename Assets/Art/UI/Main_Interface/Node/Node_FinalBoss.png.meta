@@ -103,13 +103,13 @@ TextureImporter:
       name: Node_FinalBoss_0
       rect:
         serializedVersion: 2
-        x: 35
+        x: 0
         y: 0
-        width: 280
+        width: 350
         height: 198
       alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 111, y: 57, z: 101, w: 78}
       customData: 
       outline: []
       physicsShape: []
@@ -125,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: e9a956d28d9545b4499c64b47a836d7c
     internalID: 0
     vertices: []
     indices: 
