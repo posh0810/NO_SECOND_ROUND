@@ -15,5 +15,5 @@ MonoBehaviour:
   nodeID: 0
   nodeName: BattleNode
   nodeType: 2
-  nodeIcon: {fileID: 3140553074752776763, guid: cea255b5146a73347b41e71239726977, type: 3}
+  nodeIcon: {fileID: -8996914296307955137, guid: 356f0cfce64753e458cbbed86a9f5e88, type: 3}
   enemyData: {fileID: 11400000, guid: 4a0184bfaec732c4bb65d9430d9c41da, type: 2}
